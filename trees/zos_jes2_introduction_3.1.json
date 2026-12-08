@@ -1,0 +1,1120 @@
+{
+  "manual_id": "zos_jes2_introduction_3.1",
+  "category": "ibm-zos-3.1/jes2",
+  "title": "zOS JES2 Introduction 3.1",
+  "source_pdf": "ibm-zos-3.1/jes2/zOS_JES2_Introduction_3.1.pdf",
+  "page_count": 52,
+  "toc_count": 91,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "Contents",
+      "start_page": 3,
+      "end_page": 4,
+      "parent_id": null,
+      "breadcrumb": "Contents",
+      "summary": "This section introduces z/OS JES2: what a JES is, how JES2 fits into z/OS, its relationship to JCL and submitted jobs, comparisons to JES3, and overviews of configurations, functions, customization, and interaction.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0002",
+      "level": 1,
+      "title": "Figures",
+      "start_page": 5,
+      "end_page": 6,
+      "parent_id": null,
+      "breadcrumb": "Figures",
+      "summary": "This section lists JES2 figures showing JES2's relationship to the base control program, RJE/NJE remote job entry configurations, networked processing systems, and job processing phases.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0003",
+      "level": 1,
+      "title": "About this document",
+      "start_page": 7,
+      "end_page": 8,
+      "parent_id": null,
+      "breadcrumb": "About this document",
+      "summary": "This section introduces z/OS JES2, covering its relationship to MVS, TSO/E, and related components, plus overviews of JES2 functions, device control, NJE, RJE, initialization, operations, customization, and diagnostics for system programmers and operators.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0004",
+          "level": 2,
+          "title": "Who should read this document",
+          "start_page": 7,
+          "end_page": 7,
+          "parent_id": "n0003",
+          "breadcrumb": "About this document > Who should read this document",
+          "summary": "This section identifies the target audience for a z/OS JES2 introduction: MVS system programmers, operators, data processing managers, or students unfamiliar with JES2 and its relationship to MVS, useful for deciding when to open the overview document.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "How to use this document",
+          "start_page": 7,
+          "end_page": 7,
+          "parent_id": "n0003",
+          "breadcrumb": "About this document > How to use this document",
+          "summary": "This section explains the document is a non-instructional JES2 overview for z/OS system programmers, operators, and students, recommending sequential reading to understand JES2's relationship to MVS, TSO/E, and its functions, device control, NJE, RJE, initialization, operations, customization, and diagnostics.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0006",
+          "level": 2,
+          "title": "Additional Information",
+          "start_page": 7,
+          "end_page": 8,
+          "parent_id": "n0003",
+          "breadcrumb": "About this document > Additional Information",
+          "summary": "This section lists related z/OS documentation (Introduction and Release Guide, Planning for Installation, Information Roadmap) with order numbers and descriptions for further reference.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0007",
+      "level": 1,
+      "title": "How to provide feedback to IBM",
+      "start_page": 9,
+      "end_page": 10,
+      "parent_id": null,
+      "breadcrumb": "How to provide feedback to IBM",
+      "summary": "This section explains how to provide feedback to IBM about the z/OS JES2 Introduction manual, including comments on clarity, accuracy, or completeness, and directs readers to the \"How to send feedback to IBM\" procedure.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0008",
+      "level": 1,
+      "title": "Summary of changes",
+      "start_page": 11,
+      "end_page": 12,
+      "parent_id": null,
+      "breadcrumb": "Summary of changes",
+      "summary": "This section documents terminology, maintenance, and editorial changes for z/OS JES2 Introduction 3.1, noting no technical changes and indicating updates with a vertical line.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0009",
+          "level": 2,
+          "title": "Summary of changes for z/OS JES2 Introduction for z/OS 3.1",
+          "start_page": 11,
+          "end_page": 12,
+          "parent_id": "n0008",
+          "breadcrumb": "Summary of changes > Summary of changes for z/OS JES2 Introduction for z/OS 3.1",
+          "summary": "This section documents terminology, maintenance, and editorial changes for z/OS JES2 Introduction for z/OS 3.1, noting no technical changes and indicating changes with a vertical line.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0010",
+      "level": 1,
+      "title": "Chapter\u00a01.\u00a0 Introduction to JES2",
+      "start_page": 13,
+      "end_page": 16,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2",
+      "summary": "This section introduces JES2 as the MVS job entry subsystem descended from HASP, covering its role in receiving, scheduling, and spooling jobs and output, its relationship to MVS and users, and key differences from JES3.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0011",
+          "level": 2,
+          "title": "What is a JES?",
+          "start_page": 13,
+          "end_page": 13,
+          "parent_id": "n0010",
+          "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > What is a JES?",
+          "summary": "This section defines a JES (job entry subsystem) as the MVS component that receives jobs, schedules them for processing, and controls output, covering JES2's HASP lineage, its role versus the MVS base control program, and key JES2 functions and JES2/JES3 differences.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0012",
+          "level": 2,
+          "title": "How JES2 fits into the z/OS system",
+          "start_page": 14,
+          "end_page": 14,
+          "parent_id": "n0010",
+          "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > How JES2 fits into the z/OS system",
+          "summary": "JES2 controls all z/OS job phases except processing\u2014input, conversion, output, print/punch, and purge\u2014while the base control program handles processing.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0013",
+          "level": 2,
+          "title": "Relationship of JES2 to JCL and submitted jobs",
+          "start_page": 15,
+          "end_page": 15,
+          "parent_id": "n0010",
+          "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Relationship of JES2 to JCL and submitted jobs",
+          "summary": "JES2 initialization statements let the system programmer control which user JCL-defined priorities and job parameters (time, storage, copies, form) JES2 acknowledges, with a three-level override hierarchy: user JCL, JCL defaults, then JES2 defaults.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0014",
+          "level": 2,
+          "title": "JES2 compared to JES3",
+          "start_page": 15,
+          "end_page": 15,
+          "parent_id": "n0010",
+          "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > JES2 compared to JES3",
+          "summary": "JES2 initialization statements let the system programmer control whether users' JCL-defined priorities and job parameters are acknowledged, with a three-level override hierarchy (user JCL, installation JCL, defaults). It also introduces JES2 versus JES3 differences for single versus multiple processors.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0015",
+          "level": 2,
+          "title": "Overview of JES2",
+          "start_page": 15,
+          "end_page": 16,
+          "parent_id": "n0010",
+          "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Overview of JES2",
+          "summary": "JES2 initialization statements let system programmers control user job priorities, JCL options, and job limits (time, storage, output copies, form), with a three-level override hierarchy from user JCL to JES2 defaults; also contrasts JES2 with JES3.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0016",
+              "level": 3,
+              "title": "JES2 configurations",
+              "start_page": 16,
+              "end_page": 16,
+              "parent_id": "n0015",
+              "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Overview of JES2 > JES2 configurations",
+              "summary": "This section covers JES2 processing configurations (single-processor, multi-access spool, Poly-JES, RJE, NJE), functional areas, customization via initialization statements and commands, and operator interaction through commands and messages.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0017",
+              "level": 3,
+              "title": "JES2 functions",
+              "start_page": 16,
+              "end_page": 16,
+              "parent_id": "n0015",
+              "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Overview of JES2 > JES2 functions",
+              "summary": "This section covers JES2 configuration options (single-processor, multi-access spool, Poly-JES, RJE, NJE), major functional areas (input/output control, scheduling, workload offloading, AFPs, multiple JES2 copies, security), customization facilities, and operator interaction via commands and messages.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0018",
+              "level": 3,
+              "title": "Customizing JES2",
+              "start_page": 16,
+              "end_page": 16,
+              "parent_id": "n0015",
+              "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Overview of JES2 > Customizing JES2",
+              "summary": "This section covers JES2 configuration options (single-processor, multi-access spool, Poly-JES, RJE, NJE), customizable functional areas, and customization via initialization statements, commands, exit points, and message changes.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0019",
+              "level": 3,
+              "title": "Interacting with JES2",
+              "start_page": 16,
+              "end_page": 16,
+              "parent_id": "n0015",
+              "breadcrumb": "Chapter\u00a01.\u00a0 Introduction to JES2 > Overview of JES2 > Interacting with JES2",
+              "summary": "This section covers JES2 operator interaction: two-way communication, messages for job/device status and resource constraints, and commands to query current system status.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0020",
+      "level": 1,
+      "title": "Chapter\u00a02.\u00a0 Scope of control and configurations",
+      "start_page": 17,
+      "end_page": 24,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations",
+      "summary": "This section covers JES2's control over spool data sets and DASD storage, spooling concepts, data integrity via checkpointing, and processing configurations including multi-access spool complexes, poly-JES, remote job entry, and network job entry.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0021",
+          "level": 2,
+          "title": "JES2 data set control",
+          "start_page": 17,
+          "end_page": 17,
+          "parent_id": "n0020",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 data set control",
+          "summary": "This section covers JES2's control of spool data sets on DASD, spooling concepts, data integrity and checkpointing, and processing configurations including multi-access spool, poly-JES, remote job entry, and network job entry.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0022",
+              "level": 3,
+              "title": "Spool data sets and spooling",
+              "start_page": 17,
+              "end_page": 17,
+              "parent_id": "n0021",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 data set control > Spool data sets and spooling",
+              "summary": "This section covers JES2 spooling concepts, spool data sets on DASD, data integrity and checkpointing, and processing configurations including multi-access spool, poly-JES, remote job entry, and network job entry.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0023",
+              "level": 3,
+              "title": "Maintaining integrity",
+              "start_page": 17,
+              "end_page": 17,
+              "parent_id": "n0021",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 data set control > Maintaining integrity",
+              "summary": "This section covers JES2 data set control and integrity: how JES2 manages spool data sets on DASD, spooling concepts, checkpointing, and processing configurations (multi-access spool, poly-JES, remote/network job entry) to maintain queue accuracy and system integrity.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0024",
+          "level": 2,
+          "title": "JES2 configurations",
+          "start_page": 18,
+          "end_page": 24,
+          "parent_id": "n0020",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations",
+          "summary": "JES2 checkpoint data set and checkpointing concepts: backup job/output queue copies on DASD or coupling facility, periodic updates, failure recovery, and dynamic checkpoint reconfiguration without restart.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0025",
+              "level": 3,
+              "title": "Single-system configuration",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0024",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations > Single-system configuration",
+              "summary": "This section defines JES2 single-system configuration (one processor/z/OS system) versus multi-system/MAS and poly-JES setups, covering shared spool/checkpoint data sets, common job and output queues, workload sharing, failover, and secondary subsystem restrictions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0026",
+              "level": 3,
+              "title": "Multiple-system configuration",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0024",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations > Multiple-system configuration",
+              "summary": "This section covers JES2 single-system versus multiple-system (MAS) configurations, including shared spool/checkpoint data sets, common job and output queues, independent processor operation, workload sharing, failover, and poly-JES primary/secondary subsystem concepts.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0027",
+              "level": 3,
+              "title": "Running multiple copies of JES2 (poly-JES)",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0024",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations > Running multiple copies of JES2 (poly-JES)",
+              "summary": "This section covers single-system versus multi-access spool (MAS) configurations, and poly-JES: running multiple concurrent JES2 subsystems with one primary and restricted secondary subsystems (e.g., TSO/E access only to primary).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0028",
+              "level": 3,
+              "title": "JES2 remote job entry (RJE)",
+              "start_page": 19,
+              "end_page": 21,
+              "parent_id": "n0024",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations > JES2 remote job entry (RJE)",
+              "summary": "This section covers JES2 single-system and multi-access spool (MAS) configurations, including shared spool/checkpoint data sets, common job and output queues, processor independence, failover, and poly-JES primary/secondary subsystem restrictions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0029",
+              "level": 3,
+              "title": "JES2 network job entry (NJE)",
+              "start_page": 22,
+              "end_page": 24,
+              "parent_id": "n0024",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Scope of control and configurations > JES2 configurations > JES2 network job entry (NJE)",
+              "summary": "This section covers JES2 NJE concepts: peer-to-peer networking linking multiple nodes (each a processor with local/remote devices sharing spool/checkpoint data sets), communication via ACF/VTAM (SNA/TCP/IP), CTCA or telecom links, and node/network topology.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0030",
+      "level": 1,
+      "title": "Chapter\u00a03.\u00a0 JES2 job processing and functions",
+      "start_page": 25,
+      "end_page": 30,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions",
+      "summary": "This section covers JES2's six-phase job processing lifecycle\u2014input, execution, output, and purge\u2014and how JES2 accepts jobs via input devices and internal readers, assigns job identifiers, and spools JCL and data to DASD spool data sets.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0031",
+          "level": 2,
+          "title": "Phases of job processing",
+          "start_page": 25,
+          "end_page": 26,
+          "parent_id": "n0030",
+          "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing",
+          "summary": "This section covers JES2's six job processing phases\u2014input, execution, output, and purge\u2014along with job queues (conversion, execution, output, hard-copy, purge), internal readers, spool data sets, and JES2's role across job entry, execution, and exit.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0032",
+              "level": 3,
+              "title": "Input phase",
+              "start_page": 25,
+              "end_page": 25,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Input phase",
+              "summary": "JES2 input phase: accepts jobs as input streams from card readers, remote terminals, other programs, job entry network nodes, and internal readers; covers job entry/input queues and related JES2 job processing concepts.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Conversion phase",
+              "start_page": 26,
+              "end_page": 26,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Conversion phase",
+              "summary": "The conversion phase covers JES2's converter program analyzing JCL, merging it with procedure library JCL, converting to converter/interpreter text, storing it on spool data sets, and issuing JCL error messages that route jobs to output instead of execution.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0034",
+              "level": 3,
+              "title": "Processing phase",
+              "start_page": 26,
+              "end_page": 26,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Processing phase",
+              "summary": "Covers the JES2 processing phase: JES2 responds to z/OS initiator requests, selects jobs from the job queue, and sends them to z/OS for execution, managing job flow by tracking each job's processing phase.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0035",
+              "level": 3,
+              "title": "Output phase",
+              "start_page": 27,
+              "end_page": 27,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Output phase",
+              "summary": "JES2 controls all SYSOUT processing: after a job finishes, it analyzes output by output class and device requirements, groups similar data sets, and queues output for print or punch processing, including local and network output handling.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0036",
+              "level": 3,
+              "title": "Hard-copy phase",
+              "start_page": 27,
+              "end_page": 27,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Hard-copy phase",
+              "summary": "Covers hard-copy phase: JES2 selects SYSOUT from output queues by output class, route code, and priority; handles local/remotely-attached device output and network job entry output transmission to other JES2 nodes.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0037",
+              "level": 3,
+              "title": "Purge phase",
+              "start_page": 27,
+              "end_page": 27,
+              "parent_id": "n0031",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > Phases of job processing > Purge phase",
+              "summary": "The purge phase covers JES2 job processing stages, including priority aging of waiting jobs, JES2-base control program communication via the subsystem interface, and SYSOUT output handling.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0038",
+          "level": 2,
+          "title": "JES2 capabilities and functions",
+          "start_page": 27,
+          "end_page": 30,
+          "parent_id": "n0030",
+          "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions",
+          "summary": "JES2 job processing: waiting-job priority escalation, subsystem interface communication with the base control program, SYSOUT output analysis and output-class grouping, and hard-copy phase output selection across local, remotely attached, and network output queues.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0039",
+              "level": 3,
+              "title": "Getting work out of z/OS",
+              "start_page": 28,
+              "end_page": 28,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Getting work out of z/OS",
+              "summary": "JES2 controls job output to local/remote printers, punches, and card readers via initialization statements, including PSF printers, and defines work selection criteria (job/output characteristics, priority, exact matches) to minimize device contention.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0040",
+              "level": 3,
+              "title": "Selecting work to maximize efficiency",
+              "start_page": 28,
+              "end_page": 28,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Selecting work to maximize efficiency",
+              "summary": "This section covers JES2 work selection for output devices: device initialization statement criteria, job/output characteristics, priority ordering, exact-match requirements, and output grouping via JCL or defaults to minimize contention and backlog.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0041",
+              "level": 3,
+              "title": "Offloading work and backing up the system",
+              "start_page": 29,
+              "end_page": 29,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Offloading work and backing up the system",
+              "summary": "JES2 spool offloading and reloading commands preserve jobs and SYSOUT across cold starts, migrations, DASD conversions, archiving, full-spool relief, and backups, with selection criteria like job number, class, destination, and disposition.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0042",
+              "level": 3,
+              "title": "Supporting advanced function presentation (AFP) printers",
+              "start_page": 29,
+              "end_page": 29,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Supporting advanced function presentation (AFP) printers",
+              "summary": "This section covers JES2 spool offload/reload for backup, migration, and cold-start preservation, including operator selection criteria, and AFP printer support via PSF and the functional subsystem interface for full-function and page mode printing.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0043",
+              "level": 3,
+              "title": "Providing security",
+              "start_page": 29,
+              "end_page": 29,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Providing security",
+              "summary": "This section covers JES2 spool offload/reload for backup, migration, cold starts, and full-spool relief, including selection criteria and operator commands, plus JES2/PSF support for AFP printers in full-function and page modes.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0044",
+              "level": 3,
+              "title": "Supporting APPC",
+              "start_page": 30,
+              "end_page": 30,
+              "parent_id": "n0038",
+              "breadcrumb": "Chapter\u00a03.\u00a0 JES2 job processing and functions > JES2 capabilities and functions > Supporting APPC",
+              "summary": "JES2 supports APPC transaction programs by processing their SYSOUT data sets; SYSOUT processing is its only APPC function.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0045",
+      "level": 1,
+      "title": "Chapter\u00a04.\u00a0 Customizing your JES2 system",
+      "start_page": 31,
+      "end_page": 34,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system",
+      "summary": "Chapter 4 covers customizing JES2 via initialization statements in the HASIPARM member, plus table pairs, IBM-defined exits, and installation-defined exits, explaining why direct source code modification is discouraged.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0046",
+          "level": 2,
+          "title": "JES2 initialization data set",
+          "start_page": 31,
+          "end_page": 31,
+          "parent_id": "n0045",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system > JES2 initialization data set",
+          "summary": "This section covers customizing JES2 via the initialization data set (HASIPARM in SYS1.SHASSAMP) with ~70 initialization statements to define output devices, job classes, spool environment, checkpoint data sets, and trace facility, plus table pairs and IBM- or installation-defined exits for changes beyond initialization statements.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0047",
+              "level": 3,
+              "title": "Minimum required statements",
+              "start_page": 31,
+              "end_page": 31,
+              "parent_id": "n0046",
+              "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system > JES2 initialization data set > Minimum required statements",
+              "summary": "This section covers JES2 initialization data set customization using approximately 70 initialization statements in the HASIPARM member to define output devices, job classes, spool environment, and checkpoint data sets, plus table pairs and IBM/installation-defined exits for modifying JES2 processing without source code changes.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0048",
+          "level": 2,
+          "title": "JES2 table pairs",
+          "start_page": 32,
+          "end_page": 32,
+          "parent_id": "n0045",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system > JES2 table pairs",
+          "summary": "JES2 table pairs let you customize JES2 by extending default tables with user tables to add, change, or delete commands, messages, initialization statements, and parameters, generally with less error risk than installation exits.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0049",
+          "level": 2,
+          "title": "JES2 IBM-defined exits",
+          "start_page": 32,
+          "end_page": 32,
+          "parent_id": "n0045",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system > JES2 IBM-defined exits",
+          "summary": "This section covers JES2 table pairs (default vs. user tables for extending, changing, or deleting processing, commands, parameters, and messages) and IBM-defined exits (exit points, up to 256 exits, installation-written routines invoked at strategic JES2 processing locations).",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0050",
+          "level": 2,
+          "title": "JES2 installation-defined exits",
+          "start_page": 33,
+          "end_page": 34,
+          "parent_id": "n0045",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Customizing your JES2 system > JES2 installation-defined exits",
+          "summary": "JES2 installation-defined exits: defining custom exits via exit points in JES2 code or exit routines, versus IBM-defined exits, with references to coding conventions, macros, and packaging.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0051",
+      "level": 1,
+      "title": "Chapter\u00a05.\u00a0 Interacting with JES2",
+      "start_page": 35,
+      "end_page": 38,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2",
+      "summary": "Chapter 5 covers JES2 operator commands for interactive control, status queries, and dynamic reconfiguration of devices and functions, including automation via NetView/SA z/OS, plus message-based diagnostics and recovery.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0052",
+          "level": 2,
+          "title": "JES2 operations",
+          "start_page": 35,
+          "end_page": 36,
+          "parent_id": "n0051",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations",
+          "summary": "JES2 interactive operator commands for querying device/function status and dynamically changing configuration, starting/stopping printers, enabling diagnostics like tracing, controlling network lines, and automating via NetView/SA z/OS, with messages and commands documented separately.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0053",
+              "level": 3,
+              "title": "Operator control",
+              "start_page": 35,
+              "end_page": 35,
+              "parent_id": "n0052",
+              "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations > Operator control",
+              "summary": "JES2 operator control commands let operators and system programmers interactively query device/function status and alter most initialization definitions, start/stop printers, implement exits, and control network lines, with messages and commands documented in z/OS JES2 Commands and Messages.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0054",
+                  "level": 4,
+                  "title": "Stopping and restarting JES2",
+                  "start_page": 35,
+                  "end_page": 35,
+                  "parent_id": "n0053",
+                  "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations > Operator control > Stopping and restarting JES2",
+                  "summary": "This section covers JES2 operator commands for interactive control, status queries, and dynamic reconfiguration of devices, functions, and network lines, including automation via NetView/SA z/OS and security restrictions.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0055",
+                  "level": 4,
+                  "title": "JES2 commands",
+                  "start_page": 36,
+                  "end_page": 36,
+                  "parent_id": "n0053",
+                  "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations > Operator control > JES2 commands",
+                  "summary": "JES2 operator commands use a `$` prefix via MVS console or initialization data set to add/delete subsystems, modify processing, control devices, assign units, and display definitions; automatic command processing schedules commands at times or intervals.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0056",
+              "level": 3,
+              "title": "Automatic commands",
+              "start_page": 36,
+              "end_page": 36,
+              "parent_id": "n0052",
+              "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations > Automatic commands",
+              "summary": "This section covers JES2 automatic commands: operator-specified commands or command strings that execute automatically at scheduled times or intervals (e.g., daily via the initialization data set) to display status or reduce manual operator workload.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0057",
+              "level": 3,
+              "title": "Automating JES2 operations",
+              "start_page": 36,
+              "end_page": 36,
+              "parent_id": "n0052",
+              "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 operations > Automating JES2 operations",
+              "summary": "JES2 operator commands (prefixed with `$`) control initialization, device assignment, and subsystem operations; automatic command processing schedules single or complex command strings at specific times or intervals to reduce operator workload.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0058",
+          "level": 2,
+          "title": "JES2 communication mechanisms",
+          "start_page": 37,
+          "end_page": 38,
+          "parent_id": "n0051",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 communication mechanisms",
+          "summary": "JES2 tracing facility (255 trace types, operator-controlled activation, unformatted dumps or formatted output) and JES2-IPCS formatting for interactive diagnosis of storage dumps and control blocks.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0059",
+              "level": 3,
+              "title": "JES2 Tracing Facility",
+              "start_page": 37,
+              "end_page": 37,
+              "parent_id": "n0058",
+              "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 communication mechanisms > JES2 Tracing Facility",
+              "summary": "The JES2 tracing facility records register contents and data at defined trace points (up to 255 trace types), activated via initialization statements and operator commands for short-term diagnostics, with output available as unformatted dump tables or formatted system output; JES2-IPCS formatting provides menu-driven interactive selection and display of control blocks for error diagnosis.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0060",
+              "level": 3,
+              "title": "JES2-IPCS formatting",
+              "start_page": 37,
+              "end_page": 38,
+              "parent_id": "n0058",
+              "breadcrumb": "Chapter\u00a05.\u00a0 Interacting with JES2 > JES2 communication mechanisms > JES2-IPCS formatting",
+              "summary": "This section covers JES2 communication mechanisms: the optional JES2 tracing facility (255 trace types, operator-controlled, for diagnostics) and JES2-IPCS formatting, a menu-driven interactive facility for selecting, formatting, and displaying control blocks from storage dumps.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0061",
+      "level": 1,
+      "title": "Appendix\u00a0A.\u00a0 JES2 Publications",
+      "start_page": 39,
+      "end_page": 40,
+      "parent_id": null,
+      "breadcrumb": "Appendix\u00a0A.\u00a0 JES2 Publications",
+      "summary": "This appendix lists JES2 publications covering initialization/tuning statements and parameters, operator commands, messages, installation exits, macros, and diagnostic procedures for system programmers.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0062",
+      "level": 1,
+      "title": "Appendix\u00a0B.\u00a0 Accessibility",
+      "start_page": 41,
+      "end_page": 42,
+      "parent_id": null,
+      "breadcrumb": "Appendix\u00a0B.\u00a0 Accessibility",
+      "summary": "This section covers accessibility of z/OS JES2 documentation, pointing to IBM Documentation for z/OS and how to send accessibility feedback to IBM.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0063",
+      "level": 1,
+      "title": "Notices",
+      "start_page": 43,
+      "end_page": 46,
+      "parent_id": null,
+      "breadcrumb": "Notices",
+      "summary": "Legal/licensing notices for the z/OS JES2 introduction: IBM product availability, patent licensing inquiries, warranty disclaimers, and documentation accuracy/hyperlink caveats.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0064",
+          "level": 2,
+          "title": "Terms and conditions for product documentation",
+          "start_page": 44,
+          "end_page": 44,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > Terms and conditions for product documentation",
+          "summary": "This section covers legal notices and terms for IBM product documentation, including licensing agreements, performance data disclaimers, non-IBM product disclaimers, and copyright permissions for sample programs.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0065",
+          "level": 2,
+          "title": "IBM Online Privacy Statement",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > IBM Online Privacy Statement",
+          "summary": "This section covers IBM's Online Privacy Statement regarding cookies and technologies used to collect product usage and personally identifiable information, including session cookies, single sign-on, and data collection compliance.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0066",
+          "level": 2,
+          "title": "Policy for unsupported hardware",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > Policy for unsupported hardware",
+          "summary": "This section covers IBM's policy on unsupported hardware for z/OS JES2, including licensing, distribution, export, and warranty disclaimers, plus cookie and privacy notice language for IBM software offerings.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0067",
+          "level": 2,
+          "title": "Minimum supported hardware",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > Minimum supported hardware",
+          "summary": "This section covers minimum supported hardware requirements for z/OS JES2, including the hardware components and configurations needed to install and run JES2.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0068",
+          "level": 2,
+          "title": "Programming Interface Information",
+          "start_page": 46,
+          "end_page": 46,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > Programming Interface Information",
+          "summary": "This section covers notices for the z/OS JES2 Introduction, including that the publication is not intended as programming interface documentation, trademark/copyright information, and references to software support lifecycle and supported hardware.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0069",
+          "level": 2,
+          "title": "Trademarks",
+          "start_page": 46,
+          "end_page": 46,
+          "parent_id": "n0063",
+          "breadcrumb": "Notices > Trademarks",
+          "summary": "This section covers trademark and legal notices for z/OS JES2 documentation, including IBM and third-party trademark attributions, software lifecycle support references, and a note that the publication's content is not a programming interface for JES2.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0070",
+      "level": 1,
+      "title": "Index",
+      "start_page": 47,
+      "end_page": 52,
+      "parent_id": null,
+      "breadcrumb": "Index",
+      "summary": "Index for the z/OS JES2 introduction, covering JES2 commands, operator control, job phases, configuration, exits, customization, and related concepts.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0071",
+          "level": 2,
+          "title": "A",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > A",
+          "summary": "Index entry for JES2 (z/OS) covering A\u2013E concepts: accessibility, aging priority, APPC, BSC protocol, commands (automatic/operator/prefix), configuration, checkpoint data set, cold start, exits, and initialization.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0072",
+          "level": 2,
+          "title": "B",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > B",
+          "summary": "Index entry for JES2 (z/OS) covering B terms: BSC (binary synchronous communication) JES2 protocol, capability of JES2, CBPDO, checkpoint data set/reconfiguration dialog, cold start, automatic JES2 commands and prefix character, and operator commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0073",
+          "level": 2,
+          "title": "C",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > C",
+          "summary": "Index entry for JES2 (z/OS) covering C topics: JES2 capabilities, centralized/independent control, command prefix and operator commands, checkpoint data set and reconfiguration, configuration of single/multiple processors, and CBPDO customization.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0074",
+          "level": 2,
+          "title": "D",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > D",
+          "summary": "Index entry for JES2 concepts beginning with D, including data sets (checkpoint, initialization sample), devices, diagnostic tools (IPCS, trace), and checkpoint reconfiguration dialog.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0075",
+          "level": 2,
+          "title": "E",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > E",
+          "summary": "Index entry for JES2 covering E terms: exit points (IBM-defined and installation-defined), exit point definition, and extension of a JES2 complex.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0076",
+          "level": 2,
+          "title": "F",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > F",
+          "summary": "Index entry for JES2 (z/OS) covering F-section topics: FSS (functional subsystem) support and JES2 function overview, including hard-copy job phases and related JES2 concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0077",
+          "level": 2,
+          "title": "H",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > H",
+          "summary": "Index entry for \"H\" covering HASP (Houston Automatic Spooling Priority) definition and hard-copy job phase in JES2.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0078",
+          "level": 2,
+          "title": "I",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > I",
+          "summary": "Index entry for z/OS JES2 covering commands, operator commands, initialization statements, configuration, exits, and key JES2 concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0079",
+          "level": 2,
+          "title": "J",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > J",
+          "summary": "JES2 introduction covering job scheduling, job phases (input, conversion, processing, output, purge), print/punch modes, NJE/RJE remote job entry, security (RACF/SAF), operator commands, and JES2 configurations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0080",
+          "level": 2,
+          "title": "K",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > K",
+          "summary": "Index entry for \"K\" covering keyboard navigation, PF keys, and shortcut keys (page 29) in the z/OS JES2 Introduction manual.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0081",
+          "level": 2,
+          "title": "L",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > L",
+          "summary": "Index entry for \"L\" covering JES2 local device, local complex, local output processing, and related JES2 concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0082",
+          "level": 2,
+          "title": "M",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > M",
+          "summary": "Index entry for \"M\" covering JES2 modification of installation-written definitions, multiple system configuration, and related JES2 concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0083",
+          "level": 2,
+          "title": "N",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > N",
+          "summary": "Index entry for JES2 covering job entry, scheduling, and processing phases (input, output, purge), plus NJE/RJE, security (RACF/SAF), and navigation commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0084",
+          "level": 2,
+          "title": "O",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > O",
+          "summary": "Index entry for \"O\" covering JES2 operation, operator control of JES2, output control, and automatic operation concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0085",
+          "level": 2,
+          "title": "P",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > P",
+          "summary": "Index entry for JES2 covering job phases (conversion, input, processing, output, purge, hard-copy), print/punch modes, operator commands and prefix character, and JES2 security (RACF/SAF).",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0086",
+          "level": 2,
+          "title": "R",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > R",
+          "summary": "Index entry for JES2 covering job entry, scheduling, and processing phases (input, output, purge), plus NJE/RJE networking, security (RACF/SAF), and operator commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0087",
+          "level": 2,
+          "title": "S",
+          "start_page": 48,
+          "end_page": 48,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > S",
+          "summary": "Index entry for \"S\" covering JES2 security (SAF/RACF), scope of control and configurations, and SDLC JES2 protocol references.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0088",
+          "level": 2,
+          "title": "T",
+          "start_page": 49,
+          "end_page": 49,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > T",
+          "summary": "Index entry for \"T\" covering JES2 concepts including table pairs for customization, terminal types (remote), trace, and transaction program APPC SYSOUT support.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0089",
+          "level": 2,
+          "title": "U",
+          "start_page": 49,
+          "end_page": 49,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > U",
+          "summary": "Index entry for \"U\" covering JES2 user interface concepts: ISPF and TSO/E interfaces, plus related terms like user tables and JES2 initialization.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0090",
+          "level": 2,
+          "title": "V",
+          "start_page": 49,
+          "end_page": 49,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > V",
+          "summary": "Index entry for \"V\" covering VM/RSCS and VSE/POWER in the NJE network, plus VTAM as an NJE access method.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0091",
+          "level": 2,
+          "title": "W",
+          "start_page": 49,
+          "end_page": 52,
+          "parent_id": "n0070",
+          "breadcrumb": "Index > W",
+          "summary": "Index entry for \"W\" covering warm start of JES2 (procedure and concepts) and work selection, useful when opening this section to learn warm-start procedures or work selection in JES2.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2785 @@
+{
+  "manual_id": "adabas_8.6.1_concepts_and_facilities_mf",
+  "category": "software-ag/adabas",
+  "title": "Adabas 8.6.1 Concepts and Facilities MF",
+  "source_pdf": "software-ag/adabas/Adabas_8.6.1_Concepts_and_Facilities_MF.pdf",
+  "page_count": 154,
+  "toc_count": 227,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "Concepts and Facilities",
+      "start_page": 1,
+      "end_page": 2,
+      "parent_id": null,
+      "breadcrumb": "Concepts and Facilities",
+      "summary": "This section covers Adabas 8.6.1 concepts and facilities, including product scope, licensing, and legal notices for the database management system.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0002",
+      "level": 1,
+      "title": "Table of Contents",
+      "start_page": 3,
+      "end_page": 4,
+      "parent_id": null,
+      "breadcrumb": "Table of Contents",
+      "summary": "Table of contents for Adabas 8.6.1 concepts and facilities manual, covering documentation conventions, Adabas overview, design entities and database components, and using Adabas for program access and integrity.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0003",
+      "level": 1,
+      "title": "Preface",
+      "start_page": 5,
+      "end_page": 6,
+      "parent_id": null,
+      "breadcrumb": "Preface",
+      "summary": "Preface introducing Adabas, Software GmbH's adaptable DBMS: overview of operating environments, database structures, design/access, utilities, licensing, security, and optional extensions.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0004",
+      "level": 1,
+      "title": "1 About this Documentation",
+      "start_page": 7,
+      "end_page": 10,
+      "parent_id": null,
+      "breadcrumb": "1 About this Documentation",
+      "summary": "This section explains documentation conventions (bold, monospace, italic, braces, pipes, brackets, ellipses) and where to find product documentation, training, Tech Community, and support resources.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "Document Conventions",
+          "start_page": 8,
+          "end_page": 8,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Document Conventions",
+          "summary": "This section explains documentation conventions: bold for service names/APIs/classes, monospace for typed text, code, and messages, plus syntax notation for variables, required choices in braces, alternatives, and optional elements.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0006",
+          "level": 2,
+          "title": "Online Information and Support",
+          "start_page": 8,
+          "end_page": 8,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Online Information and Support",
+          "summary": "This section covers documentation conventions (bold, monospace, italics, braces, pipes, ellipses) and online support resources including product documentation, training, and Tech Community links.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0007",
+          "level": 2,
+          "title": "Data Protection",
+          "start_page": 9,
+          "end_page": 10,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Data Protection",
+          "summary": "This section covers data protection and GDPR compliance for Software AG products, noting that personal data processing steps are documented in respective administration documentation.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0008",
+      "level": 1,
+      "title": "2 Adabas Is . . .",
+      "start_page": 11,
+      "end_page": 20,
+      "parent_id": null,
+      "breadcrumb": "2 Adabas Is . . .",
+      "summary": "Adabas is a high-performance, multithreaded mainframe DBMS covering operational highlights (high availability, storage optimization, performance, fault tolerance), operating environments, supported data models, operating structure, and running Adabas.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0009",
+          "level": 2,
+          "title": "Operational Highlights",
+          "start_page": 12,
+          "end_page": 12,
+          "parent_id": "n0008",
+          "breadcrumb": "2 Adabas Is . . . > Operational Highlights",
+          "summary": "This section covers Adabas operational highlights: high availability with dynamic space management and online backup/restore, storage space optimization via compression, performance tuning parameters modifiable while active, and automatic fault tolerance recovery after abnormal termination.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0010",
+              "level": 3,
+              "title": "High Availability",
+              "start_page": 12,
+              "end_page": 12,
+              "parent_id": "n0009",
+              "breadcrumb": "2 Adabas Is . . . > Operational Highlights > High Availability",
+              "summary": "This section covers Adabas high availability: 24/7 operation with dynamic space management, online file load/unload, backup/restore, and performance analysis without interrupting the active database.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0011",
+              "level": 3,
+              "title": "Storage Space Optimization",
+              "start_page": 12,
+              "end_page": 12,
+              "parent_id": "n0009",
+              "breadcrumb": "2 Adabas Is . . . > Operational Highlights > Storage Space Optimization",
+              "summary": "This section covers Adabas storage space optimization via data compression to reduce disk space and improve I/O efficiency, with dynamic space management.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0012",
+              "level": 3,
+              "title": "Performance",
+              "start_page": 12,
+              "end_page": 12,
+              "parent_id": "n0009",
+              "breadcrumb": "2 Adabas Is . . . > Operational Highlights > Performance",
+              "summary": "This section covers Adabas performance highlights, including set-up parameters for fine-tuning the database operating environment, many of which can be modified while the database is active.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0013",
+              "level": 3,
+              "title": "Fault Tolerance",
+              "start_page": 12,
+              "end_page": 12,
+              "parent_id": "n0009",
+              "breadcrumb": "2 Adabas Is . . . > Operational Highlights > Fault Tolerance",
+              "summary": "Adabas automatically recovers after abnormal database or system termination, checking at startup whether the previous termination was clean or an active transaction was interrupted, and automatically resetting uncompleted transactions to maintain database consistency.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0014",
+          "level": 2,
+          "title": "Operating Environments",
+          "start_page": 13,
+          "end_page": 13,
+          "parent_id": "n0008",
+          "breadcrumb": "2 Adabas Is . . . > Operating Environments",
+          "summary": "This section covers Adabas's supported operating environments and platforms, mainframe telecommunication interfaces (TSO, CICS, IMS/DC, TP monitors like Complete), distributed processing via Entire Net-Work, network access line drivers (VTAM, CTCA, FCTC, TCP/IP, XCF), and Adabas's relational-like data model.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0015",
+          "level": 2,
+          "title": "Supported Data Models",
+          "start_page": 13,
+          "end_page": 13,
+          "parent_id": "n0008",
+          "breadcrumb": "2 Adabas Is . . . > Supported Data Models",
+          "summary": "This section covers Adabas's supported operating environments and distributed/network access via line drivers, plus its relational-like data model: table-based records/fields, logical file links, physical relationship storage, repeating groups, and dynamic data independence.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0016",
+          "level": 2,
+          "title": "Operating Structure",
+          "start_page": 14,
+          "end_page": 17,
+          "parent_id": "n0008",
+          "breadcrumb": "2 Adabas Is . . . > Operating Structure",
+          "summary": "This section covers Adabas's operating structure: the nucleus (drives Adabas, coordinates work, translates user statements into commands), I/O buffer (caches frequently used data blocks, accumulates updates), and threads, plus data storage, associator, work, utilities, user programs, and TP monitors.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0017",
+              "level": 3,
+              "title": "Nucleus, I/O Buffer, and Threads",
+              "start_page": 15,
+              "end_page": 15,
+              "parent_id": "n0016",
+              "breadcrumb": "2 Adabas Is . . . > Operating Structure > Nucleus, I/O Buffer, and Threads",
+              "summary": "This section covers the Adabas nucleus (drives Adabas, coordinates work, translates user statements into commands), the resizable I/O buffer (caches frequently used blocks, accumulates updates), and multithreaded processing (up to 250 8-KB threads, automatic switching on I/O suspension).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0018",
+              "level": 3,
+              "title": "Data Storage, Associator, and Work",
+              "start_page": 16,
+              "end_page": 16,
+              "parent_id": "n0016",
+              "breadcrumb": "2 Adabas Is . . . > Operating Structure > Data Storage, Associator, and Work",
+              "summary": "This section describes Adabas's physical disk components\u2014Data Storage (raw compressed data), Associator (data relationships), and Work area (data protection and temporary storage)\u2014plus utilities, user programs, and bridge products.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0019",
+              "level": 3,
+              "title": "Utilities, User Programs, and TP Monitors",
+              "start_page": 16,
+              "end_page": 17,
+              "parent_id": "n0016",
+              "breadcrumb": "2 Adabas Is . . . > Operating Structure > Utilities, User Programs, and TP Monitors",
+              "summary": "This section covers Adabas utilities (online/batch programs for loading, backup/restore, modification, and audit), user programs calling Adabas via direct call interface or Natural/4GL, and trigger/stored procedure facilities.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0020",
+                  "level": 4,
+                  "title": "Utilities",
+                  "start_page": 16,
+                  "end_page": 16,
+                  "parent_id": "n0019",
+                  "breadcrumb": "2 Adabas Is . . . > Operating Structure > Utilities, User Programs, and TP Monitors > Utilities",
+                  "summary": "This section covers Adabas utilities (online/batch programs for loading, backup/restore, modification, audit/tuning), user programs calling Adabas via direct call interface or Natural/SQL, and Adabas bridges for VSAM, DL/I, and IMS/DB data transfer.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0021",
+                  "level": 4,
+                  "title": "User Programs",
+                  "start_page": 16,
+                  "end_page": 16,
+                  "parent_id": "n0019",
+                  "breadcrumb": "2 Adabas Is . . . > Operating Structure > Utilities, User Programs, and TP Monitors > User Programs",
+                  "summary": "This section covers Adabas user programs: batch/online programs written in Natural or other 4GLs, or Assembler/3GLs using the Adabas direct call interface with parameter lists for buffer data transfer, plus references to Native SQL, SQL Gateway, and bridge products.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0022",
+                  "level": 4,
+                  "title": "Special User Programs: Triggers and Stored Procedures",
+                  "start_page": 17,
+                  "end_page": 17,
+                  "parent_id": "n0019",
+                  "breadcrumb": "2 Adabas Is . . . > Operating Structure > Utilities, User Programs, and TP Monitors > Special User Programs: Triggers and Stored Procedures",
+                  "summary": "This section covers Adabas special user programs: triggers (event-driven programs for referential integrity) and stored procedures (client-called programs stored in Adabas files to reduce data traffic), plus the Adabas API, TP monitors, Adalinks, and the ADAUSER batch module.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0023",
+                  "level": 4,
+                  "title": "TP Monitors, Adalinks, and the Adabas API",
+                  "start_page": 17,
+                  "end_page": 17,
+                  "parent_id": "n0019",
+                  "breadcrumb": "2 Adabas Is . . . > Operating Structure > Utilities, User Programs, and TP Monitors > TP Monitors, Adalinks, and the Adabas API",
+                  "summary": "This section covers Adabas special user programs (triggers and stored procedures) and the Adabas API, including TP monitors, Adalinks, and batch API/ADAUSER linking for mainframe batch and online operations.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0024",
+          "level": 2,
+          "title": "Running Adabas",
+          "start_page": 18,
+          "end_page": 20,
+          "parent_id": "n0008",
+          "breadcrumb": "2 Adabas Is . . . > Running Adabas",
+          "summary": "This section covers Adabas session types (nucleus, user, utility), storage areas, single-user vs. multiuser modes, and ADARUN startup parameters that define and start the Adabas operating environment.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0025",
+              "level": 3,
+              "title": "Session Types",
+              "start_page": 18,
+              "end_page": 18,
+              "parent_id": "n0024",
+              "breadcrumb": "2 Adabas Is . . . > Running Adabas > Session Types",
+              "summary": "This section covers Adabas session types\u2014Adabas, user, and utility sessions\u2014along with storage areas and single-user/multiuser modes of operation, including ADARUN startup parameters and session control.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0026",
+              "level": 3,
+              "title": "Storage Areas",
+              "start_page": 18,
+              "end_page": 18,
+              "parent_id": "n0024",
+              "breadcrumb": "2 Adabas Is . . . > Running Adabas > Storage Areas",
+              "summary": "This section covers Adabas session types (nucleus, user, utility), storage areas (OS-defined, e.g., z/OS address space/dataspace/hiperspace/64-bit virtual space), and modes of operation (single-user/multiuser), including ADARUN startup parameters.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0027",
+              "level": 3,
+              "title": "Modes of Operation",
+              "start_page": 18,
+              "end_page": 19,
+              "parent_id": "n0024",
+              "breadcrumb": "2 Adabas Is . . . > Running Adabas > Modes of Operation",
+              "summary": "This section covers Adabas session types (nucleus, user, utility), storage areas, and single-user vs. multiuser modes of operation, including ADARUN startup parameters and when the nucleus must be active.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0028",
+              "level": 3,
+              "title": "ADARUN Startup Parameters",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0024",
+              "breadcrumb": "2 Adabas Is . . . > Running Adabas > ADARUN Startup Parameters",
+              "summary": "ADARUN startup parameters define and start the Adabas operating environment and utilities, loading the ADAIOR module, interpreting parameter statements, and loading/modifying nucleus or utility modules; also covers session control via operator commands, ADADBS OPERCOM, and direct call commands.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0029",
+              "level": 3,
+              "title": "Session Control",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0024",
+              "breadcrumb": "2 Adabas Is . . . > Running Adabas > Session Control",
+              "summary": "ADARUN startup parameters in DDCARD load the Adabas environment and nucleus/utility modules; session control covers operator commands, ADADBS OPERCOM, and direct call commands for monitoring, terminating, logging, and changing Adabas sessions and parameters.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0030",
+      "level": 1,
+      "title": "3 Adabas Design",
+      "start_page": 21,
+      "end_page": 64,
+      "parent_id": null,
+      "breadcrumb": "3 Adabas Design",
+      "summary": "This section covers Adabas design concepts including entities (field, record, file, database), Adabas limits, space management, database components/files, record and field definitions, the Parallel Participant Table (PPT), and spanned records.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0031",
+          "level": 2,
+          "title": "Adabas Entities",
+          "start_page": 22,
+          "end_page": 22,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Adabas Entities",
+          "summary": "This section defines Adabas entities\u2014field, record, file, and database\u2014and lists mainframe Adabas limits (e.g., max databases, files per database, records per file, fields per record) plus spanned records.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0032",
+              "level": 3,
+              "title": "Adabas Limits",
+              "start_page": 22,
+              "end_page": 22,
+              "parent_id": "n0031",
+              "breadcrumb": "3 Adabas Design > Adabas Entities > Adabas Limits",
+              "summary": "This section covers Adabas design entities (field, record, file, database) and mainframe Adabas limits, including maximum databases, blocks per database, files per database, records per file, fields per record, uncompressed/compressed record length, and spanned records.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Adabas Space Management",
+              "start_page": 23,
+              "end_page": 23,
+              "parent_id": "n0031",
+              "breadcrumb": "3 Adabas Design > Adabas Entities > Adabas Space Management",
+              "summary": "This section covers Adabas space management concepts: database space segmented into logical files with dynamic allocation from a free space pool, physical data set segmentation, and database components (Data Storage, Associator, Work), including Data Storage blocks, RABNs, and ISNs.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0034",
+          "level": 2,
+          "title": "Database Components",
+          "start_page": 23,
+          "end_page": 31,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Database Components",
+          "summary": "This section covers Adabas space management (dynamic allocation, data sets) and the three database components\u2014Data Storage (blocks, RABNs, ISNs, padding, compression), Associator, and Work\u2014used to separate data from access structures.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0035",
+              "level": 3,
+              "title": "Data Storage",
+              "start_page": 23,
+              "end_page": 25,
+              "parent_id": "n0034",
+              "breadcrumb": "3 Adabas Design > Database Components > Data Storage",
+              "summary": "Data Storage is Adabas's compressed data component, divided into blocks identified by 3- or 4-byte RABNs containing physical records with ISNs, padding, free space reuse, compression, and dynamic space allocation.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0036",
+                  "level": 4,
+                  "title": "Free Space and Space Reusage",
+                  "start_page": 24,
+                  "end_page": 24,
+                  "parent_id": "n0035",
+                  "breadcrumb": "3 Adabas Design > Database Components > Data Storage > Free Space and Space Reusage",
+                  "summary": "Adabas free space allocation (1\u201390%, default 10%) reserves padding per block so records can expand without migrating; when records migrate or are deleted, free space opens between the last record and padding, and Adabas can be instructed to reuse this free space to reduce physical block reads.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0037",
+                  "level": 4,
+                  "title": "Compression",
+                  "start_page": 25,
+                  "end_page": 25,
+                  "parent_id": "n0035",
+                  "breadcrumb": "3 Adabas Design > Database Components > Data Storage > Compression",
+                  "summary": "This section covers Adabas data compression concepts: default compression, null suppression, fixed format, and forward/prefix index compression, including field-level options, ADALOD/ADAORD utilities, and storage/I/O efficiency.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0038",
+                  "level": 4,
+                  "title": "Dynamically Increasing Data Storage Space",
+                  "start_page": 26,
+                  "end_page": 26,
+                  "parent_id": "n0035",
+                  "breadcrumb": "3 Adabas Design > Database Components > Data Storage > Dynamically Increasing Data Storage Space",
+                  "summary": "Covers dynamically increasing Adabas Data Storage space without outage by extending the last data set or allocating/formatting a new one, plus Associator structure (GCBs, FCBs).",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0039",
+              "level": 3,
+              "title": "Associator",
+              "start_page": 26,
+              "end_page": 29,
+              "parent_id": "n0034",
+              "breadcrumb": "3 Adabas Design > Database Components > Associator",
+              "summary": "The Associator is an organizational unit storing structures for accessing Data Storage data, including general control blocks, file control blocks, and tables like the FDT, FST, and PPT.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0040",
+                  "level": 4,
+                  "title": "Inverted Lists",
+                  "start_page": 27,
+                  "end_page": 28,
+                  "parent_id": "n0039",
+                  "breadcrumb": "3 Adabas Design > Database Components > Associator > Inverted Lists",
+                  "summary": "This section covers Adabas inverted lists built per descriptor/key field, organized by descriptor value rather than ISN, comprising a normal index (NI) plus up to 14 upper indexes (UIs) for efficient search and logical-sequence record retrieval.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0041",
+                  "level": 4,
+                  "title": "Address Converter",
+                  "start_page": 29,
+                  "end_page": 29,
+                  "parent_id": "n0039",
+                  "breadcrumb": "3 Adabas Design > Database Components > Associator > Address Converter",
+                  "summary": "The Address Converter maps record ISNs to relative Adabas block numbers (RABNs) in Data Storage, using ISN position as index; it auto-updates on record moves/deletes, with a secondary converter for spanned records.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0042",
+                  "level": 4,
+                  "title": "Dynamically Increasing Associator Space",
+                  "start_page": 30,
+                  "end_page": 30,
+                  "parent_id": "n0039",
+                  "breadcrumb": "3 Adabas Design > Database Components > Associator > Dynamically Increasing Associator Space",
+                  "summary": "Covers dynamically increasing Associator space without database outage by extending the last Associator data set or adding a new one, including allocation and formatting steps.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0043",
+              "level": 3,
+              "title": "Work",
+              "start_page": 30,
+              "end_page": 30,
+              "parent_id": "n0034",
+              "breadcrumb": "3 Adabas Design > Database Components > Work",
+              "summary": "Work area stores autorestart/autobackout data protection info, search command intermediate and final ISN lists, and two-phase commit data; also covers dynamically increasing Associator space without Adabas restart.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0044",
+              "level": 3,
+              "title": "Other Components",
+              "start_page": 30,
+              "end_page": 31,
+              "parent_id": "n0034",
+              "breadcrumb": "3 Adabas Design > Database Components > Other Components",
+              "summary": "This section covers Adabas design components: inverted lists using ISNs, dynamically increasing Associator space without outage, the Work area (data protection, search results, two-phase commit), Sort and Temp areas for utilities, and optional logs like CLOG.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0045",
+                  "level": 4,
+                  "title": "Sort and Temp Areas",
+                  "start_page": 31,
+                  "end_page": 31,
+                  "parent_id": "n0044",
+                  "breadcrumb": "3 Adabas Design > Database Components > Other Components > Sort and Temp Areas",
+                  "summary": "Covers sort and temp data sets required by Adabas utilities (ADAINV, ADALOD) for sorting/intermediate storage, plus optional logs: CLOG (command log, CLOGLAYOUT=5/8 timestamps), PLOG (before/after images for recovery), and RLOG (recovery job stream info).",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0046",
+                  "level": 4,
+                  "title": "Logs",
+                  "start_page": 31,
+                  "end_page": 31,
+                  "parent_id": "n0044",
+                  "breadcrumb": "3 Adabas Design > Database Components > Other Components > Logs",
+                  "summary": "The Logs section covers optional Adabas logs: CLOG (command audit/debugging with CLOGLAYOUT=5/8 timestamp formats), PLOG (before/after images for restart recovery), and RLOG (recovery job stream info for ADARAI), plus sort/temp data sets for utilities like ADAINV and ADALOD.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0047",
+          "level": 2,
+          "title": "Database Files",
+          "start_page": 32,
+          "end_page": 35,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Database Files",
+          "summary": "This section covers Adabas database files (system, coupled, and structuring files), file numbering limits, ADALOD loading, and physical/logical file coupling concepts.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0048",
+              "level": 3,
+              "title": "System Files",
+              "start_page": 32,
+              "end_page": 32,
+              "parent_id": "n0047",
+              "breadcrumb": "3 Adabas Design > Database Files > System Files",
+              "summary": "This section covers Adabas database system files (checkpoint, security, trigger, SYSFILE, Event Replicator REPLICATOR/SLOG) identified via ADALOD's FILE parameter, plus file number limits and coupled files.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0049",
+              "level": 3,
+              "title": "Coupled Files",
+              "start_page": 32,
+              "end_page": 33,
+              "parent_id": "n0047",
+              "breadcrumb": "3 Adabas Design > Database Files > Coupled Files",
+              "summary": "This section covers Adabas coupled files, including physical coupling requirements (file numbers \u2264255, common descriptor with identical format/length, up to 18 coupled files, bidirectional coupling lists in the Associator) and logical/soft coupling concepts for selecting related records via a single search command.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0050",
+                  "level": 4,
+                  "title": "Physical Coupling",
+                  "start_page": 33,
+                  "end_page": 33,
+                  "parent_id": "n0049",
+                  "breadcrumb": "3 Adabas Design > Database Files > Coupled Files > Physical Coupling",
+                  "summary": "Physical coupling links files with file numbers \u2264255 via a common descriptor (DE, UQ, XI) of identical format/length, creating bidirectional coupling lists in the Associator; any key field in either file can then be used in search criteria, though updates incur overhead.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0051",
+                  "level": 4,
+                  "title": "Logical or Soft Coupling",
+                  "start_page": 33,
+                  "end_page": 33,
+                  "parent_id": "n0049",
+                  "breadcrumb": "3 Adabas Design > Database Files > Coupled Files > Logical or Soft Coupling",
+                  "summary": "Covers logical/soft coupling: querying multiple files by specifying the interfile linkage field in search criteria, avoiding physical coupling lists and their update overhead.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0052",
+              "level": 3,
+              "title": "Structuring Files to Enhance Performance",
+              "start_page": 34,
+              "end_page": 35,
+              "parent_id": "n0047",
+              "breadcrumb": "3 Adabas Design > Database Files > Structuring Files to Enhance Performance",
+              "summary": "This section covers structuring Adabas files for performance: reducing file count via multiple-value fields, periodic groups, expanded (linked) files, multiple record types, multiclient files, and controlled data redundancy, including expanded file limits and criterion fields.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0053",
+                  "level": 4,
+                  "title": "Expanded Files",
+                  "start_page": 34,
+                  "end_page": 34,
+                  "parent_id": "n0052",
+                  "breadcrumb": "3 Adabas Design > Database Files > Structuring Files to Enhance Performance > Expanded Files",
+                  "summary": "Expanded files link multiple physical files with the same format into one logical file (up to 128 component files, unique ISN ranges, max 4,294,967,294 records) to reduce file accesses; the base/anchor component's file number is used as the logical file address.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0054",
+                  "level": 4,
+                  "title": "Multiple Record Types in One File",
+                  "start_page": 35,
+                  "end_page": 35,
+                  "parent_id": "n0052",
+                  "breadcrumb": "3 Adabas Design > Database Files > Structuring Files to Enhance Performance > Multiple Record Types in One File",
+                  "summary": "This section covers defining multiple record types within one Adabas physical file using a record type field or existing field values, multiclient files with owner IDs, and controlled data redundancy.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0055",
+                  "level": 4,
+                  "title": "Multiclient Files",
+                  "start_page": 35,
+                  "end_page": 35,
+                  "parent_id": "n0052",
+                  "breadcrumb": "3 Adabas Design > Database Files > Structuring Files to Enhance Performance > Multiclient Files",
+                  "summary": "Explains multiclient files: one physical Adabas file divided into logical files by owner ID per record, restricting each user to their subset; all requests handled by the Adabas nucleus.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0056",
+                  "level": 4,
+                  "title": "Controlled Data Redundancy",
+                  "start_page": 35,
+                  "end_page": 35,
+                  "parent_id": "n0052",
+                  "breadcrumb": "3 Adabas Design > Database Files > Structuring Files to Enhance Performance > Controlled Data Redundancy",
+                  "summary": "Controlled Data Redundancy: storing duplicate data (e.g., product descriptions in a customer-orders file) to enhance performance and decrease complexity, at the cost of increased storage.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0057",
+          "level": 2,
+          "title": "Record and Field Definitions",
+          "start_page": 36,
+          "end_page": 57,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Record and Field Definitions",
+          "summary": "This section covers Adabas record and field definitions, including the Field Definition Table (FDT), field levels and group fields, system fields, field names, length/format, options, special and descriptor fields, and spanned records.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0058",
+              "level": 3,
+              "title": "Record Structure and the FDT",
+              "start_page": 36,
+              "end_page": 37,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Record Structure and the FDT",
+              "summary": "The FDT (Field Definition Table) defines each Adabas database file's record structure, listing fields in physical order with level, name, length, format, options, and descriptor attributes; it guides Adabas commands and supports up to 3214 field definitions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0059",
+              "level": 3,
+              "title": "Field Levels and Group Fields",
+              "start_page": 38,
+              "end_page": 38,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Levels and Group Fields",
+              "summary": "Covers group fields in the FDT: defining higher-level fields to group frequently accessed member fields (up to seven levels), accessing members individually or together, and periodic group fields.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0060",
+              "level": 3,
+              "title": "System Fields",
+              "start_page": 38,
+              "end_page": 41,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields",
+              "summary": "This section covers Adabas group fields (levels 1\u20137, member fields, periodic group fields) and system fields (nucleus-set values like job name, user ID, session ID, and update time), including allowed types, definitions, MU fields, rules, and nucleus processing.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0061",
+                  "level": 4,
+                  "title": "Allowed Types of System Fields",
+                  "start_page": 39,
+                  "end_page": 39,
+                  "parent_id": "n0060",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields > Allowed Types of System Fields",
+                  "summary": "This section covers allowed types of Adabas system fields (job name, ETID, session ID, session user, security system user ID, time) and how to define them via FNDEF SY/CR options or ADADBS NEWFIELD, including restrictions on MU fields, periodic groups, and changing system field definitions.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0062",
+                  "level": 4,
+                  "title": "Defining System Fields",
+                  "start_page": 39,
+                  "end_page": 39,
+                  "parent_id": "n0060",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields > Defining System Fields",
+                  "summary": "This section covers defining Adabas system fields (job name, ETID, session ID, session user, security system user ID, time) via FNDEF in ADACMP or ADADBS NEWFIELD, using SY and CR field options, with restrictions on periodic groups, MU fields, and changing system field definitions.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0063",
+                  "level": 4,
+                  "title": "System Fields as MU Fields",
+                  "start_page": 40,
+                  "end_page": 40,
+                  "parent_id": "n0060",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields > System Fields as MU Fields",
+                  "summary": "Explains that system fields can be defined as MU fields (with CR mutually exclusive), how Adabas sets/shifts MU system field values on insert and update, and that the maximum MU values per file is stored in the FCB and set via ADALOD LOAD or modified with ADADBS MODFCB.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0064",
+                  "level": 4,
+                  "title": "System Field Rules",
+                  "start_page": 41,
+                  "end_page": 41,
+                  "parent_id": "n0060",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields > System Field Rules",
+                  "summary": "System field rules for Adabas: format/length constraints (A format for JOBNAME, OPUSER, SESSIONID, SESSIONUSER, SECUID; DT edit mask for TIME), field options (DE, UQ, PE, LA, LB, FI, MU, CR, NU, NV), and restrictions on periodic groups, long fields, and ADADBS CHANGE.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0065",
+                  "level": 4,
+                  "title": "System Field Processing by an Adabas Nucleus",
+                  "start_page": 42,
+                  "end_page": 42,
+                  "parent_id": "n0060",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > System Fields > System Field Processing by an Adabas Nucleus",
+                  "summary": "This section covers how the Adabas nucleus sets system field values during insert/update commands, including the CR option behavior, logical deletion, and user-supplied values being ignored.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0066",
+              "level": 3,
+              "title": "Field Names",
+              "start_page": 42,
+              "end_page": 42,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Names",
+              "summary": "This section covers Adabas field naming: two-character short names starting with a letter, reserved E0\u2013E9 combinations, automatic vs. user-assigned names, internal use of short names, and case-conversion display notes.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0067",
+              "level": 3,
+              "title": "Field Length and Data Format",
+              "start_page": 42,
+              "end_page": 42,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Length and Data Format",
+              "summary": "This section covers Adabas field length and data format concepts: fixed/variable lengths, alphanumeric/binary/numeric/wide-character formats, one-character format codes, default length/format overrides, and zero-length variable-length fields.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0068",
+              "level": 3,
+              "title": "Field Options",
+              "start_page": 43,
+              "end_page": 54,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options",
+              "summary": "Field options use two-character codes (e.g., SY, CR, DE, DT, FI, LA, LB, MU, NB, NC, NN) in any comma-separated order to define field behavior such as descriptors, date-time masks, compression, long alphanumeric/large object storage, multi-value, and SQL null handling.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0069",
+                  "level": 4,
+                  "title": "Descriptor Options DE, UQ, and XI",
+                  "start_page": 44,
+                  "end_page": 44,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Descriptor Options DE, UQ, and XI",
+                  "summary": "The DE, UQ, and XI descriptor options define fields as search keys (descriptors), with UQ enforcing unique values per record and XI excluding the occurrence index from UQ for periodic groups; descriptors enable fast inverted-list access, sorting, and file coupling.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0070",
+                  "level": 4,
+                  "title": "System Field Options SY and CR",
+                  "start_page": 45,
+                  "end_page": 45,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > System Field Options SY and CR",
+                  "summary": "This section covers Adabas system field options SY and CR: fields automatically set by the Adabas nucleus on insert/update (job name, ETID, session ID), optional insert-only setting, and the restriction that system fields cannot be PE fields.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0071",
+                  "level": 4,
+                  "title": "Date-Time Edit Mask Option DT",
+                  "start_page": 46,
+                  "end_page": 46,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Date-Time Edit Mask Option DT",
+                  "summary": "The DT option assigns a date-time edit mask (e.g., DATE, TIME, DATETIME, TIMESTAMP, NATTIME, NATDATE, UNIXTIME) to binary, fixed point, packed decimal, or unpacked decimal fields using syntax DT=E(edit-mask-name), with minimum field lengths by format; not for other formats or MU fields.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0072",
+                  "level": 4,
+                  "title": "Time Zone Option TZ",
+                  "start_page": 47,
+                  "end_page": 47,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Time Zone Option TZ",
+                  "summary": "The TZ field option marks a date-time field (DATETIME, TIMESTAMP, NATTIME, UNIXTIME) to be stored in UTC and displayed in the user's local time using the tz database, with no parameters or specific syntax.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0073",
+                  "level": 4,
+                  "title": "Data Compression Options FI and NU",
+                  "start_page": 48,
+                  "end_page": 48,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Data Compression Options FI and NU",
+                  "summary": "This section covers Adabas field-level data compression options: NU (null suppression, where descriptor-field searches exclude empty fields) and FI (fixed format, no length byte, uncompressed, useful for one-byte or nearly always full fields), plus TZ option behavior with date-time edit masks.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0074",
+                  "level": 4,
+                  "title": "Encoding Conversion Option NV",
+                  "start_page": 49,
+                  "end_page": 49,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Encoding Conversion Option NV",
+                  "summary": "The NV encoding conversion option for A/W format fields processes data in the record buffer without conversion, using file-encoding blanks (EBCDIC X'40' for A fields); also covers LA and LB large field options.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0075",
+                  "level": 4,
+                  "title": "Long Alpha Option LA",
+                  "start_page": 49,
+                  "end_page": 49,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Long Alpha Option LA",
+                  "summary": "The LA option applies only to variable-length A/W fields (zero length), allowing values up to 16,381 bytes; it compresses like normal fields, supports NB in Adabas 8+, and cannot be descriptors, sub/superdescriptor parents, or combined with LB.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0076",
+                  "level": 4,
+                  "title": "Large Object Option LB",
+                  "start_page": 49,
+                  "end_page": 49,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Large Object Option LB",
+                  "summary": "The LB (Large Object) option identifies fields as large object fields holding up to ~2 GB (2,147,483,643 bytes) of data; LB fields must be \"A\" format with default length zero and cannot be descriptors, FI/LA fields, or descriptor parents.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0077",
+                  "level": 4,
+                  "title": "Comparing LA and LB Fields",
+                  "start_page": 50,
+                  "end_page": 51,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Comparing LA and LB Fields",
+                  "summary": "This section covers LA vs. LB field definitions, including LB field options (MU, NB, NC, NN, NU, NV), binary large object storage, FDT syntax examples, base file command routing, and length/zero-length behavior differences for choosing between LA and LB fields.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0078",
+                  "level": 4,
+                  "title": "MU and PE Options and Field Types",
+                  "start_page": 52,
+                  "end_page": 53,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > MU and PE Options and Field Types",
+                  "summary": "This section covers Adabas MU (multiple-value) and PE (periodic group) field options and types, including occurrence limits (191 to ~65,534), binary occurrence counters, and enabling more than 191 via ADADBS MUPEX or ADACMP COMPRESS MUPEX/MUPECOUNT parameters, with limits derived from MAXRECL.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0079",
+                  "level": 4,
+                  "title": "Blank Compression Option NB",
+                  "start_page": 54,
+                  "end_page": 54,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > Blank Compression Option NB",
+                  "summary": "The NB option for LA/LB fields prevents Adabas from removing trailing blanks during storage, requires NC or NU, and is needed for zero-length fields; without it, empty values are rejected with response code 52 subcode 2.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0080",
+                  "level": 4,
+                  "title": "SQL Compatibility Options NC and NN",
+                  "start_page": 54,
+                  "end_page": 54,
+                  "parent_id": "n0068",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Field Options > SQL Compatibility Options NC and NN",
+                  "summary": "The section covers Adabas SQL compatibility options NC (not counted, for SQL null representation) and NN, including field definitions and null-value semantics for SQL-compatible databases.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0081",
+              "level": 3,
+              "title": "Special Fields and Descriptor Fields",
+              "start_page": 55,
+              "end_page": 57,
+              "parent_id": "n0057",
+              "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields",
+              "summary": "This section covers Adabas special fields and descriptor fields\u2014collation, hyper, phonetic, subfield, superfield, subdescriptor, and superdescriptor\u2014defined in the FDT and maintained in the special descriptor table (SDT), including their types, structures, and user exits.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0082",
+                  "level": 4,
+                  "title": "Collation Descriptor",
+                  "start_page": 56,
+                  "end_page": 56,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Collation Descriptor",
+                  "summary": "Covers collation descriptors for sorting alphanumeric/wide-character fields in user-defined sequences via user exits (1-8) and ADARUN CDXnn, plus the LF command reporting descriptor info.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0083",
+                  "level": 4,
+                  "title": "Hyperdescriptor",
+                  "start_page": 56,
+                  "end_page": 56,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Hyperdescriptor",
+                  "summary": "Hyperdescriptor: generates descriptor values via a user-supplied algorithm, enabling fuzzy matching and multiple virtual indexes (up to 31 per database), each named by a HEXnn ADARUN parameter; used for superdescriptors, derived keys, and name/fingerprint matching.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0084",
+                  "level": 4,
+                  "title": "Phonetic Descriptor",
+                  "start_page": 57,
+                  "end_page": 57,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Phonetic Descriptor",
+                  "summary": "Phonetic descriptors use an internal algorithm on the first 20 alphabetic bytes to find similar values; subdescriptors and superdescriptors optimize searches over field portions or field combinations.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0085",
+                  "level": 4,
+                  "title": "Subfield / Superfield",
+                  "start_page": 57,
+                  "end_page": 57,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Subfield / Superfield",
+                  "summary": "Explains phonetic descriptors, subfields/superfields (read-only elements of fields or field combinations), and subdescriptors/superdescriptors for efficient range or multi-field searches.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0086",
+                  "level": 4,
+                  "title": "Subdescriptor",
+                  "start_page": 57,
+                  "end_page": 57,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Subdescriptor",
+                  "summary": "Explains subdescriptors: descriptors defined from part of a single field (e.g., first n bytes of alphanumeric or last n bytes of numeric) to enable efficient single-value searches instead of ranges; subfields/superfields are read-only.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0087",
+                  "level": 4,
+                  "title": "Superdescriptor",
+                  "start_page": 57,
+                  "end_page": 57,
+                  "parent_id": "n0081",
+                  "breadcrumb": "3 Adabas Design > Record and Field Definitions > Special Fields and Descriptor Fields > Superdescriptor",
+                  "summary": "Superdescriptor combines all or parts of 2\u201320 fields into a single descriptor for more efficient searches on combined field values; see SUPDE definition in ADACMP.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0088",
+          "level": 2,
+          "title": "Parallel Participant Table (PPT)",
+          "start_page": 58,
+          "end_page": 59,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Parallel Participant Table (PPT)",
+          "summary": "The PPT section covers the Associator's Parallel Participant Table: its 32-block structure for tracking active Adabas nuclei, creation by ADADEF/ADACNV, modification via nucleus or ADARES PLCOPY/CLCOPY, display with DPPT/ADACHK PPTPRINT, RESETPPT reset, and its use in log copying and Work/PLOG/CLOG data set warnings.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0089",
+              "level": 3,
+              "title": "Initialization Processing",
+              "start_page": 59,
+              "end_page": 59,
+              "parent_id": "n0088",
+              "breadcrumb": "3 Adabas Design > Parallel Participant Table (PPT) > Initialization Processing",
+              "summary": "PPT initialization at noncluster session start: starting nucleus uses PPT to detect uncopied PLOG/CLOG data, invokes UEX2/UEX12 to submit ADARES PLCOPY/CLCOPY jobs, handles PLOGRQ=FORCE errors/overwrites, and updates PPT with its own data set names.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0090",
+              "level": 3,
+              "title": "Dynamic Allocation",
+              "start_page": 59,
+              "end_page": 59,
+              "parent_id": "n0088",
+              "breadcrumb": "3 Adabas Design > Parallel Participant Table (PPT) > Dynamic Allocation",
+              "summary": "This section covers PPT-based dynamic allocation: nuclei and ADARES use PLOG/CLOG data set names recorded in the PPT rather than JCL for consistency checks, including UEX2/UEX12 PLCOPY/CLCOPY submission, PLOGRQ=FORCE behavior, and NOPPT/CLOG MERGE recovery.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0091",
+          "level": 2,
+          "title": "Spanned Records",
+          "start_page": 60,
+          "end_page": 64,
+          "parent_id": "n0030",
+          "breadcrumb": "3 Adabas Design > Spanned Records",
+          "summary": "This section covers Adabas spanned records: logical records split into primary and secondary physical records with individual ISNs, up to five physical records per spanned record, segmentation, enabling via ADADBSRECORDSPANNING or SPAN, and related ADARUN parameters and reporting.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0092",
+              "level": 3,
+              "title": "Spanned Record Structure",
+              "start_page": 61,
+              "end_page": 61,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Spanned Record Structure",
+              "summary": "Spanned records consist of one primary and up to four secondary physical records linked by ISNs in headers; files must explicitly enable spanning via ADACMP COMPRESS SPAN, ADADBS RECORDSPANNING, or the Online equivalent, with secondary records segmented by field or byte.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0093",
+              "level": 3,
+              "title": "Allowing Spanned Records in Files",
+              "start_page": 61,
+              "end_page": 61,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Allowing Spanned Records in Files",
+              "summary": "This section covers enabling spanned records in Adabas files via the SPAN parameter of ADACMP COMPRESS, the RECORDSPANNING function of ADADBS, or the equivalent Online System function, plus how spanned record structure and secondary record segmentation work.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0094",
+              "level": 3,
+              "title": "Secondary Record Segmentation",
+              "start_page": 61,
+              "end_page": 61,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Secondary Record Segmentation",
+              "summary": "This section covers spanned record structure (primary plus up to four secondary records linked by ISNs), enabling spanned records via ADACMP COMPRESS SPAN, ADADBS RECORDSPANNING, or the Online System function, and secondary record segmentation by field or byte.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0095",
+              "level": 3,
+              "title": "Padding Factors",
+              "start_page": 62,
+              "end_page": 62,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Padding Factors",
+              "summary": "Padding factors are generally ignored for spanned records except in the last short segment; spanned records use a secondary address converter for secondary ISNs, which are hidden\u2014commands must use the primary ISN, and specifying a secondary ISN returns response code 113 (ADARSP113).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0096",
+              "level": 3,
+              "title": "Spanned Record ISN Use",
+              "start_page": 62,
+              "end_page": 62,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Spanned Record ISN Use",
+              "summary": "This section covers spanned record ISN handling: primary vs. secondary ISNs, address converters, hidden secondary ISNs, response code 113 for secondary ISN reads, MINISN/TOPISN/MAXISN vs. MINSEC/MAXSEC, and ADARUN parameters (NISNHQ, LWP, SRLOG) affected by spanned records.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0097",
+              "level": 3,
+              "title": "ADARUN Parameters Affected",
+              "start_page": 62,
+              "end_page": 62,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > ADARUN Parameters Affected",
+              "summary": "This section covers spanned record ISN handling (primary vs. secondary ISNs, address converters, hidden secondary ISNs, error code 113, MINISN/TOPISN/MAXISN vs. MINSEC/MAXSEC) and ADARUN parameters affected: NISNHQ, LWP, and SRLOG.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0098",
+              "level": 3,
+              "title": "Reporting on Spanned Records",
+              "start_page": 63,
+              "end_page": 63,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Reporting on Spanned Records",
+              "summary": "This section covers reporting on spanned records: maximum record length statistics show \"N/A\" and FCB fields contain high values, plus securing spanned records via ciphering and security-by-value, noting that referencing a primary record's ISN requires reading all secondary segments, making processing time-sensitive.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0099",
+              "level": 3,
+              "title": "Securing Spanned Records",
+              "start_page": 63,
+              "end_page": 64,
+              "parent_id": "n0091",
+              "breadcrumb": "3 Adabas Design > Spanned Records > Securing Spanned Records",
+              "summary": "This section covers reporting on spanned records (maximum record length statistics shown as \"N/A\" and high values in the FCB) and securing spanned records via ciphering and security-by-value, noting that referencing a primary record's ISN requires reading all secondary segment records, making processing time-sensitive.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0100",
+      "level": 1,
+      "title": "4 Using Adabas",
+      "start_page": 65,
+      "end_page": 82,
+      "parent_id": null,
+      "breadcrumb": "4 Using Adabas",
+      "summary": "This section covers Adabas program database access via field-oriented operations, including the Direct Call Interface command categories (Sx query, Lx read, modification, transaction, special commands), ISN lists, Associator inverted lists, hold status, and related concepts.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0101",
+          "level": 2,
+          "title": "Accessing a Database from Programs",
+          "start_page": 66,
+          "end_page": 73,
+          "parent_id": "n0100",
+          "breadcrumb": "4 Using Adabas > Accessing a Database from Programs",
+          "summary": "This section covers Adabas program database access via field-oriented operations and the Direct Call Interface, including Sx database query commands (returning ISNs from Associator inverted lists), Lx read commands (L1\u2013L6 reading records from Data Storage), and related concepts like hold status, ISN lists, and access methods.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0102",
+              "level": 3,
+              "title": "Direct Call Interface",
+              "start_page": 66,
+              "end_page": 67,
+              "parent_id": "n0101",
+              "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface",
+              "summary": "Adabas Direct Call Interface provides direct database commands (Sx query, L read, modification, transaction, special) for programs not using Natural/4GL, covering ISN lists, Data Storage/Associator access, and options like hold status.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0103",
+                  "level": 4,
+                  "title": "Database Query Commands (Sx)",
+                  "start_page": 66,
+                  "end_page": 66,
+                  "parent_id": "n0102",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface > Database Query Commands (Sx)",
+                  "summary": "Database Query Commands (Sx: S1/S4, S2, S5, S8, S9) search Adabas by criteria and return ISNs (often from Associator inverted lists, optionally saved to the Adabas Work data set), with S8/S9 sorting ISN lists.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0104",
+                  "level": 4,
+                  "title": "Read Commands (Lx)",
+                  "start_page": 67,
+                  "end_page": 67,
+                  "parent_id": "n0102",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface > Read Commands (Lx)",
+                  "summary": "The L1\u2013L6 read commands retrieve actual records from Data Storage by storage order, ISN sequence, ISN list, or descriptor logical sequence, with hold locking; L9/LF read Associator inverted lists or FDTs.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0105",
+                  "level": 4,
+                  "title": "Database Modification Commands (A1, E1, N1/N2)",
+                  "start_page": 67,
+                  "end_page": 67,
+                  "parent_id": "n0102",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface > Database Modification Commands (A1, E1, N1/N2)",
+                  "summary": "Covers Adabas direct-call database modification commands A1 (add), E1 (edit), and N1/N2 (delete), which change records and automatically maintain inverted lists and the address converter, with user- or Adabas-assigned ISNs.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0106",
+                  "level": 4,
+                  "title": "Logical Transaction Control Commands (ET/BT)",
+                  "start_page": 67,
+                  "end_page": 67,
+                  "parent_id": "n0102",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface > Logical Transaction Control Commands (ET/BT)",
+                  "summary": "ET/BT commands define the logical start (BT) and end (ET) of a database operation, enabling restart from the last unsuccessfully processed transaction and restoring pretransaction conditions if completion fails.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0107",
+                  "level": 4,
+                  "title": "Special Commands",
+                  "start_page": 68,
+                  "end_page": 68,
+                  "parent_id": "n0102",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Direct Call Interface > Special Commands",
+                  "summary": "This section covers Adabas special commands (OP/CL session, C1/C3/C5 checkpoints, HI/RI hold, RC, RE) for housekeeping, plus ET logic programs and complex/multifile search concepts.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0108",
+              "level": 3,
+              "title": "Complex Searches",
+              "start_page": 68,
+              "end_page": 68,
+              "parent_id": "n0101",
+              "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Complex Searches",
+              "summary": "This section covers Adabas special commands (OP, CL, C1/C3/C5, HI, RI, RC, RE) for session management, data protection, checkpoints, record holds, and user data, plus complex searches including multifile searching via multiple search commands, coupled files, and soft file-coupling.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0109",
+                  "level": 4,
+                  "title": "Multifile Searching",
+                  "start_page": 68,
+                  "end_page": 68,
+                  "parent_id": "n0108",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Complex Searches > Multifile Searching",
+                  "summary": "Multifile searching uses multiple search commands, physically coupled files, or soft file-coupling to resolve inquiries, with values from one command feeding the next across more than two files.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0110",
+                  "level": 4,
+                  "title": "Multi-index Searching",
+                  "start_page": 69,
+                  "end_page": 69,
+                  "parent_id": "n0108",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Complex Searches > Multi-index Searching",
+                  "summary": "Covers multi-index searching via hyperdescriptors for fuzzy matching and multiple virtual indexes, plus sequential vs. random access methods (including ADAM) and ISN-based retrieval using Sx and L1/L4 commands.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0111",
+              "level": 3,
+              "title": "Access Methods",
+              "start_page": 69,
+              "end_page": 71,
+              "parent_id": "n0101",
+              "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Access Methods",
+              "summary": "This section covers Adabas sequential, ISN, logical, and random access methods, including hyperdescriptors/fuzzy matching, multi-index searching, and commands like Sx, L1/L4, L9, and ADAM for efficient data retrieval.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0112",
+                  "level": 4,
+                  "title": "Sequential Access",
+                  "start_page": 69,
+                  "end_page": 70,
+                  "parent_id": "n0111",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Access Methods > Sequential Access",
+                  "summary": "This section covers Adabas sequential access methods: physical sequence (fast full-file reads from Data Storage, optionally starting at a given ISN), ISN sequence via Sx-built lists read with L1/L4 GET NEXT, and logical sequence by descriptor value using inverted lists, including range, sort order, and field selection parameters.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0113",
+                  "level": 4,
+                  "title": "Random Access",
+                  "start_page": 71,
+                  "end_page": 71,
+                  "parent_id": "n0111",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Access Methods > Random Access",
+                  "summary": "S1/S2/S4 commands select records by search criterion, returning counts and ISNs (S1/S4 ascending, S2 sortable); descriptor-only queries use Associator inverted lists, while nondescriptors require read operations.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0114",
+                  "level": 4,
+                  "title": "Random Access Using the Adabas Direct Access Method (ADAM)",
+                  "start_page": 72,
+                  "end_page": 72,
+                  "parent_id": "n0111",
+                  "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Access Methods > Random Access Using the Adabas Direct Access Method (ADAM)",
+                  "summary": "ADAM computes a relative block address (RABN) from a descriptor field value to speed random access; the section covers ADAM selection at file load, using the ADAM descriptor in selection criteria and logical sequential processing, plus triggers and stored procedures.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0115",
+              "level": 3,
+              "title": "Using Triggers and Stored Procedures",
+              "start_page": 72,
+              "end_page": 72,
+              "parent_id": "n0101",
+              "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Using Triggers and Stored Procedures",
+              "summary": "Covers Adabas triggers (auto-executed Natural subprograms on find/read/store/update/delete by file, command type, or field) and stored procedures (directly invoked, reducing server data traffic), including shared parameters and online Trigger Maintenance via the Adabas Online System add-on.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0116",
+              "level": 3,
+              "title": "Universal Encoding Support (UES)",
+              "start_page": 73,
+              "end_page": 73,
+              "parent_id": "n0101",
+              "breadcrumb": "4 Using Adabas > Accessing a Database from Programs > Universal Encoding Support (UES)",
+              "summary": "UES covers bidirectional character/numeric data conversion between architectures (Unicode, DBCS, MBCS, ASCII, IEEE), encoding keys at database/file levels, OP command overrides, and collation exits for mainframe database access via TCP/IP.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0117",
+          "level": 2,
+          "title": "Maintaining Database Integrity",
+          "start_page": 74,
+          "end_page": 82,
+          "parent_id": "n0100",
+          "breadcrumb": "4 Using Adabas > Maintaining Database Integrity",
+          "summary": "This section covers Adabas database integrity facilities: transaction logic (logical transactions, ET/BT/CL/OP commands, restart data), distributed transaction processing with two-phase commit, competitive updating, timeout controls, backout/recovery/restart, and extended error handling for online and batch updates.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0118",
+              "level": 3,
+              "title": "Transaction Logic",
+              "start_page": 74,
+              "end_page": 74,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Transaction Logic",
+              "summary": "Transaction Logic defines logical transactions as the smallest unit of work, beginning with the first command placing a record in hold status and ending with ET, BT, CL, or OP; ET commits updates, BT backs them out, and restart data is retrieved via OP/RE or ADASEL.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0119",
+              "level": 3,
+              "title": "Distributed Transaction Processing",
+              "start_page": 75,
+              "end_page": 75,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Distributed Transaction Processing",
+              "summary": "Covers Adabas distributed transaction processing via two-phase commit (transaction manager as coordinator, Adabas as resource manager, CICS RMI interface) and competitive updating integrity features like record hold/release commands (S4, L4/L5/L6, A1/E1, N1/N2, HI).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0120",
+              "level": 3,
+              "title": "Competitive Updating",
+              "start_page": 75,
+              "end_page": 76,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Competitive Updating",
+              "summary": "Covers Adabas competitive updating integrity: record hold/release commands (S4, L4/L5/L6, A1/E1, N1/N2, HI), wait/response codes, deadlock avoidance, exclusive and shared hold updating for multiuser same-file updates.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0121",
+              "level": 3,
+              "title": "Timeout Controls",
+              "start_page": 77,
+              "end_page": 77,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Timeout Controls",
+              "summary": "Timeout Controls cover Adabas timing out transactions exceeding a specified limit and users inactive for a specified duration, including related hold and exclusive control behavior.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0122",
+                  "level": 4,
+                  "title": "Transaction Time Limit",
+                  "start_page": 78,
+                  "end_page": 78,
+                  "parent_id": "n0121",
+                  "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Timeout Controls > Transaction Time Limit",
+                  "summary": "The section covers Adabas transaction time limits set via ADARUN TT (with OP command overrides), automatic BT backout of updates and held records when exceeded, and non-activity time limits by user type (ET, EXU, access-only), plus backout/recovery/restart concepts.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0123",
+                  "level": 4,
+                  "title": "Non-Activity Time Limit",
+                  "start_page": 78,
+                  "end_page": 78,
+                  "parent_id": "n0121",
+                  "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Timeout Controls > Non-Activity Time Limit",
+                  "summary": "The Non-Activity Time Limit section covers per-user-type and per-user inactivity timeouts: ET logic users have transactions backed out with held records and command IDs released and file lists deleted; EXU users lose EXU status and become access-only; access-only users have file lists deleted.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0124",
+              "level": 3,
+              "title": "Backout, Recovery, and Restart",
+              "start_page": 78,
+              "end_page": 79,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Backout, Recovery, and Restart",
+              "summary": "This section covers Adabas transaction and non-activity time limits (ADARUN TT, OP command), automatic BT backout of incomplete transactions, and backout/recovery/restart concepts for interrupted sessions, including protection entries and the Work data set.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0125",
+                  "level": 4,
+                  "title": "User Program Error",
+                  "start_page": 79,
+                  "end_page": 79,
+                  "parent_id": "n0124",
+                  "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Backout, Recovery, and Restart > User Program Error",
+                  "summary": "This section covers user program errors during transaction processing, including the BT (back out transaction) command to back out incomplete transactions and use of ADASAV/ADARES utilities to recover logically damaged files.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0126",
+                  "level": 4,
+                  "title": "Adabas, Hardware, or Operating System Failure",
+                  "start_page": 79,
+                  "end_page": 79,
+                  "parent_id": "n0124",
+                  "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Backout, Recovery, and Restart > Adabas, Hardware, or Operating System Failure",
+                  "summary": "This section covers automatic recovery after Adabas, hardware, or OS failure: database repair, autorestart, and autobackout (ET users), plus BT commands and ADASAV/ADARES utilities for logical or physical damage.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0127",
+                  "level": 4,
+                  "title": "Power Failure",
+                  "start_page": 80,
+                  "end_page": 80,
+                  "parent_id": "n0124",
+                  "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Backout, Recovery, and Restart > Power Failure",
+                  "summary": "Power failure during I/O may damage Adabas blocks undetected by autorestart; with ADARUN IGNDIB=YES, autorestart detects active buffer flushes, alerts the DBA, and recommends ADASAV/ADARES recovery or immediate reactivation if integrity is guaranteed.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0128",
+              "level": 3,
+              "title": "Extended Error Handling and Message Buffering",
+              "start_page": 80,
+              "end_page": 82,
+              "parent_id": "n0117",
+              "breadcrumb": "4 Using Adabas > Maintaining Database Integrity > Extended Error Handling and Message Buffering",
+              "summary": "Extended Error Handling and Message Buffering covers automatic error recovery for 24X7 operations, a wrap-around message buffer for offline message review, and critical vs. non-critical user/hyperdescriptor exits with optional exit suppression, nucleus dumps, and system-log messages.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0129",
+      "level": 1,
+      "title": "5 Adabas Utilities",
+      "start_page": 83,
+      "end_page": 102,
+      "parent_id": null,
+      "breadcrumb": "5 Adabas Utilities",
+      "summary": "This section covers Adabas Utilities for initial design/load (ADACMP compress/decompress, ADALOD loader, ADAULD unload), backup/restore/recovery, database modification, and audit/control/tuning procedures, including online and batch utilities run in parallel with production.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0130",
+          "level": 2,
+          "title": "Initial Design and Load Operations",
+          "start_page": 84,
+          "end_page": 86,
+          "parent_id": "n0129",
+          "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations",
+          "summary": "ADACMP COMPRESS/DECOMPRESS, ADALOD loader, and ADAULD unload utilities for initial design and load operations, including input formats, field definitions (FNDEF, SUBFN, etc.), and parallel online/batch processing.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0131",
+              "level": 3,
+              "title": "ADACMP: Compress / Decompress",
+              "start_page": 84,
+              "end_page": 85,
+              "parent_id": "n0130",
+              "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations > ADACMP: Compress / Decompress",
+              "summary": "ADACMP COMPRESS edits and compresses sequential data records for loading via ADALOD, using FNDEF/SUBFN/SUPFNs and descriptor definitions to build the field definition table; DECOMPRESS reverses this for individual files or non-Adabas input.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0132",
+                  "level": 4,
+                  "title": "COMPRESS",
+                  "start_page": 84,
+                  "end_page": 84,
+                  "parent_id": "n0131",
+                  "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations > ADACMP: Compress / Decompress > COMPRESS",
+                  "summary": "ADACMP COMPRESS edits and compresses sequential data records for loading via ADALOD, using field definition statements (FNDEF, SUBFN, SUPFN, descriptors) and parameters like FORMAT and NUMREC=0; DECOMPRESS reverses this for individual files.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0133",
+                  "level": 4,
+                  "title": "DECOMPRESS",
+                  "start_page": 85,
+                  "end_page": 85,
+                  "parent_id": "n0131",
+                  "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations > ADACMP: Compress / Decompress > DECOMPRESS",
+                  "summary": "ADACMP DECOMPRESS reads existing Adabas file data (directly or via ADAULD unloading) to decompress records, with UES parameters for input/output data and user encodings; invalid records go to an error data set.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0134",
+              "level": 3,
+              "title": "ADALOD: Loader",
+              "start_page": 86,
+              "end_page": 86,
+              "parent_id": "n0130",
+              "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations > ADALOD: Loader",
+              "summary": "ADALOD loads compressed records (from ADACMP/ADAULD) into an Adabas file, building the FDT, address converter, and Associator inverted lists; its LOAD and UPDATE functions support adding/deleting large record batches, with FORMAT and encoding parameters controlling decompression and output.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0135",
+              "level": 3,
+              "title": "ADAULD: Unload",
+              "start_page": 86,
+              "end_page": 86,
+              "parent_id": "n0130",
+              "breadcrumb": "5 Adabas Utilities > Initial Design and Load Operations > ADAULD: Unload",
+              "summary": "ADAULD unloads Adabas files from a database or save tape, supporting decompression to alternate formats, FDT changes, and test file creation; processed records go to a sequential data set and rejects to an error data set.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0136",
+          "level": 2,
+          "title": "Backup / Restore / Recovery Routines",
+          "start_page": 87,
+          "end_page": 89,
+          "parent_id": "n0129",
+          "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines",
+          "summary": "This section covers Adabas Utilities backup/restore/recovery routines: ADAPLP (printing protection/work records), ADARAI (Recovery Aid preparing RLOG and recovery job statements), ADARES (Restart), ADASAV (Save/Restore database or files), and ADASEL (Select Protection Data), including unload output formats and recovery generations.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0137",
+              "level": 3,
+              "title": "ADAPLP: Protection Log / Work Print",
+              "start_page": 87,
+              "end_page": 87,
+              "parent_id": "n0136",
+              "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines > ADAPLP: Protection Log / Work Print",
+              "summary": "ADAPLP prints Adabas protection records from the Work data set or data protection log, with parameters like ALL, ASSO, DATA, C1, C5, EEKZ, REPR, SAVO, and VEKZ to select record types; primarily a developer debugging tool.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0138",
+              "level": 3,
+              "title": "ADARAI: Recovery Aid",
+              "start_page": 88,
+              "end_page": 88,
+              "parent_id": "n0136",
+              "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines > ADARAI: Recovery Aid",
+              "summary": "ADARAI automates database recovery by preparing an RLOG recovery log file, listing its contents, and generating job control statements; it supports tape management systems and stores generations between ADASAV/RESTORE operations.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0139",
+              "level": 3,
+              "title": "ADARES: Restart",
+              "start_page": 88,
+              "end_page": 88,
+              "parent_id": "n0136",
+              "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines > ADARES: Restart",
+              "summary": "ADARES restart utility performs database recovery functions including BACKOUT, CLCOPY, COPY, MERGE CLOG, and PLCOPY, with parameters like file, ISN, or RABN to limit protection records.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0140",
+              "level": 3,
+              "title": "ADASAV: Save / Restore Database or Files",
+              "start_page": 89,
+              "end_page": 89,
+              "parent_id": "n0136",
+              "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines > ADASAV: Save / Restore Database or Files",
+              "summary": "ADASAV saves/restores database or files to/from sequential data sets; its REGENERATE reapplies updates between checkpoints after restore, REPAIR fixes unusable Data Storage blocks, and RESTONL/RESTORE subfunctions (GCB, FILES, FMOVE) handle online/offline restores.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0141",
+              "level": 3,
+              "title": "ADASEL: Select Protection Data",
+              "start_page": 90,
+              "end_page": 90,
+              "parent_id": "n0136",
+              "breadcrumb": "5 Adabas Utilities > Backup / Restore / Recovery Routines > ADASEL: Select Protection Data",
+              "summary": "ADASEL selects, decompresses, and outputs protection log (PLOG) data\u2014before-images, after-images, or both for new/updated/deleted records and C5 command data\u2014to DDDRUCK or a user-specified data set for auditing or program input.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0142",
+          "level": 2,
+          "title": "Database Modification Routines",
+          "start_page": 90,
+          "end_page": 97,
+          "parent_id": "n0129",
+          "breadcrumb": "5 Adabas Utilities > Database Modification Routines",
+          "summary": "This section covers Adabas Utilities database modification routines including RESTPLOG log restoration, SAVE operations, ADASEL protection log selection, and ADACDC changed-data capture for generating database change deltas.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0143",
+              "level": 3,
+              "title": "ADACDC: Changed-Data Capture",
+              "start_page": 90,
+              "end_page": 90,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADACDC: Changed-Data Capture",
+              "summary": "ADACDC is an interval-driven, asynchronous mass update utility that takes one or more sequential protection logs as input and produces a delta of all database changes, processing raw data to isolate the latest record status for open systems and data warehousing.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0144",
+              "level": 3,
+              "title": "ADACNV: Database Conversion",
+              "start_page": 91,
+              "end_page": 91,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADACNV: Database Conversion",
+              "summary": "ADACNV converts Adabas databases between versions (CONVERT/REVERT), using DDFILEA intermediate storage and RESTART after the point of no return; TEST checks feasibility without changes.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0145",
+              "level": 3,
+              "title": "ADADBS: Database Services",
+              "start_page": 91,
+              "end_page": 94,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADADBS: Database Services",
+              "summary": "ADADBS database services utility covers functions like ADD and DECREASE for Associator and Data Storage data sets, plus ADACNV conversion/reversion between Adabas versions with parameters like RESTART and TEST.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0146",
+                  "level": 4,
+                  "title": "Database Functions",
+                  "start_page": 91,
+                  "end_page": 91,
+                  "parent_id": "n0145",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADADBS: Database Services > Database Functions",
+                  "summary": "ADADBS database services cover ADD and DECREASE functions for Associator/Data Storage data sets, plus ADACNV conversion/reversion between Adabas versions with parameters like RESTART and TEST.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0147",
+                  "level": 4,
+                  "title": "File Functions",
+                  "start_page": 92,
+                  "end_page": 92,
+                  "parent_id": "n0145",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADADBS: Database Services > File Functions",
+                  "summary": "ADADBS file functions cover ALLOCATE/DEALLOCATE, CHANGE, DELETE, DSREUSE, and ENCODEF for managing logical extents, field lengths, file deletion, block reuse, and encodings.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0148",
+                  "level": 4,
+                  "title": "Other Functions",
+                  "start_page": 93,
+                  "end_page": 94,
+                  "parent_id": "n0145",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADADBS: Database Services > Other Functions",
+                  "summary": "ADADBS Other Functions covers MODFCB (modify file parameters), NEWFIELD (add fields), ONLINVERT/ONLREOR* (online reorder/invert), REFRESH, RELEASE, RENAME, RENUMBER, UNCOUPLE, CVOLSER, and DELCP for Adabas database maintenance.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0149",
+              "level": 3,
+              "title": "ADADEF: Define a Database",
+              "start_page": 95,
+              "end_page": 95,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADADEF: Define a Database",
+              "summary": "ADADEF defines new databases (DEFINE, including checkpoint file), modifies encoding defaults (MODIFY), and defines Work files (NEWWORK) using database name, ID, components (Associator, Data Storage, Work) with device type/size and encodings; components must be pre-formatted via ADAFRM.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0150",
+              "level": 3,
+              "title": "ADAFRM: Format Data Sets",
+              "start_page": 95,
+              "end_page": 95,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAFRM: Format Data Sets",
+              "summary": "ADAFRM formats Adabas DASD data sets (Associator, Data Storage, Work, temp/sort/recovery log) by creating RABN blocks and filling them with binary zeros; also resets existing blocks to nulls, and new/increased data sets must be formatted before use.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0151",
+              "level": 3,
+              "title": "ADAINV: Invert",
+              "start_page": 96,
+              "end_page": 96,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAINV: Invert",
+              "summary": "ADAINV creates a descriptor (INVERT) by modifying the FDT and populating the inverted list, or couples two files (COUPLE) via a common descriptor with identical format/length; files \u2264255, max 18 couplings, no self-coupling, restartable after interruption.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0152",
+              "level": 3,
+              "title": "ADAORD: Reorder",
+              "start_page": 96,
+              "end_page": 96,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAORD: Reorder",
+              "summary": "ADAORD reorder utility supports three functions, one per execution; use this section for its commands, parameters, syntax, and error codes when reordering Adabas data.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0153",
+                  "level": 4,
+                  "title": "Reorder Functions",
+                  "start_page": 97,
+                  "end_page": 97,
+                  "parent_id": "n0152",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAORD: Reorder > Reorder Functions",
+                  "summary": "ADAORD reorder functions (REORASSO, REORFASSO, REORDATA, REORFDATA, REORDB, REORFILE) reorganize Associator and Data Storage blocks to eliminate fragmentation and combine extents; RESTRUCTURE/STORE relocate files to new devices, and ADAZAP modifies physical blocks with checkpoints and mastercode control.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0154",
+                  "level": 4,
+                  "title": "Restructure Functions",
+                  "start_page": 97,
+                  "end_page": 97,
+                  "parent_id": "n0152",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAORD: Reorder > Restructure Functions",
+                  "summary": "ADAORD reorder functions (REORASSO, REORFASSO, REORDATA, REORFDATA, REORDB, REORFILE) reorganize Associator/Data Storage blocks and optionally reorder records by descriptor, ISN, or current sequence; RESTRUCTURE/STORE relocate database/files to different devices, while ADAZAP modifies physical blocks with checkpoints and mastercode control.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0155",
+                  "level": 4,
+                  "title": "Store Function",
+                  "start_page": 97,
+                  "end_page": 97,
+                  "parent_id": "n0152",
+                  "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAORD: Reorder > Store Function",
+                  "summary": "ADAORD's STORE function loads one or more files into an existing database using output from RESTRUCTURE functions or REORDB, typically after physical reorder or unload/reload operations.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0156",
+              "level": 3,
+              "title": "ADAZAP: Modify Physical Database Blocks",
+              "start_page": 97,
+              "end_page": 97,
+              "parent_id": "n0142",
+              "breadcrumb": "5 Adabas Utilities > Database Modification Routines > ADAZAP: Modify Physical Database Blocks",
+              "summary": "ADAZAP modifies physical database blocks, supporting REORASSO/REORFASSO, REORDATA/REORFDATA, REORDB/REORFILE reorder functions, RESTRUCTURE functions, and STORE, with checkpoint writing and error handling.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0157",
+          "level": 2,
+          "title": "Audit / Control / Tuning/Reporting Procedures",
+          "start_page": 98,
+          "end_page": 102,
+          "parent_id": "n0129",
+          "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures",
+          "summary": "ADACHK common check utility for diagnostic integrity checks of persistent data structures, address converters, indexes, and file chains; ADADRU resource usage reporting; ADAMER estimation; ADAREP reports; ADAWRK work area recovery; ADAZIN database information printing.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0158",
+              "level": 3,
+              "title": "ADACHK: Adabas Common Check Utility",
+              "start_page": 98,
+              "end_page": 98,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADACHK: Adabas Common Check Utility",
+              "summary": "ADACHK is a diagnostic utility replacing obsolete ADAACK, ADADCK, ADAICK, ADAVAL, and ADAPRI; it checks address converters, Data Storage block structure, ISNs, Associator physical structure, and index/descriptor synchronization with parameters like DSCHECK REPAIR.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0159",
+              "level": 3,
+              "title": "ADADRU: Database Resource Usage Utility",
+              "start_page": 99,
+              "end_page": 99,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADADRU: Database Resource Usage Utility",
+              "summary": "ADADRU reports database/file space usage, RABN allocation, free blocks, fragmentation, and reorganization efficiency; ADAMER estimates ADAM descriptor Data Storage accesses and space using ADAMDE, BITRANGE, and ADACMP/ADAULD input.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0160",
+              "level": 3,
+              "title": "ADAMER: ADAM Estimation",
+              "start_page": 99,
+              "end_page": 99,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADAMER: ADAM Estimation",
+              "summary": "ADAMER estimates Data Storage accesses needed to find/read a record via an ADAM descriptor, using ADACMP/ADAULD compressed records, with ADAMDE (or ADAMDE=ISN) and optional BITRANGE parameters to assess access efficiency and space for optimal record distribution.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0161",
+              "level": 3,
+              "title": "ADAREP: Report",
+              "start_page": 100,
+              "end_page": 100,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADAREP: Report",
+              "summary": "ADAREP produces status reports on database physical/logical layout, space resources, file info, checkpoint data, and save tape contents; ADAWRK reports from Work part 1 autorestart records to guide recovery after autostart failure.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0162",
+              "level": 3,
+              "title": "ADAWRK Utility: Work Area Recovery Reports",
+              "start_page": 100,
+              "end_page": 100,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADAWRK Utility: Work Area Recovery Reports",
+              "summary": "ADAWRK produces autorestart-area Work part 1 reports to diagnose failed database autostart, helping decide restore/regenerate, AREXCLUDE-based selective recovery, or quick repair to minimize lost updates.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0163",
+              "level": 3,
+              "title": "ADAZIN: Print Database Information",
+              "start_page": 101,
+              "end_page": 102,
+              "parent_id": "n0157",
+              "breadcrumb": "5 Adabas Utilities > Audit / Control / Tuning/Reporting Procedures > ADAZIN: Print Database Information",
+              "summary": "ADAZIN prints maintenance info for Adabas load modules and SVC status, with parameters to target modules and libraries via DDZIN/STEPLIB; reports cover module details, zaps, and ADAWRK autorestart data by file, transaction, checkpoint, or replication needs.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0164",
+      "level": 1,
+      "title": "6 Licensing Adabas",
+      "start_page": 103,
+      "end_page": 104,
+      "parent_id": null,
+      "breadcrumb": "6 Licensing Adabas",
+      "summary": "This section covers Adabas licensing: installing a valid XML license file (US-ASCII, with digital signature) on all mainframe platforms, using LICUTIL DISPLAY to view it, requirements (MLC 1.3.8+), and that Adabas terminates if the license is incorrect, insufficient, or missing.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0165",
+      "level": 1,
+      "title": "7 Adabas Security",
+      "start_page": 105,
+      "end_page": 116,
+      "parent_id": null,
+      "breadcrumb": "7 Adabas Security",
+      "summary": "This section covers Adabas security facilities including security system user IDs (RACF, ACF2, Top Secret) with SECUID ADARUN parameter and SECUID/STOPSU/STOPSUR commands, data encryption, multiclient files, ADASCR, and Adabas SAF security.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0166",
+          "level": 2,
+          "title": "Security System User IDs",
+          "start_page": 106,
+          "end_page": 108,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Security System User IDs",
+          "summary": "This section covers Adabas security system user IDs (from RACF, ACF2, Top Secret) for tracking user activity, including the SECUID ADARUN parameter, SECUID and STOPSU/STOPSUR operator commands, CICS SAF parameter, and support in system fields, logs, utilities, and session statistics.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0167",
+              "level": 3,
+              "title": "CICS System Requirements",
+              "start_page": 106,
+              "end_page": 106,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > CICS System Requirements",
+              "summary": "CICS-only requirement to code SAF=YES so security system user IDs are stored in Adabas user queue elements, preventing ADARSP200 subcode 21 when ADARUN SECUID=REQUIRE is in effect.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0168",
+              "level": 3,
+              "title": "SECUID ADARUN Parameter",
+              "start_page": 107,
+              "end_page": 107,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > SECUID ADARUN Parameter",
+              "summary": "SECUID ADARUN parameter sets security system user ID requirement levels for databases and handles calls from users lacking or changing IDs; SECUID, STOPSU, and STOPSUR operator commands alter settings or stop/delete users, with STOPSUR issuing response code 22 subcode 54.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0169",
+              "level": 3,
+              "title": "SECUID Operator Command",
+              "start_page": 107,
+              "end_page": 107,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > SECUID Operator Command",
+              "summary": "SECUID ADARUN parameter sets security user ID requirement levels; SECUID operator command alters it while nucleus is active (console/ADADBS OPERCOM); STOPSU stops/deletes a user, STOPSUR stops without immediate deletion until response code 22 subcode 54.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0170",
+              "level": 3,
+              "title": "STOPSU and STOPSUR Operator Commands",
+              "start_page": 107,
+              "end_page": 107,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > STOPSU and STOPSUR Operator Commands",
+              "summary": "STOPSU stops and deletes a specified security user ID, backing out open transactions; STOPSUR stops the user without immediate deletion, deleting the UQE only after response code 22 subcode 54 is issued.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0171",
+              "level": 3,
+              "title": "System Field Support for Security System User IDs",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > System Field Support for Security System User IDs",
+              "summary": "This section covers storing security system user IDs (SSIDs) in Adabas system fields via SY=SECUID, and their inclusion in CLOG/PLOG logs, operator command output, PRILOG (with CLOGLAYOUT=8), and utilities ADACDC and ADASEL (SELECT parameter, DISPLAY, EXPANDED).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0172",
+              "level": 3,
+              "title": "SECUID Field Included in Command and Protection Logs",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > SECUID Field Included in Command and Protection Logs",
+              "summary": "SECUID (security system user ID) is stored via SY=SECUID system fields and appears in Adabas command/protection logs (CLOGs, PLOGs), operator command output, PRILOG with CLOGLAYOUT=8, and utilities ADACDC and ADASEL.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0173",
+              "level": 3,
+              "title": "Operator Command Output Displays",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > Operator Command Output Displays",
+              "summary": "This section covers how security system user IDs (SSIDs) are stored via the SECUID system field and displayed in operator command outputs (DPARM, DCQ, DFILES, DUQ, DHQA), PRILOG reports, and Adabas utilities like ADACDC and ADASEL.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0174",
+              "level": 3,
+              "title": "PRILOG Displays",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > PRILOG Displays",
+              "summary": "PRILOG print program displays the SECUID (security system user ID) when CLOGLAYOUT=8 is used; all PRILOG reports include this field.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0175",
+              "level": 3,
+              "title": "Adabas Utility Support",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > Adabas Utility Support",
+              "summary": "This section covers Adabas utility support for security system user IDs (SSIDs), including ADACDC extract/output files and ADASEL SELECT parameter features (SECUID, DISPLAY, EXPANDED) for SSID handling.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0176",
+              "level": 3,
+              "title": "Adabas Session Statistics",
+              "start_page": 109,
+              "end_page": 109,
+              "parent_id": "n0166",
+              "breadcrumb": "7 Adabas Security > Security System User IDs > Adabas Session Statistics",
+              "summary": "ADAWRK's SECUID parameter (up to 24 IDs, 1\u20138 bytes each) filters Work part 1 autorestart records; Adabas Session Statistics include the security user ID; data encryption uses a user-supplied cipher key; multiclient files use owner IDs for per-user record access.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0177",
+          "level": 2,
+          "title": "Data Encryption",
+          "start_page": 109,
+          "end_page": 109,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Data Encryption",
+          "summary": "Data encryption is integral to Adabas (no options/modules): users supply a cipher key at record storage, keys aren't stored, and an Adabas user exit can insert valid cipher codes; also covers multiclient files with owner IDs for per-user record access.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0178",
+          "level": 2,
+          "title": "Multiclient Files",
+          "start_page": 109,
+          "end_page": 109,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Multiclient Files",
+          "summary": "ADAWRK's SECUID parameter filters Work part 1 autorestart records by up to 24 one-to-eight-byte security user IDs; session statistics include the security user ID; and data encryption uses a user-supplied cipher key not stored by Adabas.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0179",
+          "level": 2,
+          "title": "Adabas Security and ADASCR",
+          "start_page": 110,
+          "end_page": 110,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Adabas Security and ADASCR",
+          "summary": "This section covers Adabas Security and ADASCR, including access/update-level protection (permission values 0\u201314, file/field thresholds, passwords) and value-level protection (accept/reject value or range restrictions by user password).",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0180",
+              "level": 3,
+              "title": "Access/Update Level Protection",
+              "start_page": 110,
+              "end_page": 110,
+              "parent_id": "n0179",
+              "breadcrumb": "7 Adabas Security > Adabas Security and ADASCR > Access/Update Level Protection",
+              "summary": "Access/update level protection restricts file/field access and updates per user via permission values 0\u201314 tied to passwords, compared against file/field protection thresholds.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0181",
+              "level": 3,
+              "title": "Value Level Protection",
+              "start_page": 110,
+              "end_page": 110,
+              "parent_id": "n0179",
+              "breadcrumb": "7 Adabas Security > Adabas Security and ADASCR > Value Level Protection",
+              "summary": "Value-level protection restricts the type and range of values accessible or updatable in specific fields per user password, using accept/reject criteria for specific values or ranges; files must be password-protected.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0182",
+          "level": 2,
+          "title": "Adabas SAF Security",
+          "start_page": 111,
+          "end_page": 114,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Adabas SAF Security",
+          "summary": "Adabas SAF Security integrates Adabas resources into z/OS SAF-based security packages (RACF, ACF2, Top Secret), using user profiles and resource profiles to authorize, monitor, and audit access to Adabas data sets, transactions, and reports.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0183",
+              "level": 3,
+              "title": "Adabas Interface to SAF-based Packages",
+              "start_page": 111,
+              "end_page": 111,
+              "parent_id": "n0182",
+              "breadcrumb": "7 Adabas Security > Adabas SAF Security > Adabas Interface to SAF-based Packages",
+              "summary": "This section explains how Adabas integrates with z/OS SAF and compatible security packages (RACF, ACF2, Top Secret) for user authentication, profile-based resource authorization, and monitoring of access to data sets, volumes, transactions, and reports.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0184",
+              "level": 3,
+              "title": "Adabas SAF Security Overview",
+              "start_page": 112,
+              "end_page": 114,
+              "parent_id": "n0182",
+              "breadcrumb": "7 Adabas Security > Adabas SAF Security > Adabas SAF Security Overview",
+              "summary": "Adabas SAF Security integrates Adabas resources (nucleus, utilities, files, production environment) into central SAF security, controlled via a per-address-space server, Natural-based AOS administration, and the PINSAF plug-in.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0185",
+          "level": 2,
+          "title": "Related Security Options",
+          "start_page": 115,
+          "end_page": 116,
+          "parent_id": "n0165",
+          "breadcrumb": "7 Adabas Security > Related Security Options",
+          "summary": "This section covers related Adabas security options: Adabas Online System (AOS) security requiring Natural Security, Natural Security, and SAF repository-based security products including Entire Net-Work SAF Security (NETSAF), with resource profiles, access levels (READ, UPDATE, CONTROL), and point-of-access verification.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0186",
+              "level": 3,
+              "title": "Adabas Online System Security",
+              "start_page": 115,
+              "end_page": 115,
+              "parent_id": "n0185",
+              "breadcrumb": "7 Adabas Security > Related Security Options > Adabas Online System Security",
+              "summary": "This section covers Adabas Online System (AOS) security, which restricts access to Adabas online facilities and requires Natural Security as a prerequisite, plus related options like Natural Security and SAF repository security (ADASAF, NETSAF).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0187",
+              "level": 3,
+              "title": "Natural Security",
+              "start_page": 115,
+              "end_page": 115,
+              "parent_id": "n0185",
+              "breadcrumb": "7 Adabas Security > Related Security Options > Natural Security",
+              "summary": "This section covers Adabas security options including Natural Security (required for AOS Security, recommended for other Adabas features), Adabas SAF Security (ADASAF), and Entire Net-Work SAF Security (NETSAF) for z/OS.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0188",
+              "level": 3,
+              "title": "Using the SAF Repository to Secure Software AG Products",
+              "start_page": 115,
+              "end_page": 115,
+              "parent_id": "n0185",
+              "breadcrumb": "7 Adabas Security > Related Security Options > Using the SAF Repository to Secure Software AG Products",
+              "summary": "This section covers using the SAF repository to secure Software AG products, including Adabas SAF Security (ADASAF) and the optional z/OS NETSAF product, which secures Entire Net-Work clients accessing SAF-protected data sources like Adabas via resource profiles.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0189",
+              "level": 3,
+              "title": "Entire Net-Work SAF Security (NETSAF)",
+              "start_page": 115,
+              "end_page": 116,
+              "parent_id": "n0185",
+              "breadcrumb": "7 Adabas Security > Related Security Options > Entire Net-Work SAF Security (NETSAF)",
+              "summary": "NETSAF is an optional z/OS product securing Entire Net-Work clients' access to SAF-secured data sources like Adabas, with link-by-link activation, SAF repository resource profiles (file-level for Adabas), and READ/UPDATE/CONTROL access levels verified against the central security repository.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0190",
+      "level": 1,
+      "title": "8 Optional Product Extensions",
+      "start_page": 117,
+      "end_page": 148,
+      "parent_id": null,
+      "breadcrumb": "8 Optional Product Extensions",
+      "summary": "This section covers optional Adabas product extensions including Adabas Bridges, Caching Facility, Cluster Services, Delta Save, Encryption, Fastpath, Native SQL, Online System, Parallel Services, Review, SAF Security, SQL Gateway, Statistics, Text Retrieval, Transaction Manager, Vista, Event Replicator, and Net-Work Multisyst.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0191",
+          "level": 2,
+          "title": "Adabas Bridges",
+          "start_page": 118,
+          "end_page": 121,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Bridges",
+          "summary": "Adabas Bridge technology (including AVB for VSAM) enables unmodified applications using native DL/I, IMS/DB, or VSAM calls to access Adabas data in batch or online (CICS) environments, using a transparency table to map VSAM files to Adabas files.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0192",
+              "level": 3,
+              "title": "Adabas Bridge for VSAM",
+              "start_page": 118,
+              "end_page": 119,
+              "parent_id": "n0191",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Bridges > Adabas Bridge for VSAM",
+              "summary": "This section covers Adabas Bridge for VSAM (AVB), an add-on that lets VSAM-based applications access Adabas data without program changes in batch or online (CICS) environments, using a transparency table to map VSAM files to Adabas files and intercept OPEN/CLOSE requests to convert them to Adabas calls.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0193",
+                  "level": 4,
+                  "title": "Advantages of Adabas over VSAM",
+                  "start_page": 119,
+                  "end_page": 119,
+                  "parent_id": "n0192",
+                  "breadcrumb": "8 Optional Product Extensions > Adabas Bridges > Adabas Bridge for VSAM > Advantages of Adabas over VSAM",
+                  "summary": "This section covers Adabas Bridge for VSAM (AVB) concepts and advantages of Adabas over VSAM, including indexing, Natural/SQL support, data structure independence, restart/recovery, compression, security, and encryption.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0194",
+              "level": 3,
+              "title": "Adabas Bridge for DL/I (and IMS/DB)",
+              "start_page": 120,
+              "end_page": 121,
+              "parent_id": "n0191",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Bridges > Adabas Bridge for DL/I (and IMS/DB)",
+              "summary": "This section covers the Adabas Bridge for DL/I (ADL), a tool for migrating DL/I and IMS/DB databases to Adabas, including its conversion utilities, ADL directory, online services, Predict definition generation, call interface for DL/I languages, and consistency interface.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0195",
+                  "level": 4,
+                  "title": "Functional Units",
+                  "start_page": 120,
+                  "end_page": 120,
+                  "parent_id": "n0194",
+                  "breadcrumb": "8 Optional Product Extensions > Adabas Bridges > Adabas Bridge for DL/I (and IMS/DB) > Functional Units",
+                  "summary": "ADL (Adabas Bridge for DL/I/IMS/DB) migration tool: conversion utilities, ADL directory, Natural menu app, Predict definition generation, call interface for DL/I languages, and consistency interface.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0196",
+                  "level": 4,
+                  "title": "Advantages of Adabas over DL/I",
+                  "start_page": 121,
+                  "end_page": 121,
+                  "parent_id": "n0194",
+                  "breadcrumb": "8 Optional Product Extensions > Adabas Bridges > Adabas Bridge for DL/I (and IMS/DB) > Advantages of Adabas over DL/I",
+                  "summary": "This section covers advantages of Adabas over DL/I, including Natural data manipulation, automatic field-level compression, immediate release of deleted records, full HIDAM functionality, field/segment expansion without reload, trace facilities, batch CALLDLI test program, reduced online resources, and HD database support under z/OS.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0197",
+          "level": 2,
+          "title": "Adabas Caching Facility",
+          "start_page": 122,
+          "end_page": 122,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Caching Facility",
+          "summary": "The Adabas Caching Facility section covers operator commands and parameters for caching/fencing RABNs, files, or file ranges, prioritizing cache space via classes of service, and dynamically enabling/disabling or acquiring/releasing cache resources to reduce EXCP I/O and improve performance.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0198",
+          "level": 2,
+          "title": "Adabas Cluster Services",
+          "start_page": 123,
+          "end_page": 125,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Cluster Services",
+          "summary": "Adabas Cluster Services provides multinucleus, multithread parallel processing and data integrity across z/OS images in an IBM Parallel Sysplex, using Entire Net-Work for command communication and the ADACOM module to monitor and control clustered nuclei.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0199",
+              "level": 3,
+              "title": "Cluster Services With Other Adabas Products",
+              "start_page": 124,
+              "end_page": 124,
+              "parent_id": "n0198",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Cluster Services > Cluster Services With Other Adabas Products",
+              "summary": "This section covers Adabas Cluster Services with Entire Net-Work: how Adabas Online and Caching Facility support clustered z/OS nuclei, and how Entire Net-Work enables transparent cross-node logical database queries, job control (ADARUN), status broadcasting, and buffer/queue handling.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0200",
+              "level": 3,
+              "title": "Advantages of Using Entire Net-Work",
+              "start_page": 124,
+              "end_page": 125,
+              "parent_id": "n0198",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Cluster Services > Advantages of Using Entire Net-Work",
+              "summary": "Entire Net-Work lets users query a logical Adabas database across multiple z/OS images in a cluster as if single-node, with transparent application requests, ADARUN job control and subset parameters, status broadcast, one task per node, and buffer/queue management.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0201",
+                  "level": 4,
+                  "title": "Entire Net-Work XCF Option",
+                  "start_page": 125,
+                  "end_page": 125,
+                  "parent_id": "n0200",
+                  "breadcrumb": "8 Optional Product Extensions > Adabas Cluster Services > Advantages of Using Entire Net-Work > Entire Net-Work XCF Option",
+                  "summary": "Covers the Entire Net-Work XCF Option: an IBM cross-system coupling facility interface enabling authorized applications on one or more z/OS images in a sysplex to exchange data and status information between group members via the XCF line driver.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0202",
+          "level": 2,
+          "title": "Adabas Delta Save Facility",
+          "start_page": 126,
+          "end_page": 126,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Delta Save Facility",
+          "summary": "Adabas Delta Save Facility (DSF) backs up only changed Associator and Data Storage blocks (delta saves) to reduce save output and duration, supporting online saves, interim tape creation/merging, full tape consolidation, and restore from full plus delta tapes.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0203",
+          "level": 2,
+          "title": "Adabas Encryption",
+          "start_page": 127,
+          "end_page": 127,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Encryption",
+          "summary": "Adabas Encryption encrypts database container datasets (ASSO, DATA, WORK, etc.) at the dataset level using IBM Z hardware-based encryption and key management, transparent to existing applications; it does not cover tape or in-memory data.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0204",
+          "level": 2,
+          "title": "Adabas Fastpath",
+          "start_page": 127,
+          "end_page": 127,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Fastpath",
+          "summary": "Adabas Fastpath optimizes response time by servicing common direct and sequential access queries locally within the application process, avoiding OS and database overhead; it uses a query sampler to identify these frequent queries.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0205",
+          "level": 2,
+          "title": "Adabas Native SQL",
+          "start_page": 128,
+          "end_page": 128,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Native SQL",
+          "summary": "Adabas Native SQL is a high-level, SQL-like DML for accessing Adabas files from Ada, COBOL, FORTRAN, and PL/I applications, with a precompiler translating embedded SQL statements into Adabas native calls.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0206",
+          "level": 2,
+          "title": "Adabas Online System",
+          "start_page": 129,
+          "end_page": 130,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Online System",
+          "summary": "Adabas Online System (AOS) is an interactive, menu-driven online database administration tool for Adabas, offering DBA functions to monitor users, modify fields/files and layouts, control file access, and dynamically change ADARUN parameters, with batch-style utility equivalents and Basic Services for online session monitoring.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0207",
+          "level": 2,
+          "title": "Adabas Parallel Services",
+          "start_page": 131,
+          "end_page": 131,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Parallel Services",
+          "summary": "Adabas Parallel Services enables multinucleus, multithread parallel processing across up to 31 nuclei per cluster on multiple engines, sharing one physical database (DBID) for higher throughput and availability; applications see a single database target with no interface changes.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0208",
+          "level": 2,
+          "title": "Adabas Review",
+          "start_page": 131,
+          "end_page": 133,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Review",
+          "summary": "Adabas Review (formerly Review Database) provides monitoring, accounting, and reporting tools for Adabas performance, including local mode and hub-mode client/server data collection, to tune applications and support Cluster Services statistics.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0209",
+              "level": 3,
+              "title": "The Hub Server",
+              "start_page": 132,
+              "end_page": 132,
+              "parent_id": "n0208",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Review > The Hub Server",
+              "summary": "The Adabas Review Hub Server is the centralized data collector and reporting interface that consolidates monitoring data from multiple Adabas nuclei and clusters, handling usage, CMDRESP, I/O, buffer efficiency, and Cluster Services statistics via ADAREV, REVHUB, and Review nucleus components.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0210",
+              "level": 3,
+              "title": "The Interface Client",
+              "start_page": 133,
+              "end_page": 133,
+              "parent_id": "n0208",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Review > The Interface Client",
+              "summary": "The Adabas Review interface (ADALOG, RAOSDAEX, ADARVU) transmits Review data from the Adabas nucleus to the hub via ADALNK/ADASVC/ADAMPM interregion communication, using optimistic asynchronous calls with WTOs or user exits for hub activation errors.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0211",
+              "level": 3,
+              "title": "Interface Calls",
+              "start_page": 133,
+              "end_page": 133,
+              "parent_id": "n0208",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Review > Interface Calls",
+              "summary": "This section covers the Adabas Review interface's ADARVU module, which optimistically transmits Review data from Adabas nuclei to the Review hub using ADALNK, ADASVC, and ADAMPM interregion communication, including initialization checks, WTOs/user exits, and hub-side passive collection.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0212",
+              "level": 3,
+              "title": "Example Client/Server Environment",
+              "start_page": 133,
+              "end_page": 133,
+              "parent_id": "n0208",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Review > Example Client/Server Environment",
+              "summary": "This section covers the Adabas Review interface architecture: ADALOG command logging, RAOSDAEX command log extension, and ADARVU optimistic calls to the hub via ADALNK/ADASVC/ADAMPM interregion communication, including WTOs, user exits, and client/server hub initialization.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0213",
+          "level": 2,
+          "title": "Adabas SAF Security",
+          "start_page": 134,
+          "end_page": 134,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas SAF Security",
+          "summary": "This section covers Adabas SAF Security on z/OS, explaining how SAF-based security packages (RACF, ACF2, Top Secret) control user credentials and dataset/transaction access via security profiles.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0214",
+          "level": 2,
+          "title": "Adabas SQL Gateway",
+          "start_page": 135,
+          "end_page": 135,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas SQL Gateway",
+          "summary": "This section covers the Adabas SQL Gateway, a subset of CONNX client/server connectivity tools enabling real-time interactive access to multiple databases as one enterprise relational data source, including its components (Data Dictionary, ODBC/JDBC drivers, Host Data Server) and supported platforms.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0215",
+          "level": 2,
+          "title": "Adabas Statistics Facility",
+          "start_page": 136,
+          "end_page": 137,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Statistics Facility",
+          "summary": "The Adabas Statistics Facility (ASF) automates database status monitoring via a scheduled store program collecting start/end/during-nucleus data using store profiles, plus evaluation programs producing summary reports; use this section for ASF concepts, online menu commands, and statistics collection.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0216",
+              "level": 3,
+              "title": "Data Collection Program",
+              "start_page": 136,
+              "end_page": 136,
+              "parent_id": "n0215",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Statistics Facility > Data Collection Program",
+              "summary": "The Adabas Statistics Facility data collection program (store program) collects database status at start, end, or during nucleus sessions via scheduled batch runs or ad hoc ASF online menu commands, using DBA-defined store profiles specifying monitored databases/files.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0217",
+              "level": 3,
+              "title": "Data Evaluation Programs",
+              "start_page": 137,
+              "end_page": 137,
+              "parent_id": "n0215",
+              "breadcrumb": "8 Optional Product Extensions > Adabas Statistics Facility > Data Evaluation Programs",
+              "summary": "ASF evaluation programs use online menu-defined evaluation profiles (databases/files, data fields, units, critical levels, report types 01\u201310) to generate General, Trend, Critical, and Critical Trend reports.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0218",
+          "level": 2,
+          "title": "Adabas Text Retrieval",
+          "start_page": 138,
+          "end_page": 138,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Text Retrieval",
+          "summary": "Adabas Text Retrieval extension enabling simultaneous access to formatted and unformatted text data, managing indexes while storing document content externally, with free-text chapters searchable at paragraph/sentence level via Natural or third-generation language interfaces.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0219",
+          "level": 2,
+          "title": "Adabas Transaction Manager",
+          "start_page": 139,
+          "end_page": 139,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Transaction Manager",
+          "summary": "Adabas Transaction Manager (ATM) adds distributed transaction support to Adabas, coordinating global transactions across multiple Adabas databases and non-Adabas DBMSs (e.g., DB2, IMS) via Entire Net-Work, interoperating with transaction coordinators like CICS Syncpoint Manager and IBM's RRMS, and tracking in-flight, suspect, and participating resources.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0220",
+          "level": 2,
+          "title": "Adabas Vista",
+          "start_page": 140,
+          "end_page": 140,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Adabas Vista",
+          "summary": "Adabas Vista partitions data into independently managed files while applications see one simple Adabas file entity; it covers partitioning across multiple Adabas database services, independent partitions with differing FDTs, mixed access modes, and partition criteria.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0221",
+          "level": 2,
+          "title": "Event Replicator for Adabas",
+          "start_page": 141,
+          "end_page": 144,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Event Replicator for Adabas",
+          "summary": "Event Replicator for Adabas covers Software GmbH products that monitor Adabas data modifications and replicate them to another application, including Event Replication Overview and Target Adapter topics.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0222",
+              "level": 3,
+              "title": "Event Replication Overview",
+              "start_page": 142,
+              "end_page": 142,
+              "parent_id": "n0221",
+              "breadcrumb": "8 Optional Product Extensions > Event Replicator for Adabas > Event Replication Overview",
+              "summary": "Event Replicator for Adabas monitors specified Adabas files for record modifications (delete, store, update) and asynchronously replicates committed changes to target applications via messaging systems like EntireX or MQSeries, defined through subscriptions and destination definitions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0223",
+              "level": 3,
+              "title": "Event Replicator Target Adapter",
+              "start_page": 142,
+              "end_page": 144,
+              "parent_id": "n0221",
+              "breadcrumb": "8 Optional Product Extensions > Event Replicator for Adabas > Event Replicator Target Adapter",
+              "summary": "Event Replicator Target Adapter transforms replicated Adabas data for relational databases (Oracle, DB2, SQL Server, MySQL, Sybase), requiring a subscription with a global format buffer field table and a SAGTARG destination; it auto-creates a mapping schema to transform and apply data.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0224",
+          "level": 2,
+          "title": "Entire Net-Work Multisystem Processing Tool",
+          "start_page": 145,
+          "end_page": 146,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Entire Net-Work Multisystem Processing Tool",
+          "summary": "This section covers Entire Net-Work, Software GmbH's multisystem processing tool for distributed Adabas and client/server applications, including network-wide message delivery, transparent remote access to Adabas databases and Entire System Server/Entire Broker, platform support, and dynamic reconfiguration.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0225",
+          "level": 2,
+          "title": "Natural Application Development Environment",
+          "start_page": 147,
+          "end_page": 147,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Natural Application Development Environment",
+          "summary": "This section covers Natural, Software GmbH's 4GL for high-level Adabas access, including DDMs (data definition modules) that map logical views to Adabas files, user views, and FDT/DDM synchronization.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0226",
+          "level": 2,
+          "title": "Predict Data Dictionary System",
+          "start_page": 148,
+          "end_page": 148,
+          "parent_id": "n0190",
+          "breadcrumb": "8 Optional Product Extensions > Predict Data Dictionary System",
+          "summary": "Predict Data Dictionary System: Adabas-based online data dictionary for defining file/field structures, relationships, owners/users, and field verification rules, accessible directly from Natural, with online/batch entry and standard reports.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0227",
+      "level": 1,
+      "title": "Index",
+      "start_page": 149,
+      "end_page": 154,
+      "parent_id": null,
+      "breadcrumb": "Index",
+      "summary": "Index section of Adabas 8.6.1 concepts/facilities manual: a top-level alphabetical index listing concepts, utilities (ADADEF, ADALOD, ADAFRM, etc.), add-on products (Adabas Caching, Delta Save, Cluster Services, SQL Gateway), access methods, security (ACF2, SAF), and related commands/parameters with page references.",
+      "summary_source": "llm",
+      "children": []
+    }
+  ]
+}

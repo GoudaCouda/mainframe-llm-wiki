@@ -1,0 +1,840 @@
+{
+  "manual_id": "natural_9.3.3_first_steps",
+  "category": "software-ag/natural",
+  "title": "Natural 9.3.3 First Steps",
+  "source_pdf": "software-ag/natural/Natural_9.3.3_First_Steps.pdf",
+  "page_count": 104,
+  "toc_count": 68,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "First Steps",
+      "start_page": 1,
+      "end_page": 2,
+      "parent_id": null,
+      "breadcrumb": "First Steps",
+      "summary": "This section covers Natural Version 9.3.3 first steps, including licensing/legal notices, document ID, and version applicability for getting started with Natural.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0002",
+      "level": 1,
+      "title": "Table of Contents",
+      "start_page": 3,
+      "end_page": 4,
+      "parent_id": null,
+      "breadcrumb": "Table of Contents",
+      "summary": "Table of contents for the Natural 9.3.3 first-steps tutorial, covering Natural Studio invocation, library workspaces, command issuance, user library creation, programming modes, and a Hello World program with running, error correction, and stowing.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0003",
+      "level": 1,
+      "title": "Preface",
+      "start_page": 5,
+      "end_page": 6,
+      "parent_id": null,
+      "breadcrumb": "Preface",
+      "summary": "Tutorial preface covering Natural Studio invocation, library workspace setup, programming modes, and first steps: creating/running a Hello World program, database access, user input, loops/labels, inline subroutines, processing rules/helproutines, local and global data areas, external subroutines, and subprograms.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0004",
+      "level": 1,
+      "title": "1 About this Documentation",
+      "start_page": 7,
+      "end_page": 10,
+      "parent_id": null,
+      "breadcrumb": "1 About this Documentation",
+      "summary": "This section explains documentation conventions (bold, monospace, italic, curly braces, pipes, brackets, ellipses) for reading screen elements, service names, variables, typed text, and syntax choices, plus links to online support and training resources.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "Document Conventions",
+          "start_page": 8,
+          "end_page": 8,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Document Conventions",
+          "summary": "This section explains documentation conventions: bold for service names/APIs/classes, monospace for typed text, code, and system messages, plus syntax notation for variables, required choices in curly braces, alternatives with |, optional items in square brackets, and repeatable options with ellipsis.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0006",
+          "level": 2,
+          "title": "Online Information and Support",
+          "start_page": 8,
+          "end_page": 8,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Online Information and Support",
+          "summary": "This section documents documentation conventions (bold, monospace, italics, curly braces, pipes, brackets, ellipses) and lists online support resources: product documentation, training, and Tech Community.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0007",
+          "level": 2,
+          "title": "Data Protection",
+          "start_page": 9,
+          "end_page": 10,
+          "parent_id": "n0004",
+          "breadcrumb": "1 About this Documentation > Data Protection",
+          "summary": "This section covers documentation resources, product support via the Empower Portal, and data protection under GDPR for Software AG products.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0008",
+      "level": 1,
+      "title": "2 About this Tutorial",
+      "start_page": 11,
+      "end_page": 14,
+      "parent_id": null,
+      "breadcrumb": "2 About this Tutorial",
+      "summary": "This tutorial introduces Natural Studio and Natural programming for first-time Windows users, covering prerequisites (SAG-DEMO-DB), a sample application, and step-by-step exercises from a Hello World program to a database-driven employee lookup structured into modules.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0009",
+          "level": 2,
+          "title": "Prerequisites",
+          "start_page": 12,
+          "end_page": 12,
+          "parent_id": "n0008",
+          "breadcrumb": "2 About this Tutorial > Prerequisites",
+          "summary": "Prerequisites for the Natural Studio first-steps tutorial: demo database SAG-DEMO-DB must be installed (with Adabas, not Natural) and active; basic Microsoft Windows knowledge assumed; follow exercises in sequence.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0010",
+          "level": 2,
+          "title": "About the Sample Application",
+          "start_page": 12,
+          "end_page": 14,
+          "parent_id": "n0008",
+          "breadcrumb": "2 About this Tutorial > About the Sample Application",
+          "summary": "This section introduces the Natural Studio development environment and a sample tutorial application that builds a Hello World program and a database employee-lookup program, progressively refactoring code into external modules. It outlines prerequisites (SAG-DEMO-DB), exercise sequencing, and character-oriented map concepts.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0011",
+      "level": 1,
+      "title": "3 Getting Started with Natural Studio",
+      "start_page": 15,
+      "end_page": 20,
+      "parent_id": null,
+      "breadcrumb": "3 Getting Started with Natural Studio",
+      "summary": "This section covers invoking Natural Studio via the Windows Start menu, the library workspace (system vs. user libraries, SYS prefix rules, logical view), and issuing commands via menus, context menus, toolbars, or key combinations.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0012",
+          "level": 2,
+          "title": "Invoking Natural Studio",
+          "start_page": 16,
+          "end_page": 16,
+          "parent_id": "n0011",
+          "breadcrumb": "3 Getting Started with Natural Studio > Invoking Natural Studio",
+          "summary": "Covers invoking Natural Studio via the Windows Start menu entry, the initial local library workspace, and the distinction between system libraries (SYS-prefixed, reserved) and user libraries, including logical view organization.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0013",
+          "level": 2,
+          "title": "Library Workspace",
+          "start_page": 16,
+          "end_page": 16,
+          "parent_id": "n0011",
+          "breadcrumb": "3 Getting Started with Natural Studio > Library Workspace",
+          "summary": "Covers invoking Natural Studio via Windows Start menu, initial local library workspace, and Natural system files (FNAT/FUSER) distinguishing reserved SYS system libraries from user libraries, including logical view for organizing objects by type.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0014",
+          "level": 2,
+          "title": "Issuing Commands",
+          "start_page": 17,
+          "end_page": 17,
+          "parent_id": "n0011",
+          "breadcrumb": "3 Getting Started with Natural Studio > Issuing Commands",
+          "summary": "Explains how to issue commands in Natural Studio via menus, context menus, toolbar buttons, or key combinations (e.g., right-click/SHIFT+F10), and notes that some menus/toolbars appear only in specific contexts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0015",
+          "level": 2,
+          "title": "Creating a User Library",
+          "start_page": 18,
+          "end_page": 18,
+          "parent_id": "n0011",
+          "breadcrumb": "3 Getting Started with Natural Studio > Creating a User Library",
+          "summary": "Creating a user library named TUTORIAL via the User Libraries node and New context menu; also covers Natural's Structured vs. Reporting programming modes and checking structured mode via Tools > Session Parameters > Compiler Options.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0016",
+          "level": 2,
+          "title": "Programming Modes",
+          "start_page": 18,
+          "end_page": 20,
+          "parent_id": "n0011",
+          "breadcrumb": "3 Getting Started with Natural Studio > Programming Modes",
+          "summary": "This section covers creating a user library (e.g., TUTORIAL) in Natural Studio and the two programming modes\u2014Structured vs. Reporting\u2014plus how to verify/activate Structured mode via Session Parameters > Compiler Options, since reporting mode causes errors with END-IF, END-READ, and END-REPEAT.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0017",
+      "level": 1,
+      "title": "4 Hello World!",
+      "start_page": 21,
+      "end_page": 28,
+      "parent_id": null,
+      "breadcrumb": "4 Hello World!",
+      "summary": "The section covers creating a Natural \"Hello World!\" program using DISPLAY and END statements, comment syntax (* or /*), running via the RUN system command (which auto-checks and compiles), and correcting program errors.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0018",
+          "level": 2,
+          "title": "Creating a Program",
+          "start_page": 22,
+          "end_page": 22,
+          "parent_id": "n0017",
+          "breadcrumb": "4 Hello World! > Creating a Program",
+          "summary": "Creating a Natural \"Hello World!\" program in the TUTORIAL library: use New Source > Program, enter DISPLAY \"Hello world!\" and END, with asterisk (*) or /* */ comment syntax.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0019",
+          "level": 2,
+          "title": "Running a Program",
+          "start_page": 23,
+          "end_page": 23,
+          "parent_id": "n0017",
+          "breadcrumb": "4 Hello World! > Running a Program",
+          "summary": "The RUN system command automatically invokes CHECK to validate program code, then compiles and executes it on the fly; EXECUTE runs the stowed version instead, and RUN is accessible via the Object menu or toolbar.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0020",
+          "level": 2,
+          "title": "Correcting Program Errors",
+          "start_page": 24,
+          "end_page": 24,
+          "parent_id": "n0017",
+          "breadcrumb": "4 Hello World! > Correcting Program Errors",
+          "summary": "Demonstrates creating and fixing a syntax error in a Hello World program by deleting a quotation mark in a DISPLAY statement, then using the error dialog to correct it and continue.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0021",
+          "level": 2,
+          "title": "Stowing a Program",
+          "start_page": 25,
+          "end_page": 25,
+          "parent_id": "n0017",
+          "breadcrumb": "4 Hello World! > Stowing a Program",
+          "summary": "The STOW system command compiles and stores source and generated program in the Natural system file, automatically invoking CHECK; use STOW As to name a program (e.g., \"HELLO\"), while SAVE preserves code with syntax errors.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0022",
+          "level": 2,
+          "title": "Setting the Workspace Options",
+          "start_page": 26,
+          "end_page": 28,
+          "parent_id": "n0017",
+          "breadcrumb": "4 Hello World! > Setting the Workspace Options",
+          "summary": "Explains how to open Tools > Options, navigate to the Workspace page, enable success-message dialogs, and save settings via OK; line numbers are controlled on the Program Editor page.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0023",
+      "level": 1,
+      "title": "5 Database Access",
+      "start_page": 29,
+      "end_page": 38,
+      "parent_id": null,
+      "breadcrumb": "5 Database Access",
+      "summary": "This section covers starting the SAG-DEMO-DB demo database via Adabas DBA Workbench, saving a program under a new name, defining data with a view, and reading data from a database file.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0024",
+          "level": 2,
+          "title": "Starting the Demo Database",
+          "start_page": 30,
+          "end_page": 30,
+          "parent_id": "n0023",
+          "breadcrumb": "5 Database Access > Starting the Demo Database",
+          "summary": "Explains starting the SAG-DEMO-DB demo database via Adabas DBA Workbench on Windows (or via Linux/Cloud admin), checking status \"Active\" and using Database > Start, since examples fail if it isn't running.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0025",
+          "level": 2,
+          "title": "Saving Your Program Under a New Name",
+          "start_page": 31,
+          "end_page": 31,
+          "parent_id": "n0023",
+          "breadcrumb": "5 Database Access > Saving Your Program Under a New Name",
+          "summary": "Covers saving a Natural program under a new name via Object > Save As (e.g., naming it PGM01), then defining required database data using DEFINE DATA...END-DEFINE and data definition modules (DDMs) for database file access.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0026",
+          "level": 2,
+          "title": "Defining the Required Data Using a View",
+          "start_page": 31,
+          "end_page": 34,
+          "parent_id": "n0023",
+          "breadcrumb": "5 Database Access > Defining the Required Data Using a View",
+          "summary": "This section covers defining required database data in Natural using DEFINE DATA...END-DEFINE, data definition modules (DDMs), and importing fields from a DDM (e.g., SYSEXDDM EMPLOYEES) into a program view.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0027",
+          "level": 2,
+          "title": "Reading Data from a Database",
+          "start_page": 35,
+          "end_page": 35,
+          "parent_id": "n0023",
+          "breadcrumb": "5 Database Access > Reading Data from a Database",
+          "summary": "Explains adding a READ loop with READ EMPLOYEES-VIEW BY NAME and DISPLAY to read database records sorted by name, plus handling Adabas non-activity transaction-abort errors by repeating the last action.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0028",
+          "level": 2,
+          "title": "Reading Selected Data from a Database",
+          "start_page": 36,
+          "end_page": 38,
+          "parent_id": "n0023",
+          "breadcrumb": "5 Database Access > Reading Selected Data from a Database",
+          "summary": "This section covers restricting database reads using READ ... STARTING FROM and ENDING AT with user-defined variables (e.g., #NAME-START, #NAME-END) initialized via INIT, plus DISPLAY output formatting and paging.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0029",
+      "level": 1,
+      "title": "6 User Input",
+      "start_page": 39,
+      "end_page": 56,
+      "parent_id": null,
+      "breadcrumb": "6 User Input",
+      "summary": "Covers the INPUT statement syntax for prompting users for starting/ending names, including AD=MT parameters (modifiable output field, lowercase-to-uppercase translation), labels, data fields, and the slash line-break operator.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0030",
+          "level": 2,
+          "title": "Allowing for User Input",
+          "start_page": 40,
+          "end_page": 41,
+          "parent_id": "n0029",
+          "breadcrumb": "6 User Input > Allowing for User Input",
+          "summary": "Covers the INPUT statement for prompting user input, with AD=MT session parameters (modifiable fields, lowercase-to-uppercase translation), labels, data fields, and the slash line-break syntax in a Natural sample application.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0031",
+          "level": 2,
+          "title": "Designing a Map for User Input",
+          "start_page": 42,
+          "end_page": 51,
+          "parent_id": "n0029",
+          "breadcrumb": "6 User Input > Designing a Map for User Input",
+          "summary": "This section covers creating and testing a map in the map editor to design user input layouts, including inserting text constants/labels, defining data fields, specifying names and attributes, adding system variables for date/time, and stowing maps.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0032",
+              "level": 3,
+              "title": "Creating a Map",
+              "start_page": 43,
+              "end_page": 43,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Creating a Map",
+              "summary": "This section covers creating a map via the map editor (New Source > Map or toolbar button) and the workflow steps for defining text fields, labels, data fields, names/attributes, system variables, testing, and stowing a map for user input.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Defining Text Fields",
+              "start_page": 44,
+              "end_page": 44,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Defining Text Fields",
+              "summary": "This section covers adding text fields (constants/labels) to a map via Insert > Text Constant or toolbar, dragging to set length (format A, alphanumeric), and exiting the mode by clicking elsewhere.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0034",
+              "level": 3,
+              "title": "Specifying Labels for Text Fields",
+              "start_page": 45,
+              "end_page": 45,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Specifying Labels for Text Fields",
+              "summary": "This section covers labeling text fields via context menu Definition or double-click, entering labels like \"Start:\"/\"End:\", and defining data fields using Insert > Data Field or Import > Data Field with format/length options.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0035",
+              "level": 3,
+              "title": "Defining Data Fields",
+              "start_page": 45,
+              "end_page": 46,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Defining Data Fields",
+              "summary": "Covers adding and labeling text fields, then defining data fields via Insert > Data Field (manual length/format) or Import > Data Field (select from library, auto format), including drawing, dragging, and resizing.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0036",
+              "level": 3,
+              "title": "Specifying Names and Attributes for Data Fields",
+              "start_page": 47,
+              "end_page": 48,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Specifying Names and Attributes for Data Fields",
+              "summary": "This section covers defining data field names and attributes in Natural maps: opening Field Definition via context menu or double-click, setting the Field name (e.g., #NAME-START), format A, length, and I/O characteristics (Output, Modifiable) so map input maps to program variables.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0037",
+              "level": 3,
+              "title": "Adding System Variables",
+              "start_page": 49,
+              "end_page": 49,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Adding System Variables",
+              "summary": "This section covers adding system variables (beginning with `*`) to a map via Insert > Import > System Variable, which display session info like current date and time when the program runs.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0038",
+              "level": 3,
+              "title": "Testing a Map",
+              "start_page": 50,
+              "end_page": 51,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Testing a Map",
+              "summary": "Testing a map via Object menu > Test or toolbar button to verify map behavior; output shows input fields with filler characters, ENTER returns to editor.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0039",
+              "level": 3,
+              "title": "Stowing a Map",
+              "start_page": 52,
+              "end_page": 52,
+              "parent_id": "n0031",
+              "breadcrumb": "6 User Input > Designing a Map for User Input > Stowing a Map",
+              "summary": "Covers stowing a tested map (same as stowing a program, naming it \"MAP01\") and invoking it in a Natural program via `INPUT USING MAP 'MAP01'`, with map names in single quotes.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0040",
+          "level": 2,
+          "title": "Invoking the Map from Your Program",
+          "start_page": 52,
+          "end_page": 52,
+          "parent_id": "n0029",
+          "breadcrumb": "6 User Input > Invoking the Map from Your Program",
+          "summary": "This section covers stowing a map as \"MAP01\" and invoking it from a Natural program via `INPUT USING MAP 'MAP01'` (or WRITE), where the map name must be in single quotes to distinguish it from a variable.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0041",
+          "level": 2,
+          "title": "Ensuring that an Ending Name is Always Used",
+          "start_page": 53,
+          "end_page": 56,
+          "parent_id": "n0029",
+          "breadcrumb": "6 User Input > Ensuring that an Ending Name is Always Used",
+          "summary": "Explains ensuring an ending name is always used in Natural READ ... STARTING FROM/ENDING AT by removing INIT defaults and adding IF #NAME-END = ' ' THEN MOVE #NAME-START TO #NAME-END END-IF.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0042",
+      "level": 1,
+      "title": "7 Loops and Labels",
+      "start_page": 57,
+      "end_page": 62,
+      "parent_id": null,
+      "breadcrumb": "7 Loops and Labels",
+      "summary": "This section covers using REPEAT/END-REPEAT loops with labels (e.g., RP1.) and the ESCAPE BOTTOM (label) statement to exit a specific loop, plus displaying a \"not found\" message, in Natural programming.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0043",
+          "level": 2,
+          "title": "Allowing Repeated Usage",
+          "start_page": 58,
+          "end_page": 59,
+          "parent_id": "n0042",
+          "breadcrumb": "7 Loops and Labels > Allowing Repeated Usage",
+          "summary": "Covers adding a REPEAT loop with a label (RP1.) and END-REPEAT to repeatedly display employee lists, using ESCAPE BOTTOM (RP1.) to exit when a dot is entered, with label specification needed for nested loops.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0044",
+          "level": 2,
+          "title": "Displaying a Message Indicating that Information was not Found",
+          "start_page": 60,
+          "end_page": 62,
+          "parent_id": "n0042",
+          "breadcrumb": "7 Loops and Labels > Displaying a Message Indicating that Information was not Found",
+          "summary": "Defines a not-found message in a READ loop using a label (RD1.) on the READ statement, checking *COUNTER (RD1.) = 0 and displaying a REINPUT message when no records match.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0045",
+      "level": 1,
+      "title": "8 Inline Subroutines",
+      "start_page": 63,
+      "end_page": 66,
+      "parent_id": null,
+      "breadcrumb": "8 Inline Subroutines",
+      "summary": "This section covers defining and performing inline subroutines in Natural, including the DEFINE SUBROUTINE/END-SUBROUTINE syntax, the PERFORM statement, IF/ELSE logic with RESET, and using a user-defined variable (#MARK) to display an asterisk for employees with 20+ leave days.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0046",
+          "level": 2,
+          "title": "Defining the Inline Subroutine",
+          "start_page": 64,
+          "end_page": 64,
+          "parent_id": "n0045",
+          "breadcrumb": "8 Inline Subroutines > Defining the Inline Subroutine",
+          "summary": "Explains defining an inline subroutine in Natural using DEFINE SUBROUTINE ... END-SUBROUTINE, with parameters like #MARK, and invocation when employee leave days \u226520.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0047",
+          "level": 2,
+          "title": "Performing the Inline Subroutine",
+          "start_page": 65,
+          "end_page": 66,
+          "parent_id": "n0045",
+          "breadcrumb": "8 Inline Subroutines > Performing the Inline Subroutine",
+          "summary": "Covers performing an inline subroutine: using IF/ELSE with PERFORM MARK-SPECIAL-EMPLOYEES and RESET #MARK to set an asterisk when LEAVE-DUE >= 20, then DISPLAY with a new column.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0048",
+      "level": 1,
+      "title": "9 Processing Rules and Helproutines",
+      "start_page": 67,
+      "end_page": 72,
+      "parent_id": null,
+      "breadcrumb": "9 Processing Rules and Helproutines",
+      "summary": "Processing rules and helproutines are defined for fields in a map; this section covers defining a processing rule via the Field Rules dialog, using IF/REINPUT/MARK syntax, and the ampersand field substitution.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0049",
+          "level": 2,
+          "title": "Defining a Processing Rule",
+          "start_page": 68,
+          "end_page": 69,
+          "parent_id": "n0048",
+          "breadcrumb": "9 Processing Rules and Helproutines > Defining a Processing Rule",
+          "summary": "Covers defining field processing rules in a map via the Field Rules dialog, using IF/REINPUT/MARK syntax with the & field placeholder to validate input and display messages.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0050",
+          "level": 2,
+          "title": "Defining a Helproutine",
+          "start_page": 70,
+          "end_page": 72,
+          "parent_id": "n0048",
+          "breadcrumb": "9 Processing Rules and Helproutines > Defining a Helproutine",
+          "summary": "This section covers defining a helproutine via New Source > Helproutine, writing WRITE/END statements, stowing it with a name like HLP01, and associating it with a map field through the Field Definition dialog's Helproutine box using quoted name syntax.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0051",
+      "level": 1,
+      "title": "10 Local Data Areas",
+      "start_page": 73,
+      "end_page": 82,
+      "parent_id": null,
+      "breadcrumb": "10 Local Data Areas",
+      "summary": "This section covers creating a Local Data Area (LDA) in the data area editor, defining data fields (level, name, format, length) manually or via Import from a DDM, and referencing the LDA by name in a program's DEFINE DATA statement for reusable field definitions.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0052",
+          "level": 2,
+          "title": "Creating a Local Data Area",
+          "start_page": 74,
+          "end_page": 74,
+          "parent_id": "n0051",
+          "breadcrumb": "10 Local Data Areas > Creating a Local Data Area",
+          "summary": "Creating a Local Data Area (LDA) via the data area editor (New Source > Local Data Area) to define program fields outside the program, with DEFINE DATA referencing the LDA by name for reusability.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0053",
+          "level": 2,
+          "title": "Defining Data Fields",
+          "start_page": 75,
+          "end_page": 77,
+          "parent_id": "n0051",
+          "breadcrumb": "10 Local Data Areas > Defining Data Fields",
+          "summary": "This section covers defining local data fields in the Data Area Editor: manually setting Level, Name, Format, and Length values, or importing fields from a program via the Import command and Import Data Field dialog.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0054",
+          "level": 2,
+          "title": "Importing the Required Data Fields from a DDM",
+          "start_page": 78,
+          "end_page": 78,
+          "parent_id": "n0051",
+          "breadcrumb": "10 Local Data Areas > Importing the Required Data Fields from a DDM",
+          "summary": "This section covers importing required data fields from a DDM (data definition module) via the data area editor: selecting #MARK, using Import, choosing SYSEXDDM and a DDM like EMPLOYEES, selecting fields (PERSONNEL-ID, FULL-NAME, etc.), and confirming with a view name such as EMPLOYEES-VIEW.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0055",
+          "level": 2,
+          "title": "Referencing the Local Data Area from Your Program",
+          "start_page": 79,
+          "end_page": 82,
+          "parent_id": "n0051",
+          "breadcrumb": "10 Local Data Areas > Referencing the Local Data Area from Your Program",
+          "summary": "Explains referencing a stowed local data area (LDA) in a Natural program by modifying the DEFINE DATA statement with `LOCAL USING LDA01`, including syntax and running the program.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0056",
+      "level": 1,
+      "title": "11 Global Data Areas",
+      "start_page": 83,
+      "end_page": 88,
+      "parent_id": null,
+      "breadcrumb": "11 Global Data Areas",
+      "summary": "Covers creating a Global Data Area (GDA) from an existing local data area via Save As with type \"Global\", sharing data across programs/subroutines, and stowing order (GDA first, then referencing objects).",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0057",
+          "level": 2,
+          "title": "Creating a Global Data Area from an Existing Local Data Area",
+          "start_page": 84,
+          "end_page": 85,
+          "parent_id": "n0056",
+          "breadcrumb": "11 Global Data Areas > Creating a Global Data Area from an Existing Local Data Area",
+          "summary": "Creating a Global Data Area (GDA) from an existing local data area via Save As, changing the name to GDA01 and type to Global, deleting unneeded fields, and stowing the GDA before referencing objects.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0058",
+          "level": 2,
+          "title": "Adapting the Local Data Area",
+          "start_page": 86,
+          "end_page": 86,
+          "parent_id": "n0056",
+          "breadcrumb": "11 Global Data Areas > Adapting the Local Data Area",
+          "summary": "This section covers removing all fields except #NAME-START and #NAME-END from local data area LDA01, stowing the modified data area, and referencing the global data area via the DEFINE DATA statement in a Natural program.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0059",
+          "level": 2,
+          "title": "Referencing the Global Data Area from Your Program",
+          "start_page": 86,
+          "end_page": 88,
+          "parent_id": "n0056",
+          "breadcrumb": "11 Global Data Areas > Referencing the Global Data Area from Your Program",
+          "summary": "Covers removing fields from local data area LDA01 (keeping #NAME-START/#NAME-END), stowing it, and referencing a stowed global data area GDA01 in a program's DEFINE DATA via GLOBAL USING before LOCAL USING, noting the required definition order.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0060",
+      "level": 1,
+      "title": "12 External Subroutines",
+      "start_page": 89,
+      "end_page": 94,
+      "parent_id": null,
+      "breadcrumb": "12 External Subroutines",
+      "summary": "This section covers creating an external subroutine via New Source > Subroutine, coding DEFINE SUBROUTINE with GDA/LDA, stowing it under an object name (e.g., SUBR01) distinct from its code-defined name, and invoking it with PERFORM, which falls back to an external subroutine when the internal one is absent.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0061",
+          "level": 2,
+          "title": "Creating an External Subroutine",
+          "start_page": 90,
+          "end_page": 90,
+          "parent_id": "n0060",
+          "breadcrumb": "12 External Subroutines > Creating an External Subroutine",
+          "summary": "This section covers creating an external subroutine as a separate object from an inline DEFINE SUBROUTINE, including opening a source editor via New Source > Subroutine in the library workspace and coding the DEFINE SUBROUTINE statement the same way.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0062",
+          "level": 2,
+          "title": "Referencing the External Subroutine from Your Program",
+          "start_page": 91,
+          "end_page": 94,
+          "parent_id": "n0060",
+          "breadcrumb": "12 External Subroutines > Referencing the External Subroutine from Your Program",
+          "summary": "Explains using PERFORM to invoke an external subroutine, noting Natural matches the subroutine name defined in code (not the saved object name), and that the inline subroutine must be removed from the program.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0063",
+      "level": 1,
+      "title": "13 Subprograms",
+      "start_page": 95,
+      "end_page": 104,
+      "parent_id": null,
+      "breadcrumb": "13 Subprograms",
+      "summary": "This section covers creating subprograms and CALLNAT statements, including modifying local data areas, creating parameter data areas, and referencing subprograms from programs.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0064",
+          "level": 2,
+          "title": "Modifying the Local Data Area",
+          "start_page": 96,
+          "end_page": 97,
+          "parent_id": "n0063",
+          "breadcrumb": "13 Subprograms > Modifying the Local Data Area",
+          "summary": "This section covers adding fields (#PERS-ID, #MAKE, #MODEL) to a local data area via the Data Field Definition dialog (Insert > Data Field) to support a CALLNAT-invoked subprogram that performs a FIND on the VEHICLES file.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0065",
+          "level": 2,
+          "title": "Creating a Parameter Data Area from an Existing Local Data Area",
+          "start_page": 98,
+          "end_page": 98,
+          "parent_id": "n0063",
+          "breadcrumb": "13 Subprograms > Creating a Parameter Data Area from an Existing Local Data Area",
+          "summary": "Explains creating a Parameter Data Area (PDA) from an existing Local Data Area by deleting fields #NAME-START and #NAME-END, then using Save As with type \"Parameter\" (e.g., name PDA01) and stowing it.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0066",
+          "level": 2,
+          "title": "Creating Another Local Data Area Containing a Different View",
+          "start_page": 99,
+          "end_page": 99,
+          "parent_id": "n0063",
+          "breadcrumb": "13 Subprograms > Creating Another Local Data Area Containing a Different View",
+          "summary": "Creating a second local data area with a different view by importing selected fields (PERSONNEL-ID, CAR-DETAILS, MAKE, MODEL) from the VEHICLES DDM in SYSEXDDM via the Import Data Field dialog and View Definition dialog.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0067",
+          "level": 2,
+          "title": "Creating a Subprogram",
+          "start_page": 100,
+          "end_page": 100,
+          "parent_id": "n0063",
+          "breadcrumb": "13 Subprograms > Creating a Subprogram",
+          "summary": "This section covers creating a subprogram that uses a parameter data area and local data area to retrieve VEHICLES file information, including steps to create a subprogram via New Source > Subprogram and pass a personnel ID from PGM01.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0068",
+          "level": 2,
+          "title": "Referencing the Subprogram from Your Program",
+          "start_page": 101,
+          "end_page": 104,
+          "parent_id": "n0063",
+          "breadcrumb": "13 Subprograms > Referencing the Subprogram from Your Program",
+          "summary": "This section covers invoking a subprogram from a main program via CALLNAT, passing parameters by address through DEFINE DATA PARAMETER, matching sequence/format/length, and using RESET before CALLNAT.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

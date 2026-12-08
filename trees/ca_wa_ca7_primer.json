@@ -1,0 +1,1061 @@
+{
+  "manual_id": "ca_wa_ca7_primer",
+  "category": "broadcom/ca7",
+  "title": "CA WA CA7 Primer",
+  "source_pdf": "broadcom/ca7/CA_WA_CA7_Primer.pdf",
+  "page_count": 178,
+  "toc_count": 86,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "CA Workload Automation CA 7 Edition Primer",
+      "start_page": 1,
+      "end_page": 178,
+      "parent_id": null,
+      "breadcrumb": "CA Workload Automation CA 7 Edition Primer",
+      "summary": "CA 7 Edition Primer (v12.0.00) covers CA Workload Automation CA 7 documentation overview, licensing/copyright terms, and restricted-rights notices\u2014use it for product documentation context and legal/usage information, not command syntax or error codes.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0002",
+          "level": 2,
+          "title": "CA Technologies Product References",
+          "start_page": 3,
+          "end_page": 3,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > CA Technologies Product References",
+          "summary": "This section lists CA Technologies products referenced in the CA WA CA 7 Edition Primer (including CA Librarian, CA Panvalet, and CA WA Restart Option) and provides support/feedback contact resources.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0003",
+          "level": 2,
+          "title": "Contact CA Technologies",
+          "start_page": 3,
+          "end_page": 4,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Contact CA Technologies",
+          "summary": "This section lists related CA Technologies products (CA WA CA 7 Edition, CA Librarian, CA Panvalet, CA WA Restart Option) and provides support/feedback contacts and resources.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0004",
+          "level": 2,
+          "title": "Contents",
+          "start_page": 5,
+          "end_page": 8,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Contents",
+          "summary": "This section covers the CA Workload Automation CA 7 Edition Primer contents, including getting started, logging on/off, accessing the database, displaying command output, defining jobs (adding, copying job records), and scheduling jobs via calendars and job scheduling screens.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "Introduction",
+          "start_page": 9,
+          "end_page": 22,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction",
+          "summary": "This Primer introduces CA WA CA 7 Edition to new users, covering basic scheduling functions, logging on/off, accessing the database, displaying command output, and using screens to define the database.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0006",
+              "level": 3,
+              "title": "Getting Started",
+              "start_page": 9,
+              "end_page": 9,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Getting Started",
+              "summary": "This section introduces CA WA CA 7 Edition basics: using the Primer, logging on/off, accessing the database, displaying command output, and using screens to define the database for basic scheduling functions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0007",
+              "level": 3,
+              "title": "Using This Book",
+              "start_page": 10,
+              "end_page": 10,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Using This Book",
+              "summary": "This primer introduces basic CA WA CA 7 Edition tasks and hands-on online execution, including screen differences, error message lookup via the Message Reference Guide, and skipping non-applicable chapters.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0008",
+              "level": 3,
+              "title": "Logging On",
+              "start_page": 11,
+              "end_page": 12,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Logging On",
+              "summary": "This section covers logging on to CA WA CA 7 Edition via ISPF: selecting the application from the ISPF menu, choosing the ONLINE option on the CA-7 Primary Option Menu, and the logon screen fields (USERID, PASSWORD, TERMINAL NAME, VTAM APPLID, LUNAME), including unauthorized ID messages and contacting the security administrator or systems programmer.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0009",
+              "level": 3,
+              "title": "Accessing the Database",
+              "start_page": 13,
+              "end_page": 18,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Accessing the Database",
+              "summary": "The DB command opens the CA WA CA 7 Data Base Maintenance Menu, from which users access screens to add, define, or maintain database information such as CPU jobs, scheduling, job predecessors/successors, workload documentation, I/O networks, and data sets.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0010",
+              "level": 3,
+              "title": "Displaying Command Output",
+              "start_page": 19,
+              "end_page": 20,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Displaying Command Output",
+              "summary": "This section covers using top-line commands like `/DISPLAY,ST=KEY` in CA WA CA 7 to display formatted command output, including PF/PA key mappings, paging with Enter, and screen navigation.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0011",
+              "level": 3,
+              "title": "Logging Off",
+              "start_page": 21,
+              "end_page": 22,
+              "parent_id": "n0005",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Introduction > Logging Off",
+              "summary": "The /LOGOFF command logs out of CA WA CA 7 Edition from any screen, while /CLOSE returns to VTAM or the CA-7 Primary Option menu under ISPF.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0012",
+          "level": 2,
+          "title": "Defining Jobs",
+          "start_page": 23,
+          "end_page": 30,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs",
+          "summary": "This section covers defining computer jobs in CA WA CA 7 Edition via the CPU Job Definition screen, including displaying the screen, adding jobs, displaying and copying job records, and related commands, parameters, and syntax.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0013",
+              "level": 3,
+              "title": "Displaying the CPU Job Definition Screen",
+              "start_page": 23,
+              "end_page": 23,
+              "parent_id": "n0012",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs > Displaying the CPU Job Definition Screen",
+              "summary": "Explains how to display the CA-7 CPU Job Definition screen by entering 1 in the FUNCTION field of the Data Base Maintenance Menu, used for defining computer jobs.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0014",
+              "level": 3,
+              "title": "Adding a Job",
+              "start_page": 24,
+              "end_page": 26,
+              "parent_id": "n0012",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs > Adding a Job",
+              "summary": "Covers adding a job in CA WA CA 7 via the CPU Job Definition screen: entering the ADD function, job name (first seven letters of name plus A), and SYSTEM (PRIMER), with optional fields for JCL, requirements, execution, and resources.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0015",
+              "level": 3,
+              "title": "Adding Another Job",
+              "start_page": 27,
+              "end_page": 27,
+              "parent_id": "n0012",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs > Adding Another Job",
+              "summary": "Explains adding a job in CA-7 by reusing NAMEA's values: enter FUNCTION ADD, set JOB to NAMEB, press Enter, and confirm via the ADD SUCCESSFUL message; MEMBER auto-updates to the job name.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0016",
+              "level": 3,
+              "title": "Displaying Job Records",
+              "start_page": 28,
+              "end_page": 28,
+              "parent_id": "n0012",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs > Displaying Job Records",
+              "summary": "The LJOB,JOB=NAME* command displays job records for jobs matching a name pattern, showing fields like job name, JCL member, system, scheduling status, and last-run date/time.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0017",
+              "level": 3,
+              "title": "Copying Job Records",
+              "start_page": 29,
+              "end_page": 30,
+              "parent_id": "n0012",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Defining Jobs > Copying Job Records",
+              "summary": "Explains how to copy an existing CA-7 job record (e.g., NAMEA) by listing it with the LIST command, modifying fields on the CPU Job Definition screen, and adding the new job to the database.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0018",
+          "level": 2,
+          "title": "Scheduling Jobs",
+          "start_page": 31,
+          "end_page": 56,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs",
+          "summary": "This section covers scheduling jobs in CA WA CA 7 Edition using calendars to define processing days, including commands like /DISPLAY, FM=SCAL and methods for scheduling jobs on certain days, after other jobs, or triggering other jobs.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0019",
+              "level": 3,
+              "title": "Selecting a Calendar",
+              "start_page": 31,
+              "end_page": 33,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Selecting a Calendar",
+              "summary": "This section covers using calendars in CA WA CA 7 to define normal vs. nonprocessing days (weekends/holidays), including the /DISPLAY, FM=SCAL command to list available calendars and selecting a calendar to schedule jobs on specific days.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0020",
+              "level": 3,
+              "title": "Scheduling a Job To Run On Certain Days",
+              "start_page": 34,
+              "end_page": 42,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run On Certain Days",
+              "summary": "This section covers scheduling a job to run on specific days (e.g., Tuesdays and Thursdays by 9 p.m., or the next available processing day on holidays) using CA-7's Data Base Maintenance menu and CPU job scheduling calendar.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0021",
+                  "level": 4,
+                  "title": "Displaying the CPU Job Scheduling Screen",
+                  "start_page": 35,
+                  "end_page": 37,
+                  "parent_id": "n0020",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run On Certain Days > Displaying the CPU Job Scheduling Screen",
+                  "summary": "This section covers navigating CA-7 Data Base Maintenance and Scheduling menus (options 2, then 1) to display the CPU Job Scheduling screen, using FUNCTION commands like CLEAR, DELETE, EDIT, FE, FETCH, REPL, RESOLV, and SAVE to schedule jobs for specific days.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0022",
+                  "level": 4,
+                  "title": "Defining the Scheduling Criteria",
+                  "start_page": 38,
+                  "end_page": 40,
+                  "parent_id": "n0020",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run On Certain Days > Defining the Scheduling Criteria",
+                  "summary": "Explains defining CA-7 scheduling criteria via the JOB SCHEDULING PARAMETER EDIT screen: FUNCTION ADD, SCHID, ROLL, DOTM (due-out), LDTM (lead time), and WEEKLY day selection (e.g., TUE/THU) to schedule a job on certain days.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0023",
+                  "level": 4,
+                  "title": "Seeing When the Job Will Run",
+                  "start_page": 41,
+                  "end_page": 42,
+                  "parent_id": "n0020",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run On Certain Days > Seeing When the Job Will Run",
+                  "summary": "Use the RESOLV command (FUNCTION field, then ,YEAR=yy) to resolve a job's schedule against its calendar, showing schedule data, day rolls for holidays, and resolution results.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0024",
+              "level": 3,
+              "title": "Scheduling a Job To Run After Another Job",
+              "start_page": 43,
+              "end_page": 45,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run After Another Job",
+              "summary": "Explains scheduling a job to run after another job using CA-7 job triggering: NAMEB automatically runs whenever NAMEA ends successfully, configured via the Scheduling Menu's job triggering function (FUNCTION 4) after returning with DB.2.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0025",
+                  "level": 4,
+                  "title": "Triggering Jobs",
+                  "start_page": 44,
+                  "end_page": 45,
+                  "parent_id": "n0024",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run After Another Job > Triggering Jobs",
+                  "summary": "Explains CA WA CA 7 job triggering: use DB.2.4 Scheduling Menu, FUNCTION 4/UPD, JOB, OPT A, SCHID, TRGD-JOB, QTM, and LDTM to make a job run automatically after another job ends successfully.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0026",
+                  "level": 4,
+                  "title": "Displaying the Triggers",
+                  "start_page": 46,
+                  "end_page": 46,
+                  "parent_id": "n0024",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job To Run After Another Job > Displaying the Triggers",
+                  "summary": "Use the LJOB,JOB=NAMEA,LIST=TRIG command to display a job's trigger relationships and list jobs it triggers, such as NAMEB with schedule ID, queue time, lead time, and submission time parameters.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0027",
+              "level": 3,
+              "title": "Scheduling a Job Differently",
+              "start_page": 46,
+              "end_page": 52,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job Differently",
+              "summary": "This section covers using the LJOB,JOB=NAMEA,LIST=TRIG command to display triggers, and adding a separate schedule (e.g., SCHID 2) for a job like NAMEA to run on different days (Mondays, including holidays) with dependent jobs like NAMED, without altering the job definition.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0028",
+                  "level": 4,
+                  "title": "Resolving the Revised Schedule",
+                  "start_page": 50,
+                  "end_page": 51,
+                  "parent_id": "n0027",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job Differently > Resolving the Revised Schedule",
+                  "summary": "The RESOLV command (with parameters like SCAL, TEST, PRINT, OLDYR, JOB, YEAR) re-resolves a schedule to include additional schedule IDs, and the SCALxxyy not found error is resolved by appending ,YEAR=yy.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0029",
+                  "level": 4,
+                  "title": "Checking Schedule IDs",
+                  "start_page": 52,
+                  "end_page": 52,
+                  "parent_id": "n0027",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Scheduling a Job Differently > Checking Schedule IDs",
+                  "summary": "Use the LJOB,JOB=NAMEA,LIST=SCHD command to list defined schedule IDs for a job, verifying multiple schedules (e.g., ID 001 and 002) and their calendar settings.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0030",
+              "level": 3,
+              "title": "Triggering Other Jobs",
+              "start_page": 53,
+              "end_page": 54,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Triggering Other Jobs",
+              "summary": "This section covers CA WA CA 7 Edition job triggering via the Job Triggering screen: using FUNCTION (LIST/UPD), OPT (A/D/U), SCHID, TRGD-JOB, QTM, and LDTM fields to configure one job (e.g., NAMED) to run after another (NAMEA) under a schedule ID, with LIST to view triggers and UPD to add them.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0031",
+              "level": 3,
+              "title": "Other Scheduling Methods",
+              "start_page": 55,
+              "end_page": 56,
+              "parent_id": "n0018",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Jobs > Other Scheduling Methods",
+              "summary": "This section covers scheduling jobs automatically via CPU Job Scheduling screens/calendars or Job Triggering screens (on another job's successful completion), plus running on request with DEMAND or RUN commands.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0032",
+          "level": 2,
+          "title": "Adding Requirements to Jobs",
+          "start_page": 57,
+          "end_page": 68,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs",
+          "summary": "This section covers adding predecessor requirements to jobs in CA Workload Automation CA 7 to enforce job ordering and prevent simultaneous execution, using the Data Base Maintenance Menu (DB) and Job Predecessor/Successor Menu commands and parameters.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Defining a Predecessor",
+              "start_page": 57,
+              "end_page": 59,
+              "parent_id": "n0032",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs > Defining a Predecessor",
+              "summary": "This section covers defining predecessor requirements in CA WA CA 7 Edition using the Data Base Maintenance Menu (DB) and Job Predecessor/Successor Menu, including CPU job predecessors, data set predecessors, input network predecessors, and mutually exclusive jobs to control job execution order and prevent simultaneous runs.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0034",
+              "level": 3,
+              "title": "Preventing Jobs From Running Together",
+              "start_page": 60,
+              "end_page": 61,
+              "parent_id": "n0032",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs > Preventing Jobs From Running Together",
+              "summary": "This section covers using CA-7 job predecessor definitions (UPD FUNCTION, OPT, PRED-JOB fields, slash-prefixed names like /NAMEE) to prevent jobs from running simultaneously via mutual exclusion.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0035",
+              "level": 3,
+              "title": "Defining a Manual Predecessor",
+              "start_page": 62,
+              "end_page": 64,
+              "parent_id": "n0032",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs > Defining a Manual Predecessor",
+              "summary": "This section covers defining manual predecessors in CA WA CA 7 Edition using the User Memo-Form Predecessors screen (DB.3, function 6), with commands like UPD, OPT A, and fields for PRED FOR JOB and MEMO-FORM USER PREDECESSOR to make a job wait for a manual task before running.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0036",
+              "level": 3,
+              "title": "Displaying Requirements",
+              "start_page": 65,
+              "end_page": 65,
+              "parent_id": "n0032",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs > Displaying Requirements",
+              "summary": "Use the LJOB,JOB=NAMED,LIST=RQMT command to display a job's defined requirements and network connections, such as job dependencies, scheduling constraints, and user requirements.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0037",
+              "level": 3,
+              "title": "Connecting Resources to Jobs",
+              "start_page": 66,
+              "end_page": 68,
+              "parent_id": "n0032",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Requirements to Jobs > Connecting Resources to Jobs",
+              "summary": "Covers CA-7 Virtual Resource Management (VRM) for connecting resources (data sets, started tasks, virtual resource names) to jobs via job resource management, controlling submission by resource availability with shared/exclusive/corequisite/address space/resource count types.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0038",
+          "level": 2,
+          "title": "Scheduling Non-CPU Tasks",
+          "start_page": 69,
+          "end_page": 86,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks",
+          "summary": "This section covers defining and scheduling non-CPU tasks as input and output networks in CA WA CA 7, including using DB to access the Data Base Maintenance Menu and associating networks with jobs as predecessors or successors.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0039",
+              "level": 3,
+              "title": "Defining Networks",
+              "start_page": 69,
+              "end_page": 71,
+              "parent_id": "n0038",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Defining Networks",
+              "summary": "This section covers defining input and output networks in CA WA CA 7 for non-CPU preprocessing and postprocessing tasks, using DB on CA-7 screens to access the Data Base Maintenance Menu, then associating networks with jobs as predecessors or successors.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0040",
+                  "level": 4,
+                  "title": "For Input Tasks",
+                  "start_page": 70,
+                  "end_page": 71,
+                  "parent_id": "n0039",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Defining Networks > For Input Tasks",
+                  "summary": "This section covers defining input networks in CA WA CA 7 via the Data Base Maintenance Menu (DB) and Input/Output Network Definition screen, using commands like ADD and parameters such as NETWORK, TYPE (INPUT), and STATION 1/2 to specify workstations for pre-CPU tasks.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0041",
+                  "level": 4,
+                  "title": "For Output Tasks",
+                  "start_page": 72,
+                  "end_page": 72,
+                  "parent_id": "n0039",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Defining Networks > For Output Tasks",
+                  "summary": "Defines an output network (TYPE: OUTPUT) in CA-7 to schedule tasks after a CPU job runs, using fields like FUNCTION, NETWORK, and STATION 1/2 to assign workstations such as SIGNCHKS.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0042",
+              "level": 3,
+              "title": "Scheduling the Networks",
+              "start_page": 72,
+              "end_page": 81,
+              "parent_id": "n0038",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Scheduling the Networks",
+              "summary": "This section covers defining and scheduling input and output networks in CA-7, including setting network TYPE (INPUT/OUTPUT), station assignments, and using the Scheduling Menu (options 2/3) to schedule networks via commands like DB.2 and screens SM71/SM70.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0043",
+                  "level": 4,
+                  "title": "Input Network",
+                  "start_page": 73,
+                  "end_page": 78,
+                  "parent_id": "n0042",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Scheduling the Networks > Input Network",
+                  "summary": "This section covers scheduling input networks in CA WA CA 7 via the Scheduling Menu (DB.2, option 2), using the Input Network Scheduling screen and parameter edit fields (FUNCTION, NETWORK, SCAL, date/time scheduling) to define when input networks run.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0044",
+                  "level": 4,
+                  "title": "Output Network",
+                  "start_page": 79,
+                  "end_page": 81,
+                  "parent_id": "n0042",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Scheduling the Networks > Output Network",
+                  "summary": "Explains scheduling output networks via CA-7's Output Network Scheduling screen (DB.2 \u2192 FUNCTION 3), using EDIT/ADD, NETWORK, SCHID, DOTM, LDTM, and DODY parameters to define task timing relative to CPU jobs, since output networks lack a SCAL field.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0045",
+              "level": 3,
+              "title": "Defining the Input Network as a Predecessor",
+              "start_page": 82,
+              "end_page": 83,
+              "parent_id": "n0038",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Defining the Input Network as a Predecessor",
+              "summary": "This section covers defining an input network (e.g., DATAPREP) as a predecessor to a CPU job (NAMEE) via the CA-7 Input/Output Network Tasks screen, using commands like DB, FUNCTION 3, FUNCTION 4, and fields such as TASK FOR JOB, OPT (A), and NETWORK.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0046",
+              "level": 3,
+              "title": "Defining the Output Network as a Successor",
+              "start_page": 84,
+              "end_page": 84,
+              "parent_id": "n0038",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Defining the Output Network as a Successor",
+              "summary": "Explains defining an output network (e.g., CHEKPREP) as a successor requirement to a CPU job (NAMEE) via the Input/Output Network Tasks screen, using FUNCTION UPD, OPT A, NETWORK, and NWK-SCHID parameters.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0047",
+              "level": 3,
+              "title": "Displaying Network Data",
+              "start_page": 85,
+              "end_page": 86,
+              "parent_id": "n0038",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Scheduling Non-CPU Tasks > Displaying Network Data",
+              "summary": "Use LNTWK,NW=<network>,LIST=USERS to display jobs with an input or output network (e.g., DATAPREP, CHEKPREP), and LJOB,JOB=NAMEE,LIST=RQMT to view a job's network relationships.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0048",
+          "level": 2,
+          "title": "Checking Schedule Definitions",
+          "start_page": 87,
+          "end_page": 94,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Checking Schedule Definitions",
+          "summary": "Use LSCHD,LIST=CALS,JOB=NAMEA to view when a job runs, which jobs run on specific days, which workstations are scheduled, and trigger streams.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0049",
+              "level": 3,
+              "title": "Seeing When Jobs Will Run",
+              "start_page": 87,
+              "end_page": 88,
+              "parent_id": "n0048",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Checking Schedule Definitions > Seeing When Jobs Will Run",
+              "summary": "Use the LSCHD command with LIST=CALS and JOB= parameters to view a job's schedule, calendar, and trigger information, including which days and workstations jobs will run.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0050",
+              "level": 3,
+              "title": "Seeing Which Jobs Will Run on Specific Days",
+              "start_page": 89,
+              "end_page": 89,
+              "parent_id": "n0048",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Checking Schedule Definitions > Seeing Which Jobs Will Run on Specific Days",
+              "summary": "Use the FJOB command with FROM and SPAN parameters (e.g., FJOB,FROM=0102,SPAN=24) to forecast and list CA-7 jobs scheduled for a specified date/time range, including past or future periods.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0051",
+              "level": 3,
+              "title": "Seeing Which Workstations Will Be Scheduled on Specific Days",
+              "start_page": 90,
+              "end_page": 90,
+              "parent_id": "n0048",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Checking Schedule Definitions > Seeing Which Workstations Will Be Scheduled on Specific Days",
+              "summary": "Use the FSTN,FROM=0111,TO=0111 command to forecast which CA-7 workstations are scheduled on specific dates, displaying station schedules, networks, and job-triggered job details.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0052",
+              "level": 3,
+              "title": "Displaying Trigger Streams",
+              "start_page": 91,
+              "end_page": 94,
+              "parent_id": "n0048",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Checking Schedule Definitions > Displaying Trigger Streams",
+              "summary": "Use the FSTRUC command with JOB and SCHID parameters (e.g., FSTRUC,JOB=NAMEA,SCHID=1) to display a schedule's structure and trigger streams, showing which jobs trigger which jobs.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0053",
+          "level": 2,
+          "title": "Adding Documentation",
+          "start_page": 95,
+          "end_page": 108,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation",
+          "summary": "Explains how to use CA WA CA 7's Data Base Maintenance and Workload Documentation menus (option 4) to add free-form documentation for networks, systems, jobs, data sets, and DD statements, including commands like DB, APPEND, EDIT, and FETCH.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0054",
+              "level": 3,
+              "title": "Documenting Networks",
+              "start_page": 95,
+              "end_page": 100,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Documenting Networks",
+              "summary": "Use DB to open Data Base Maintenance, select workload documentation (option 4), then networks (option 2) to enter free-form descriptions, instructions, or call lists for networks via the Input/Output Network Documentation screen.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0055",
+              "level": 3,
+              "title": "Displaying the Documentation",
+              "start_page": 101,
+              "end_page": 101,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Displaying the Documentation",
+              "summary": "Use the LPROS,NW=DATAPREP command on the top screen line to display recently entered network documentation, including dataset name, maintenance details, and description.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0056",
+              "level": 3,
+              "title": "Documenting Systems",
+              "start_page": 102,
+              "end_page": 104,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Documenting Systems",
+              "summary": "This section covers documenting systems in CA WA CA 7 by using the Workload Documentation Menu (DB.4), selecting APPLICATION SYSTEM (FUNCTION 6), and using functions like CLEAR, EDIT, and SAVE to enter system documentation via ISPF editor screens.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0057",
+              "level": 3,
+              "title": "Displaying System Documentation",
+              "start_page": 105,
+              "end_page": 105,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Displaying System Documentation",
+              "summary": "Use LPROS,SYS=PRIMER on the top screen line to display recently entered system documentation, showing the PROSE dataset name, PPNBR, PROS-TYPE, PROSE-TYPE, DESC, last maintenance details, and SLIB-00 completion status.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0058",
+              "level": 3,
+              "title": "Documenting Jobs",
+              "start_page": 106,
+              "end_page": 107,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Documenting Jobs",
+              "summary": "This section covers documenting jobs in CA WA CA 7 via the Workload Documentation Menu (DB.4), using the CPU Job Documentation screen with FUNCTION values like APPEND, EDIT, FETCH, and SAVE, entering job names such as NAMEA, and adding restart instructions with the #RESTART marker.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0059",
+              "level": 3,
+              "title": "Displaying a Segment",
+              "start_page": 108,
+              "end_page": 108,
+              "parent_id": "n0053",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Adding Documentation > Displaying a Segment",
+              "summary": "Use LPROS,JOB=NAMEA,SEG=RESTART to display only the restart-instruction segment of job documentation, showing SEG=(RESTART) output and confirming the segment via SLIB-00 completion.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0060",
+          "level": 2,
+          "title": "Tracking Scheduled Work",
+          "start_page": 109,
+          "end_page": 118,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work",
+          "summary": "This section covers CA WA CA 7 Edition commands (such as LQ) for listing current and completed work, including jobs in Request, Ready, and Active queues, with queue and entry-mode parameters like REQ, RDY, ACT, SSCN, DEMD, and AUTO.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0061",
+              "level": 3,
+              "title": "Listing Current Jobs",
+              "start_page": 110,
+              "end_page": 114,
+              "parent_id": "n0060",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Current Jobs",
+              "summary": "The LQ command lists jobs in CA WA CA 7's Request, Ready, and Active queues, showing queue, entry mode (SSCN, DEMD, AUTO), and job status; use it to track scheduled work.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0062",
+                  "level": 4,
+                  "title": "Listing By Status or Queue",
+                  "start_page": 112,
+                  "end_page": 112,
+                  "parent_id": "n0061",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Current Jobs > Listing By Status or Queue",
+                  "summary": "The LQ,ST= parameter filters jobs by status (e.g., LATE, RSTR for restart-required), while LREQ, LRDY, and LACT list jobs in the request, ready, and active queues respectively.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0063",
+                  "level": 4,
+                  "title": "Listing More About One Job",
+                  "start_page": 113,
+                  "end_page": 113,
+                  "parent_id": "n0061",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Current Jobs > Listing More About One Job",
+                  "summary": "Explains using the LQ statement with the JOB parameter (e.g., LQ,JOB=NAMED) to view queue information and requirements status for a specific scheduled job.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0064",
+                  "level": 4,
+                  "title": "Listing Requirements",
+                  "start_page": 114,
+                  "end_page": 114,
+                  "parent_id": "n0061",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Current Jobs > Listing Requirements",
+                  "summary": "Use the LIST=RQMT parameter with the LQ,JOB=NAMED command to list satisfied and unsatisfied job requirements, where an X marks satisfied requirements.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0065",
+              "level": 3,
+              "title": "Listing Current Networks",
+              "start_page": 115,
+              "end_page": 115,
+              "parent_id": "n0060",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Current Networks",
+              "summary": "The LPRE command lists networks in the Preprocessing queue awaiting posting, while LPOST lists networks in the Postprocessing queue; both display network reference numbers, station/job names, deadlines, login, and due-out times.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0066",
+              "level": 3,
+              "title": "Listing Completed Work",
+              "start_page": 116,
+              "end_page": 118,
+              "parent_id": "n0060",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Tracking Scheduled Work > Listing Completed Work",
+              "summary": "The LPRRN command lists jobs in the prior-run queue (last successful runs) and LRLOG lists jobs/networks processed in the last five days, covering their syntax and displayed job status fields.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0067",
+          "level": 2,
+          "title": "Controlling Work in Progress",
+          "start_page": 119,
+          "end_page": 132,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress",
+          "summary": "The section covers controlling jobs and networks in CA Workload Automation CA 7 queues using the DEMANDH command to run jobs by request, the QM Queue Maintenance Menu for viewing waiting jobs and queue status, posting requirements, restarting failed jobs, changing JCL for waiting jobs, and posting networks.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0068",
+              "level": 3,
+              "title": "Running Jobs By Request",
+              "start_page": 119,
+              "end_page": 119,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Running Jobs By Request",
+              "summary": "The DEMANDH command (e.g., DEMANDH,JOB=NAMED) adds jobs to the request queue for on-demand execution, with queue maintenance screens for controlling jobs and networks in progress.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0069",
+              "level": 3,
+              "title": "Showing Jobs That Are Waiting",
+              "start_page": 120,
+              "end_page": 123,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Showing Jobs That Are Waiting",
+              "summary": "Use the QM Queue Maintenance Menu (option 1) to display CPU job status and view jobs waiting in the Request queue, specifying desired jobs, CA-7 system, list sequence, queue ID, and requirement criteria.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0070",
+              "level": 3,
+              "title": "Posting Requirements",
+              "start_page": 124,
+              "end_page": 126,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Posting Requirements",
+              "summary": "Use XQ to return to the CPU Jobs Status screen, then enter X in the F field to post a job (e.g., NAMEC) and satisfy its requirements, opening the CPU Job Predecessors screen to verify posting.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0071",
+              "level": 3,
+              "title": "Restarting a Failed Job",
+              "start_page": 127,
+              "end_page": 127,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Restarting a Failed Job",
+              "summary": "Covers restarting a failed job in CA Workload Automation CA 7: the job appears on CPU Jobs Status, enter F next to the job name, then provide a restart reason and select an option such as resubmit for production, force complete, CA-11 restart/rerun, or set parm data for RMS and resubmit.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0072",
+              "level": 3,
+              "title": "Changing JCL for a Waiting Job",
+              "start_page": 128,
+              "end_page": 128,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Changing JCL for a Waiting Job",
+              "summary": "To change JCL for a job already in the Request queue, type E next to the job name on the CPU Jobs Status screen, edit the JCL, then enter SR over PF (or CA7SR under ISPF) to save and return.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0073",
+              "level": 3,
+              "title": "Posting Networks",
+              "start_page": 129,
+              "end_page": 132,
+              "parent_id": "n0067",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Controlling Work in Progress > Posting Networks",
+              "summary": "Covers posting networks via DMDNW,NW=DATAPREP to add a network to the preprocessing queue, then using Queue Maintenance (QM) > Input Networks to view queued networks with parameters like NETWORK(S), SUBID(S), JOB(S), STATION(S), and 2-UP/FILL WITH options.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0074",
+          "level": 2,
+          "title": "Deleting What You Defined",
+          "start_page": 133,
+          "end_page": 138,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Deleting What You Defined",
+          "summary": "This section covers deleting defined CA-7 database records: using XQ to cancel queued jobs, then DB.1 CPU Job Definition with LIST to display jobs and DD to delete them, including jobs, networks, and documentation.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0075",
+              "level": 3,
+              "title": "Deleting Jobs",
+              "start_page": 134,
+              "end_page": 135,
+              "parent_id": "n0074",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Deleting What You Defined > Deleting Jobs",
+              "summary": "Use XQ to check/cancel queued jobs, then DB.1 with FUNCTION LIST and JOB NAMEA to display defined jobs; delete a job by entering DD in the FUNCTION field and pressing Enter.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0076",
+              "level": 3,
+              "title": "Deleting Networks",
+              "start_page": 136,
+              "end_page": 137,
+              "parent_id": "n0074",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Deleting What You Defined > Deleting Networks",
+              "summary": "Use DB.5 to display the CA-7 Input/Output Network Definition screen, LIST a network (e.g., DATAPREP or CHEKPREP) in the NETWORK field, then change FUNCTION to DELETE and press Enter to delete the network and its scheduling information and documentation.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0077",
+              "level": 3,
+              "title": "Deleting Documentation",
+              "start_page": 138,
+              "end_page": 138,
+              "parent_id": "n0074",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Deleting What You Defined > Deleting Documentation",
+              "summary": "Use DB.4.6 to open the Application System Documentation screen, enter DELETE in FUNCTION and PRIMER in SYSTEM, then press Enter to delete custom documentation records.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0078",
+          "level": 2,
+          "title": "Concepts",
+          "start_page": 139,
+          "end_page": 142,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Concepts",
+          "summary": "This section covers CA WA CA 7 Edition concepts: calendars defining workdays/holidays and relative day counting, free-form documentation storage and display, JCL library requirements and overrides, and jobs as units of work.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0079",
+          "level": 2,
+          "title": "Schedule ID Examples",
+          "start_page": 143,
+          "end_page": 150,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Schedule ID Examples",
+          "summary": "Schedule IDs are 1- to 3-digit numbers identifying scheduling variations for the same job, defined in the SCHID field or via DEMAND/RUN commands; this section explains their use and provides sample scheduling flowcharts.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0080",
+              "level": 3,
+              "title": "Understanding Schedule IDs",
+              "start_page": 143,
+              "end_page": 144,
+              "parent_id": "n0079",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Schedule ID Examples > Understanding Schedule IDs",
+              "summary": "Schedule IDs are 1\u20133 digit numbers identifying scheduling variations for the same job, defined in the SCHID field or with DEMAND/RUN commands; they control triggers, requirements, JCL, and due-out times by day.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0081",
+              "level": 3,
+              "title": "Flowcharts",
+              "start_page": 145,
+              "end_page": 150,
+              "parent_id": "n0079",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Schedule ID Examples > Flowcharts",
+              "summary": "Flowchart examples for organizing CA WA CA 7 jobs into schedules SCHID=1\u20133 (daily, first/last day of month), covering JTRG trigger relationships, PRED CPU job predecessors, JOB01 DOTM/LDTM and online-down requirements, plus FSTRUC-format alternates.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0082",
+          "level": 2,
+          "title": "Data Collection Worksheets",
+          "start_page": 151,
+          "end_page": 164,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Data Collection Worksheets",
+          "summary": "Data collection worksheets for documenting CA WA CA 7 jobs and schedules, covering run frequency, time of day, holiday handling, job dependencies, and condition codes, with #JOB/#END markers for Workload Documentation screens.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0083",
+              "level": 3,
+              "title": "Sample Worksheet 1",
+              "start_page": 152,
+              "end_page": 154,
+              "parent_id": "n0082",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Data Collection Worksheets > Sample Worksheet 1",
+              "summary": "This section covers a data collection worksheet for scheduling a CA 7 job, capturing run frequency, time of day, holiday handling, immediate predecessors, conflicting/released jobs, successful condition codes (overall and per step), preprocessing requirements, and authorizations.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0084",
+              "level": 3,
+              "title": "Sample Worksheet 2",
+              "start_page": 155,
+              "end_page": 158,
+              "parent_id": "n0082",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Data Collection Worksheets > Sample Worksheet 2",
+              "summary": "This section provides a sample data collection worksheet for CA Workload Automation CA 7, covering job and schedule summary fields such as job responsibility, index builds, VOL=RETAIN/FREE=CLOSE usage, condition codes, output distribution, run timing, job dependencies, CPU flexibility, online-up constraints, database files, and outside conditions.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0085",
+              "level": 3,
+              "title": "Sample Worksheet 3",
+              "start_page": 159,
+              "end_page": 164,
+              "parent_id": "n0082",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Data Collection Worksheets > Sample Worksheet 3",
+              "summary": "Sample Worksheet 3 is a data collection template for CA Workload Automation CA 7, covering scheduling criteria, JCL listings and overrides, program error messages with step/program/cond-code/message/cause/action, OS restart procedures, and vital records for magnetic tape.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0086",
+          "level": 2,
+          "title": "Glossary",
+          "start_page": 165,
+          "end_page": 178,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Primer > Glossary",
+          "summary": "This glossary defines CA WA CA 7 Edition concepts and terms such as active area, active queue, agent jobs, terminals, calendars, and recovery facilities, helping developers understand core workload automation components and terminology.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

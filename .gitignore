@@ -1,0 +1,14 @@
+# Generated / large local artifacts
+wiki.db
+wiki.db-shm
+wiki.db-wal
+markdown/
+docs/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

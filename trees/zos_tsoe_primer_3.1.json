@@ -1,0 +1,2248 @@
+{
+  "manual_id": "zos_tsoe_primer_3.1",
+  "category": "ibm-zos-3.1/tso-rexx",
+  "title": "zOS TSOE Primer 3.1",
+  "source_pdf": "ibm-zos-3.1/tso-rexx/zOS_TSOE_Primer_3.1.pdf",
+  "page_count": 122,
+  "toc_count": 183,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "Contents",
+      "start_page": 3,
+      "end_page": 6,
+      "parent_id": null,
+      "breadcrumb": "Contents",
+      "summary": "Table of contents for the z/OS TSO/E Primer 3.1, covering document organization, introduction, and beginning a TSO/E session including special keyboard keys, logging on, and TSO/E commands.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0002",
+      "level": 1,
+      "title": "Figures",
+      "start_page": 7,
+      "end_page": 8,
+      "parent_id": null,
+      "breadcrumb": "Figures",
+      "summary": "This section contains figures illustrating panel hierarchies, sequential and option-based tutorial reading, and identifying the active part of a split screen.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0003",
+      "level": 1,
+      "title": "Tables",
+      "start_page": 9,
+      "end_page": 10,
+      "parent_id": null,
+      "breadcrumb": "Tables",
+      "summary": "TSO/E primer section on Tables: covers a summary of three TSO/E environments and use of PF keys, including related commands, parameters, syntax, and concepts.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0004",
+      "level": 1,
+      "title": "About this document",
+      "start_page": 11,
+      "end_page": 12,
+      "parent_id": null,
+      "breadcrumb": "About this document",
+      "summary": "This primer introduces z/OS TSO/E for new users, covering session start/stop with LOGON/LOGOFF, panels, the Information Center Facility, ISPF/PDF, line mode commands, and data set naming and basic operations.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "Who should use this document",
+          "start_page": 11,
+          "end_page": 11,
+          "parent_id": "n0004",
+          "breadcrumb": "About this document > Who should use this document",
+          "summary": "This section identifies the document as an introductory TSO/E guide for new z/OS users with no prior TSO/E or programming experience, covering basic terminal use and session tasks.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0006",
+          "level": 2,
+          "title": "How this document is organized",
+          "start_page": 11,
+          "end_page": 11,
+          "parent_id": "n0004",
+          "breadcrumb": "About this document > How this document is organized",
+          "summary": "This section outlines the document's structure for z/OS TSO/E: it covers starting a TSO/E session with LOGON/LOGOFF, using panels, the Information Center Facility, ISPF/PDF, line mode commands, and data set naming and operations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0007",
+          "level": 2,
+          "title": "How to use this document",
+          "start_page": 12,
+          "end_page": 12,
+          "parent_id": "n0004",
+          "breadcrumb": "About this document > How to use this document",
+          "summary": "Explains that the primer uses standard TSO/E panels and procedures, while installations may customize logon, panels, and workflows; consult local documentation for differences.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0008",
+          "level": 2,
+          "title": "Where to find more information",
+          "start_page": 12,
+          "end_page": 12,
+          "parent_id": "n0004",
+          "breadcrumb": "About this document > Where to find more information",
+          "summary": "This section points readers to the z/OS Information Roadmap for broader z/OS and TSO/E documentation, and references Appendix B's PF keys summary for key functions and equivalent commands.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0009",
+      "level": 1,
+      "title": "How to provide feedback to IBM",
+      "start_page": 13,
+      "end_page": 14,
+      "parent_id": null,
+      "breadcrumb": "How to provide feedback to IBM",
+      "summary": "This section explains how to provide feedback to IBM about the z/OS TSO/E Primer, including comments on clarity, accuracy, or completeness, and directs users to the \"How to send feedback to IBM\" procedure.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0010",
+      "level": 1,
+      "title": "Summary of changes",
+      "start_page": 15,
+      "end_page": 16,
+      "parent_id": null,
+      "breadcrumb": "Summary of changes",
+      "summary": "Documents terminology, maintenance, and editorial changes for the z/OS TSO/E Primer 3.1, using vertical-line markers for text/illustration updates; no technical changes in this release.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0011",
+          "level": 2,
+          "title": "Summary of changes for z/OS TSO/E Primer for z/OS 3.1",
+          "start_page": 15,
+          "end_page": 16,
+          "parent_id": "n0010",
+          "breadcrumb": "Summary of changes > Summary of changes for z/OS TSO/E Primer for z/OS 3.1",
+          "summary": "This section documents terminology, maintenance, and editorial changes for the z/OS TSO/E Primer z/OS 3.1 edition, noting no technical changes and indicating changes with a vertical line.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0012",
+      "level": 1,
+      "title": "Chapter\u00a01.\u00a0 Introduction",
+      "start_page": 17,
+      "end_page": 18,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a01.\u00a0 Introduction",
+      "summary": "Chapter 1 introduces TSO/E as a z/OS base element for interactive system use, covering its three environments: the Information Center Facility, ISPF/PDF, and line mode TSO/E.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0013",
+      "level": 1,
+      "title": "Chapter\u00a02.\u00a0 Beginning a TSO/E session",
+      "start_page": 19,
+      "end_page": 24,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session",
+      "summary": "This section covers TSO/E session basics: special keyboard keys (Enter, cursor, Reset, attention interrupt/PA1, PF keys), entering information in input fields, and using the LOGON command to begin and LOGOFF to end a TSO/E session.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0014",
+          "level": 2,
+          "title": "Special keys on your keyboard",
+          "start_page": 19,
+          "end_page": 19,
+          "parent_id": "n0013",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard",
+          "summary": "Covers special keyboard keys for TSO/E sessions: Enter submits input, cursor keys move the cursor, Reset unlocks a locked keyboard, and the attention interrupt key stops processes.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0015",
+              "level": 3,
+              "title": "Enter key",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0014",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard > Enter key",
+              "summary": "The Enter key submits typed information to the system; before pressing it, you can still edit the input. It may be labeled \"Enter\" or a bent-arrow return key.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0016",
+              "level": 3,
+              "title": "Cursor keys",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0014",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard > Cursor keys",
+              "summary": "This section covers TSO/E special keyboard keys: Enter submits input, cursor keys move the cursor (possibly looping), Reset unlocks a locked keyboard, and the attention interrupt key stops processes or prompts.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0017",
+              "level": 3,
+              "title": "Reset key",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0014",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard > Reset key",
+              "summary": "The Reset key changes a previously set condition, such as unlocking a keyboard that has locked when typing in a field that does not accept input, restoring the ability to move the cursor to a valid input area.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0018",
+              "level": 3,
+              "title": "Attention interrupt key",
+              "start_page": 19,
+              "end_page": 19,
+              "parent_id": "n0014",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard > Attention interrupt key",
+              "summary": "The attention interrupt key interrupts or ends a running process, such as stopping a long-running task or responding to a message requesting information you lack.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0019",
+              "level": 3,
+              "title": "PF keys",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0014",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Special keys on your keyboard > PF keys",
+              "summary": "This section covers TSO/E session startup: PF keys as command shortcuts, logging on with a user ID and password, and the LOGON command syntax (e.g., LOGON yourid).",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0020",
+          "level": 2,
+          "title": "Logging on",
+          "start_page": 20,
+          "end_page": 21,
+          "parent_id": "n0013",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging on",
+          "summary": "The section covers TSO/E logon concepts: user ID (max 78 chars, must start with a letter) and password (up to 8 chars), the LOGON command syntax (LOGON yourid), PF/PA1/Esc keys, and the input inhibitor symbol.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0021",
+              "level": 3,
+              "title": "User ID",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0020",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging on > User ID",
+              "summary": "The section covers TSO/E user ID rules (max 78 chars, must start with a letter) and the LOGON command syntax (LOGON yourid) for starting a session, plus password authentication and PF/PA key concepts.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0022",
+              "level": 3,
+              "title": "Password",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0020",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging on > Password",
+              "summary": "The section covers TSO/E logon concepts: user ID (max 78 chars, must start with a letter) and password (up to 8 chars), plus the LOGON command syntax (LOGON yourid) and PF/PA1 keys.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0023",
+              "level": 3,
+              "title": "LOGON command",
+              "start_page": 20,
+              "end_page": 20,
+              "parent_id": "n0020",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging on > LOGON command",
+              "summary": "The LOGON command starts a TSO/E session and requires a user ID (up to 78 chars, starting with a letter) and optional password (up to 8 chars); syntax is LOGON yourid, case-insensitive, with Enter to submit.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0024",
+              "level": 3,
+              "title": "Getting information about logon fields",
+              "start_page": 21,
+              "end_page": 21,
+              "parent_id": "n0020",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging on > Getting information about logon fields",
+              "summary": "This section covers TSO/E logon panels and input fields, including typing logon parameters, using '?' in a field for help, and the READY prompt indicating TSO/E is ready for commands.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0025",
+          "level": 2,
+          "title": "Logging off",
+          "start_page": 22,
+          "end_page": 22,
+          "parent_id": "n0013",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging off",
+          "summary": "The LOGOFF command ends a TSO/E session; enter it after the READY prompt and press Enter, producing a \"logged off TSO\" message. If READY is absent, consult your installation for logging-off procedures.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0026",
+              "level": 3,
+              "title": "LOGOFF command",
+              "start_page": 22,
+              "end_page": 22,
+              "parent_id": "n0025",
+              "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Logging off > LOGOFF command",
+              "summary": "The LOGOFF command ends a TSO/E session; enter it after the READY prompt and press Enter, producing a \"USERID LOGGED OFF TSO AT...\" message. If READY is not displayed, consult your installation for logging off procedures.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0027",
+          "level": 2,
+          "title": "Where do i go from here?",
+          "start_page": 22,
+          "end_page": 24,
+          "parent_id": "n0013",
+          "breadcrumb": "Chapter\u00a02.\u00a0 Beginning a TSO/E session > Where do i go from here?",
+          "summary": "Covers entering logon panel information with ? help and multi-field entry, three-asterisk *** line-mode prompts requiring Enter, READY command prompt, LOGOFF command to end a TSO/E session, and choosing next steps by environment (Information Center, ISPF/PDF, line mode TSO/E).",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0028",
+      "level": 1,
+      "title": "Chapter\u00a03.\u00a0 Using panels",
+      "start_page": 25,
+      "end_page": 32,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a03.\u00a0 Using panels",
+      "summary": "Chapter 3 covers panel types (data entry, menu, list, edit), fields, PF keys (Help, Logoff, Attention, Reshow), commands like HELP, END, KEYS, PFSHOW, scrolling, and keyboard locking behavior.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0029",
+          "level": 2,
+          "title": "What is a panel?",
+          "start_page": 25,
+          "end_page": 26,
+          "parent_id": "n0028",
+          "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > What is a panel?",
+          "summary": "This section defines panels as predefined full-screen displays with fields for data entry, covering data entry, menu, list, and edit panel types, plus commands like HELP, END, KEYS, PFSHOW, PF keys, and scrolling.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0030",
+              "level": 3,
+              "title": "Data entry panel",
+              "start_page": 25,
+              "end_page": 25,
+              "parent_id": "n0029",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > What is a panel? > Data entry panel",
+              "summary": "Data entry panel: a full-screen predefined panel with fields for entering information; type commands like HELP, END, KEYS, PFSHOW, use PF keys, and press Enter to process input and proceed.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0031",
+              "level": 3,
+              "title": "Menu panel",
+              "start_page": 25,
+              "end_page": 25,
+              "parent_id": "n0029",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > What is a panel? > Menu panel",
+              "summary": "Menu panel displays a list of choices with an OPTION line where you enter an item's number or character to select it, or enter any command accepted by the panel.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0032",
+              "level": 3,
+              "title": "List panel",
+              "start_page": 26,
+              "end_page": 26,
+              "parent_id": "n0029",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > What is a panel? > List panel",
+              "summary": "A list panel displays items with a COMMAND field and action fields (usually blank or underscore) where you enter commands like \"s\" to select items; it also shows row/line data and scroll indicators.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Edit panel",
+              "start_page": 26,
+              "end_page": 26,
+              "parent_id": "n0029",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > What is a panel? > Edit panel",
+              "summary": "Edit panel: a data entry panel for typing/editing blocks of data; covers panel types (list vs. edit), COMMAND fields, action fields, and selecting items with commands like \"s\".",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0034",
+          "level": 2,
+          "title": "Panel hierarchies",
+          "start_page": 27,
+          "end_page": 27,
+          "parent_id": "n0028",
+          "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Panel hierarchies",
+          "summary": "Explains ISPF panel organization as a hierarchy: main menu at top, options/menu panels below, navigating down by selection and back up when exiting, with example of selecting NAMES then GROUPS.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0035",
+          "level": 2,
+          "title": "Getting help while using panels",
+          "start_page": 27,
+          "end_page": 28,
+          "parent_id": "n0028",
+          "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Getting help while using panels",
+          "summary": "The section explains using the HELP command on the COMMAND/OPTION line to display help for the current panel, and the END command to save and exit an edit panel, along with panel hierarchy navigation from main menu through options.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0036",
+              "level": 3,
+              "title": "Help for panels",
+              "start_page": 28,
+              "end_page": 28,
+              "parent_id": "n0035",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Getting help while using panels > Help for panels",
+              "summary": "Explains using the HELP command on the COMMAND/OPTION line to display panel-specific help and message help (informational vs. error messages, e.g., ICQCA222/ICQCA228), and using END to return.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0037",
+              "level": 3,
+              "title": "Help for messages",
+              "start_page": 28,
+              "end_page": 28,
+              "parent_id": "n0035",
+              "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Getting help while using panels > Help for messages",
+              "summary": "Explains using the HELP command on the COMMAND/OPTION line to get panel help and message help, covering informational vs. error messages (e.g., ICQCA222, ICQCA228) and exiting help with END.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0038",
+          "level": 2,
+          "title": "Using PF keys",
+          "start_page": 29,
+          "end_page": 29,
+          "parent_id": "n0028",
+          "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Using PF keys",
+          "summary": "Explains PF keys as single-key equivalents of COMMAND/OPTION line commands (e.g., PF3=END, PF1=HELP), default key mappings for 12- or 24-key keyboards, and the `keys` command to view preset values.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0039",
+          "level": 2,
+          "title": "Scrolling",
+          "start_page": 30,
+          "end_page": 32,
+          "parent_id": "n0028",
+          "breadcrumb": "Chapter\u00a03.\u00a0 Using panels > Scrolling",
+          "summary": "The section covers using the `pfshow` command on the COMMAND/OPTION line to display PF key defaults on panel bottom lines, turning them off with `pfshow off`, and scrolling through long edit panels or item lists (e.g., a names list) when data exceeds one screen.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0040",
+      "level": 1,
+      "title": "Chapter\u00a04.\u00a0 Using the Information Center Facility",
+      "start_page": 33,
+      "end_page": 44,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility",
+      "summary": "Chapter 4 covers using the TSO/E Information Center Facility: displaying its User Services main menu panel, selecting options and entering data on panels, using * for lists, tutorial/help panels, and exiting, including PF key definitions via KEYS.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0041",
+          "level": 2,
+          "title": "What is the Information Center Facility?",
+          "start_page": 33,
+          "end_page": 33,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > What is the Information Center Facility?",
+          "summary": "The Information Center Facility is a TSO/E panel-based service offering main menu options (DESCRIBE, NEWS, NAMES, OFFICE, PROGRAM, ANALYSIS, CHART, COURSES, PDF, PROBLEM, UTILITY, TUTORIAL, EXIT) for accessing installation-specific services; covers panel navigation, `*` wildcard lists, KEYS, and tutorial/help usage.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0042",
+          "level": 2,
+          "title": "Getting to the Information Center Facility",
+          "start_page": 33,
+          "end_page": 33,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Getting to the Information Center Facility",
+          "summary": "Covers TSO/E Information Center Facility: logging on to TSO/E, reaching the User Services main menu panel (auto-display or via option ID on OPTION line), and using menu, data entry, and list panels, * wildcard, KEYS, tutorial/help, and EXIT.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0043",
+          "level": 2,
+          "title": "Using the Information Center Facility",
+          "start_page": 34,
+          "end_page": 34,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Using the Information Center Facility",
+          "summary": "To use the Information Center Facility, enter the default `icqicf` command after READY; panels provide directions, require typing fields and pressing Enter (or END/PF3 to exit), with PF4 for returning.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0044",
+          "level": 2,
+          "title": "Using the NAMES service",
+          "start_page": 35,
+          "end_page": 35,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Using the NAMES service",
+          "summary": "Covers the Information Center Facility NAMES service: selecting NAMES (option 2) from the main menu, then option 1 on the NAMES DIRECTORY panel to find name/phone entries or create/maintain names and groups, plus advanced CLOSE and CHANGE options.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0045",
+          "level": 2,
+          "title": "Using an * to get a list",
+          "start_page": 36,
+          "end_page": 36,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Using an * to get a list",
+          "summary": "The section explains using an asterisk (*) in the Information Center Facility Names panel to request a list of all entries or to restrict lists via partial patterns (e.g., s*, mar*), with optional fields and BOTH directory defaults.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0046",
+          "level": 2,
+          "title": "Scrolling",
+          "start_page": 37,
+          "end_page": 37,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Scrolling",
+          "summary": "Covers scrolling in list panels: using PF8 (down) and PF7 (up) keys and the SCROLL field to change scroll direction and amount when viewing names beyond one screen.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0047",
+          "level": 2,
+          "title": "Other commands",
+          "start_page": 38,
+          "end_page": 38,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Other commands",
+          "summary": "The section covers scrolling commands (SCROLL field with amounts like 10, half, csr and PF keys PF 7/PF 8) and the IC command to temporarily leave an Information Center panel for the main menu, plus returning via END PF key (PF 3).",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0048",
+              "level": 3,
+              "title": "IC command",
+              "start_page": 38,
+              "end_page": 38,
+              "parent_id": "n0047",
+              "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Other commands > IC command",
+              "summary": "The IC command temporarily exits an Information Center Facility panel to the main menu (e.g., to access NEWS) and returns via END PF key (PF 3); the section also covers SCROLL field scrolling (10, half, csr) with PF 7/PF 8 keys.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0049",
+              "level": 3,
+              "title": "GO command",
+              "start_page": 39,
+              "end_page": 39,
+              "parent_id": "n0047",
+              "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Other commands > GO command",
+              "summary": "The GO command directly navigates to a specified option (e.g., `go office`) from any Information Center Facility panel, unlike IC; it only works for products/services defined by Application Manager and does not select DESCRIBE, TUTORIAL, or EXIT. The section also covers returning via PF3 and using the PROGRAM service to request group-tailored menu panels.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0050",
+          "level": 2,
+          "title": "Using the PROGRAM service to specify a group",
+          "start_page": 39,
+          "end_page": 40,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Using the PROGRAM service to specify a group",
+          "summary": "The section covers the GO command for directly navigating to options (e.g., `go office`) and the PROGRAM service for specifying a user group to use tailored Information Center Facility menu panels in future sessions.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0051",
+              "level": 3,
+              "title": "Specifying blank to cancel group selection",
+              "start_page": 41,
+              "end_page": 41,
+              "parent_id": "n0050",
+              "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Using the PROGRAM service to specify a group > Specifying blank to cancel group selection",
+              "summary": "To cancel a selected group in the Information Center Facility, blank the Group ID field on the Group Specification panel and press Enter; this turns off group applications and menu selections until a new group is specified.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0052",
+          "level": 2,
+          "title": "Learning more about the Information Center Facility",
+          "start_page": 41,
+          "end_page": 42,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Learning more about the Information Center Facility",
+          "summary": "This section covers using the Information Center Facility's Application Manager to select application groups via the Group ID field (group name, *, or partial name with * suffix), blanking it to cancel group selection, and accessing the INTRO tutorial (option I) with topics like NEWUSER, OVERVIEW, PFKEYS, PANELS, COMMANDS, MESSAGES, and HELP.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0053",
+              "level": 3,
+              "title": "Reading the tutorial for a standard service",
+              "start_page": 43,
+              "end_page": 43,
+              "parent_id": "n0052",
+              "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Learning more about the Information Center Facility > Reading the tutorial for a standard service",
+              "summary": "Covers navigating the Information Center Facility tutorial for a standard service via TUTORIAL (option T) from a main menu or by entering T on the COMMAND line, using PF keys (UP PF 7, END PF 3, RETURN PF 4) and the X option to exit, plus LOGOFF to end a TSO/E session.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0054",
+          "level": 2,
+          "title": "Exiting the Information Center Facility",
+          "start_page": 43,
+          "end_page": 44,
+          "parent_id": "n0040",
+          "breadcrumb": "Chapter\u00a04.\u00a0 Using the Information Center Facility > Exiting the Information Center Facility",
+          "summary": "This section covers exiting the Information Center Facility via RETURN PF (PF 4), repeatedly pressing END PF (PF 3) to reach an X option, entering X on OPTION lines, and using the LOGOFF command to end a TSO/E session.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0055",
+      "level": 1,
+      "title": "Chapter\u00a05.\u00a0 Using ISPF/PDF",
+      "start_page": 45,
+      "end_page": 46,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a05.\u00a0 Using ISPF/PDF",
+      "summary": "This section covers accessing the ISPF/PDF Primary Option Menu via TSO/E login, entering option IDs or the `pdf` command, and using ISPF/PDF tasks (browse, edit, utilities, batch, command, tutorial, exit) for managing MVS libraries and program development.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0056",
+          "level": 2,
+          "title": "What is ISPF/PDF?",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0055",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Using ISPF/PDF > What is ISPF/PDF?",
+          "summary": "ISPF/PDF is a panel-based MVS environment for managing libraries and program development, with a Primary Option Menu offering tasks like BROWSE, EDIT, UTILITIES, and COMMAND; this section covers accessing the menu via TSO/E, option IDs, and the TUTORIAL/EXIT commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0057",
+          "level": 2,
+          "title": "Getting to ISPF/PDF",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0055",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Using ISPF/PDF > Getting to ISPF/PDF",
+          "summary": "This section covers accessing the ISPF/PDF Primary Option Menu after TSO/E logon (menu appears, option ID selection, or entering `pdf` at READY), plus the tutorial and exit commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0058",
+          "level": 2,
+          "title": "What you can do with ISPF/PDF",
+          "start_page": 45,
+          "end_page": 45,
+          "parent_id": "n0055",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Using ISPF/PDF > What you can do with ISPF/PDF",
+          "summary": "This section covers accessing the ISPF/PDF Primary Option Menu via TSO/E login (automatic, option ID, or `pdf` command), using the ISPF/PDF tutorial, and exiting ISPF/PDF, including its panel-based library management functions.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0059",
+          "level": 2,
+          "title": "Exiting ISPF/PDF",
+          "start_page": 46,
+          "end_page": 46,
+          "parent_id": "n0055",
+          "breadcrumb": "Chapter\u00a05.\u00a0 Using ISPF/PDF > Exiting ISPF/PDF",
+          "summary": "Covers exiting ISPF/PDF via RETURN PF key (PF4), END PF key (PF3) repeatedly to reach exit menu, entering X on OPTION line to exit to READY, and LOGOFF to end TSO/E session.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0060",
+      "level": 1,
+      "title": "Chapter\u00a06.\u00a0 Using line mode TSO/E",
+      "start_page": 47,
+      "end_page": 50,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E",
+      "summary": "Line mode TSO/E involves issuing commands after the READY message, using command names with positional or keyword operands (e.g., RENAME old.data new.data), responding to ***, using the attention interrupt key, and ? for message help.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0061",
+          "level": 2,
+          "title": "What is line mode TSO/E?",
+          "start_page": 47,
+          "end_page": 47,
+          "parent_id": "n0060",
+          "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > What is line mode TSO/E?",
+          "summary": "Line mode TSO/E is interactive MVS communication where commands are entered one line at a time after the READY message, using command names with positional or keyword operands, plus responses to ***, attention interrupts, and ? for message help.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0062",
+          "level": 2,
+          "title": "TSO/E commands",
+          "start_page": 47,
+          "end_page": 48,
+          "parent_id": "n0060",
+          "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > TSO/E commands",
+          "summary": "Line mode TSO/E covers issuing commands after the READY message, responding to ***, using the attention interrupt key and ? for message help, plus command syntax with positional and keyword operands.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0063",
+              "level": 3,
+              "title": "Positional operands",
+              "start_page": 47,
+              "end_page": 47,
+              "parent_id": "n0062",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > TSO/E commands > Positional operands",
+              "summary": "Line mode TSO/E commands are entered after the READY message, consisting of a command name plus positional operands (required, fixed order) or keyword operands (named, any order but after positional operands).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0064",
+              "level": 3,
+              "title": "Keyword operands",
+              "start_page": 47,
+              "end_page": 47,
+              "parent_id": "n0062",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > TSO/E commands > Keyword operands",
+              "summary": "This section covers line mode TSO/E: issuing commands after the READY message, command names with positional or keyword operands (e.g., RENAME old.data new.data, DATASET(name)), responding to ***, using the attention key, and ? for message help.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0065",
+              "level": 3,
+              "title": "Where to enter commands",
+              "start_page": 48,
+              "end_page": 48,
+              "parent_id": "n0062",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > TSO/E commands > Where to enter commands",
+              "summary": "TSO/E line mode command syntax: command name first, then ordered positional operands, then optional keyword operands (comma/space separated); commands like TRANSMIT, SEND, RENAME, ALLOCATE, and abbreviations; commands can be entered after READY or from ISPF/PDF option 6.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0066",
+          "level": 2,
+          "title": "Symbols and keys",
+          "start_page": 49,
+          "end_page": 50,
+          "parent_id": "n0060",
+          "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > Symbols and keys",
+          "summary": "This section covers entering TSO/E commands in line mode (after READY, on ISPF/PDF COMMAND/OPTION lines with TSO prefix), the *** continue prompt, the attention interrupt key (PA1), and using ? to drill into additional help/error messages, with examples like RENAME, HELP, and INVALID KEYWORD errors.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0067",
+              "level": 3,
+              "title": "Three asterisks ***",
+              "start_page": 49,
+              "end_page": 49,
+              "parent_id": "n0066",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > Symbols and keys > Three asterisks ***",
+              "summary": "The section explains that three asterisks (*** ) indicate the Enter key should be pressed to continue, typically at screen bottoms or after interrupting messages, and covers entering TSO commands after READY or via TSO on ISPF/PDF command lines.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0068",
+              "level": 3,
+              "title": "Attention interrupt key",
+              "start_page": 49,
+              "end_page": 49,
+              "parent_id": "n0066",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > Symbols and keys > Attention interrupt key",
+              "summary": "The section covers entering TSO/E commands after READY or via TSO on ISPF/PDF COMMAND/OPTION lines, the *** prompt for pressing Enter, and using the attention interrupt key (often PA1) to stop processing and return to READY.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0069",
+              "level": 3,
+              "title": "Question mark",
+              "start_page": 50,
+              "end_page": 50,
+              "parent_id": "n0066",
+              "breadcrumb": "Chapter\u00a06.\u00a0 Using line mode TSO/E > Symbols and keys > Question mark",
+              "summary": "Explains using ? to drill into layered line mode TSO/E messages for additional help, and handling INVALID KEYWORD, HELP NOT AVAILABLE, and NO INFORMATION AVAILABLE responses.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0070",
+      "level": 1,
+      "title": "Chapter\u00a07.\u00a0 Using data sets",
+      "start_page": 51,
+      "end_page": 70,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets",
+      "summary": "Chapter 7 covers distinguishing sequential vs. partitioned data sets, naming rules, and using ISPF/PDF and line-mode TSO/E commands to create, display, list, edit, and delete data sets.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0071",
+          "level": 2,
+          "title": "Types of data sets",
+          "start_page": 51,
+          "end_page": 51,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Types of data sets",
+          "summary": "This section covers z/OS data set types (sequential vs. partitioned/PDS), naming rules, and using ISPF/PDF and line-mode TSO/E commands to create, display, list, edit, and delete data sets.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0072",
+          "level": 2,
+          "title": "Data set naming rules",
+          "start_page": 52,
+          "end_page": 52,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Data set naming rules",
+          "summary": "TSO/E data set naming rules: names consist of period-separated qualifiers (1\u20138 chars, starting with A\u2013Z, @, #, or $), max 44 chars before a member name; plus ISPF/PDF conventions of three qualifiers (PROJECT.GROUP.TYPE).",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0073",
+          "level": 2,
+          "title": "Data set naming conventions",
+          "start_page": 52,
+          "end_page": 52,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Data set naming conventions",
+          "summary": "TSO/E data set naming rules: names consist of period-separated qualifiers (1\u20138 chars, starting with A\u2013Z, @, #, or $), max 44 characters before a member name; ISPF/PDF conventions use three qualifiers (PROJECT.GROUP.TYPE) plus an optional member in parentheses.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0074",
+          "level": 2,
+          "title": "Allocating a data set",
+          "start_page": 53,
+          "end_page": 53,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Allocating a data set",
+          "summary": "This section covers allocating a data set in z/OS via ISPF/PDF: selecting UTILITIES (option 3), then DATASET (option 2) to allocate, rename, delete, catalog, or display an entire data set.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0075",
+          "level": 2,
+          "title": "Using data sets in ISPF/PDF",
+          "start_page": 53,
+          "end_page": 65,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF",
+          "summary": "ISPF/PDF data set management: allocate, list, edit, or delete data sets via UTILITIES (option 3) then DATASET (option 2) on the Utility Selection Menu.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0076",
+              "level": 3,
+              "title": "Creating a data set in ISPF/PDF",
+              "start_page": 53,
+              "end_page": 55,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Creating a data set in ISPF/PDF",
+              "summary": "To create a data set in ISPF/PDF, select UTILITIES (option 3) from the Primary Option Menu, then choose DATASET (option 2) on the Utility Selection Menu to allocate space for the data set.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0077",
+                  "level": 4,
+                  "title": "Creating a sequential data set",
+                  "start_page": 54,
+                  "end_page": 54,
+                  "parent_id": "n0076",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Creating a data set in ISPF/PDF > Creating a sequential data set",
+                  "summary": "Use ISPF/PDF's data set utility with OPTION \"A\" to allocate a new sequential data set, specifying LIBRARY qualifiers and data set name, then set allocation attributes (volume, space units/quantities, record format/length, block size) on the Allocate New Data Set panel.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0078",
+                  "level": 4,
+                  "title": "Creating a partitioned data set",
+                  "start_page": 55,
+                  "end_page": 55,
+                  "parent_id": "n0076",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Creating a data set in ISPF/PDF > Creating a partitioned data set",
+                  "summary": "This section covers creating a partitioned data set (PDS) in ISPF/PDF via the Allocate New Data Set panel, including specifying directory blocks, using three ISPF LIBRARY qualifiers, and noting that members are named later on the edit panel.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0079",
+              "level": 3,
+              "title": "Listing data set information in ISPF/PDF",
+              "start_page": 56,
+              "end_page": 56,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Listing data set information in ISPF/PDF",
+              "summary": "This section covers listing data set information in ISPF/PDF via the UTILITIES option (3) and DSLIST utility (option 4) to display data set names, plus the Allocate New Data Set panel fields (volume, unit, space, record format, expiration) for creating PDS/sequential data sets.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0080",
+              "level": 3,
+              "title": "Using ISPF/PDF edit",
+              "start_page": 57,
+              "end_page": 59,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Using ISPF/PDF edit",
+              "summary": "The Data Set List Utility panel lets you specify a DSNAME level prefix and volume, choose display view (VOLUME, SPACE, ATTRIB, TOTAL), set confirm-delete, and issue line commands such as B, C, E, D, P, R, and M to browse, catalog, edit, delete, print, rename, or list members of data sets.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0081",
+                  "level": 4,
+                  "title": "Displaying a sequential data set",
+                  "start_page": 58,
+                  "end_page": 58,
+                  "parent_id": "n0080",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Using ISPF/PDF edit > Displaying a sequential data set",
+                  "summary": "To display a sequential data set for editing in ISPF/PDF, specify its name on the Edit Entry Panel (first three qualifiers, MEMBER blank) and press Enter; the panel shows the data or is blank if empty.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0082",
+                  "level": 4,
+                  "title": "Displaying a partitioned data set",
+                  "start_page": 59,
+                  "end_page": 59,
+                  "parent_id": "n0080",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Using ISPF/PDF edit > Displaying a partitioned data set",
+                  "summary": "To edit a partitioned data set, specify the first three qualifiers on the Edit Entry Panel, then either enter a member name (creating it if absent) or leave MEMBER blank and press Enter to display a scrollable member list, using 's' to select a member.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0083",
+              "level": 3,
+              "title": "Editing a data set",
+              "start_page": 60,
+              "end_page": 62,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set",
+              "summary": "This section covers editing data sets in ISPF/PDF: entering member names on the Edit Entry Panel, using the END (PF3) key to save and exit, input inhibitor behavior, and line commands (d, i, r, c, m with a/b suffixes and counts) for deleting, inserting, repeating, copying, and moving lines.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0084",
+                  "level": 4,
+                  "title": "Using line commands",
+                  "start_page": 60,
+                  "end_page": 60,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Using line commands",
+                  "summary": "This section covers editing data sets in ISPF/PDF, including saving and exiting with END (PF3), input inhibitor behavior, and line commands (d, i, r, c, m) with a/b positioning and line-count prefixes for manipulating entire lines.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0085",
+                  "level": 4,
+                  "title": "Continuous insert",
+                  "start_page": 61,
+                  "end_page": 62,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Continuous insert",
+                  "summary": "Continuous insert in ISPF/PDF uses the I line command to begin inserting lines, pressing Enter to advance and add each new line, ending with a double Enter; also covers block line commands like dd, mm, rr, and i5 for manipulating unnumbered line blocks.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0086",
+                  "level": 4,
+                  "title": "Saving data",
+                  "start_page": 63,
+                  "end_page": 63,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Saving data",
+                  "summary": "Use SAVE to persist edits while staying in the ISPF/PDF edit session, END (PF3) to save and exit, and CANCEL to discard changes since the session start or last SAVE; scrolling uses PF7/PF8, and data set deletion is done via ISPF/PDF Utilities option 3.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0087",
+                  "level": 4,
+                  "title": "Scrolling through data",
+                  "start_page": 63,
+                  "end_page": 63,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Scrolling through data",
+                  "summary": "Covers ISPF/PDF edit session data handling: SAVE command to save and remain, PF3 (END) to save and exit, PF7/PF8 (UP/DOWN) to scroll multi-screen data, CANCEL to discard changes since session start or last SAVE, and deleting data sets via ISPF/PDF UTILITIES option 3 and DATASET option 2.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0088",
+                  "level": 4,
+                  "title": "Cancelling data",
+                  "start_page": 63,
+                  "end_page": 63,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Cancelling data",
+                  "summary": "Covers the SAVE command to persist edits while staying in the edit session, END (PF3) to save and exit, UP/DOWN (PF7/PF8) scrolling, and the CANCEL command to discard all changes since the session began or last SAVE.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0089",
+                  "level": 4,
+                  "title": "Exiting an edit session",
+                  "start_page": 63,
+                  "end_page": 63,
+                  "parent_id": "n0083",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Editing a data set > Exiting an edit session",
+                  "summary": "Covers SAVE command to persist edits while staying in the edit session, END PF key (PF 3) to save and exit, CANCEL command to discard changes since the last SAVE, and UP/DOWN PF keys (PF 7/8) for scrolling; also deleting data sets via ISPF/PDF UTILITIES option 3.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0090",
+              "level": 3,
+              "title": "Deleting a data set in ISPF/PDF",
+              "start_page": 63,
+              "end_page": 65,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Deleting a data set in ISPF/PDF",
+              "summary": "To delete one or more data sets in ISPF/PDF, select option 3 (UTILITIES) from the Primary Option Menu, then choose the DATASET option (option 2) from the Utility Selection Menu.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0091",
+                  "level": 4,
+                  "title": "Deleting an entire data set",
+                  "start_page": 63,
+                  "end_page": 64,
+                  "parent_id": "n0090",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Deleting a data set in ISPF/PDF > Deleting an entire data set",
+                  "summary": "To delete an entire data set in ISPF/PDF, select option 3 (UTILITIES) from the Primary Option Menu, then choose the DATASET option (option 2) on the Utility Selection Menu.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0092",
+                  "level": 4,
+                  "title": "Deleting one member of a data set",
+                  "start_page": 65,
+                  "end_page": 65,
+                  "parent_id": "n0090",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Deleting a data set in ISPF/PDF > Deleting one member of a data set",
+                  "summary": "To delete a single member of a PDS, select ISPF/PDF option 3 (UTILITIES), then option 1 (LIBRARY), type D on the Library Utility panel OPTION line, and specify the three data set qualifiers plus member name in the ISPF LIBRARY fields; pressing Enter deletes the member immediately with no confirmation panel.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0093",
+              "level": 3,
+              "title": "Deleting more than one member of a data set",
+              "start_page": 66,
+              "end_page": 66,
+              "parent_id": "n0075",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in ISPF/PDF > Deleting more than one member of a data set",
+              "summary": "To delete multiple members, leave OPTION blank on the ISPF Library Utility panel, specify three data set qualifiers in the LIBRARY field with MEMBER blank to display the member list, then type d next to members and press Enter; press PF3 (END) when finished.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0094",
+          "level": 2,
+          "title": "Using data sets in line mode TSO/E",
+          "start_page": 66,
+          "end_page": 70,
+          "parent_id": "n0070",
+          "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E",
+          "summary": "This section covers deleting multiple members from a data set using the ISPF Library Utility panel: leave OPTION blank and specify three data set qualifiers with MEMBER blank to display a member list, then type d next to members and press Enter to delete them, using END (PF3) when finished.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0095",
+              "level": 3,
+              "title": "Creating a data set in line mode TSO/E",
+              "start_page": 67,
+              "end_page": 67,
+              "parent_id": "n0094",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E > Creating a data set in line mode TSO/E",
+              "summary": "Use the TSO/E ALLOCATE command to create a data set in line mode, optionally copying attributes from an existing data set with the LIKE parameter; data set names may omit the user prefix unless quoted.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0096",
+                  "level": 4,
+                  "title": "Allocating a data set like another",
+                  "start_page": 67,
+                  "end_page": 67,
+                  "parent_id": "n0095",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E > Creating a data set in line mode TSO/E > Allocating a data set like another",
+                  "summary": "The ALLOCATE command creates a data set in line mode TSO/E; use the LIKE parameter to copy attributes from an existing data set, with syntax like ALLOCATE DATASET(newtest.data) LIKE(test.data), noting first-qualifier prefix rules and single-quote requirements.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0097",
+              "level": 3,
+              "title": "Listing data set names in line mode TSO/E",
+              "start_page": 68,
+              "end_page": 68,
+              "parent_id": "n0094",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E > Listing data set names in line mode TSO/E",
+              "summary": "The section covers TSO/E line-mode commands for data set management: ALLOC ... LIKE to create a data set from a model (including error handling and prompts), LISTCAT to list data set names, and LISTDS with the MEMBERS keyword to display attributes and members of a specific data set.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0098",
+                  "level": 4,
+                  "title": "Listing information about data sets",
+                  "start_page": 68,
+                  "end_page": 68,
+                  "parent_id": "n0097",
+                  "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E > Listing data set names in line mode TSO/E > Listing information about data sets",
+                  "summary": "The section covers TSO/E line-mode commands for data sets: ALLOC ... LIKE to create a data set like an existing one (including error handling and prompts), LISTCAT to list data set names, and LISTDS with optional MEMBERS to display attributes and members.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0099",
+              "level": 3,
+              "title": "Deleting a data set in line mode TSO/E",
+              "start_page": 69,
+              "end_page": 70,
+              "parent_id": "n0094",
+              "breadcrumb": "Chapter\u00a07.\u00a0 Using data sets > Using data sets in line mode TSO/E > Deleting a data set in line mode TSO/E",
+              "summary": "The DELETE command removes a data set in line mode TSO/E without confirmation; the first qualifier may be omitted if it matches your prefix, otherwise quote the full name. Nonexistent data sets produce errors such as LASTCC=8.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0100",
+      "level": 1,
+      "title": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user",
+      "start_page": 71,
+      "end_page": 88,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user",
+      "summary": "This section covers printing data sets and PDS members via the Information Center Facility UTILITY service, ISPF/PDF panels, and line-mode TSO/E, plus sending messages and data to other users.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0101",
+          "level": 2,
+          "title": "Printing and communicating using TSO/E",
+          "start_page": 71,
+          "end_page": 71,
+          "parent_id": "n0100",
+          "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing and communicating using TSO/E",
+          "summary": "This section covers printing data sets and PDS members via the Information Center Facility UTILITY service, ISPF/PDF panels, and line-mode TSO/E, plus sending messages and data to other users.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0102",
+          "level": 2,
+          "title": "Printing data sets in the Information Center Facility",
+          "start_page": 71,
+          "end_page": 75,
+          "parent_id": "n0100",
+          "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data sets in the Information Center Facility",
+          "summary": "This section covers using the Information Center Facility UTILITY service to print sequential or partitioned data sets and members, including selecting a data set and target printer via the main menu panel.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0103",
+              "level": 3,
+              "title": "Printing an entire data set",
+              "start_page": 72,
+              "end_page": 72,
+              "parent_id": "n0102",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data sets in the Information Center Facility > Printing an entire data set",
+              "summary": "Use the Information Center Facility Utilities Panel (Option P) to print a sequential or partitioned data set by entering its three qualifiers (project, file name, file type) plus printer selection and copies (1\u2013255), then pressing Enter.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0104",
+              "level": 3,
+              "title": "Displaying a data set selection list",
+              "start_page": 73,
+              "end_page": 73,
+              "parent_id": "n0102",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data sets in the Information Center Facility > Displaying a data set selection list",
+              "summary": "Explains using the Print Request panel to display a data set selection list by entering a project prefix with * wildcards for file name and type, then selecting one dataset with S to print.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0105",
+              "level": 3,
+              "title": "Printing one or more data set members",
+              "start_page": 74,
+              "end_page": 74,
+              "parent_id": "n0102",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data sets in the Information Center Facility > Printing one or more data set members",
+              "summary": "The Print Request panel prints one or more data set members by specifying project, file name, file type, and optional member (use * to display a member list), plus printer location, format, type, and 1\u2013255 copies.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0106",
+              "level": 3,
+              "title": "Displaying a printer selection list",
+              "start_page": 75,
+              "end_page": 75,
+              "parent_id": "n0102",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data sets in the Information Center Facility > Displaying a printer selection list",
+              "summary": "This section covers the Print Request command for selecting data set members (project, file name, type, member) and printer location/format/type, using the S column to select members and END to confirm and print, with CANCEL to exit without printing.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0107",
+          "level": 2,
+          "title": "Printing data in ISPF/PDF",
+          "start_page": 76,
+          "end_page": 80,
+          "parent_id": "n0100",
+          "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF",
+          "summary": "This section covers printing data in ISPF/PDF by selecting a printer from a panel and sending data sets or TSO/E session screen images to a system printer, requiring a predefined JCL job statement; check via ISPF PARMS option 0 and LOG/LIST option 2.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0108",
+              "level": 3,
+              "title": "Printing a data set in ISPF/PDF",
+              "start_page": 77,
+              "end_page": 79,
+              "parent_id": "n0107",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Printing a data set in ISPF/PDF",
+              "summary": "This section covers printing data sets in ISPF/PDF via UTILITIES (option 3), using LOG/LIST data set defaults, process options (PD, D, K, KN), SYSOUT class, printer ID, page settings, and job statement requirements for system printers.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0109",
+                  "level": 4,
+                  "title": "Printing an entire data set",
+                  "start_page": 78,
+                  "end_page": 78,
+                  "parent_id": "n0108",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Printing a data set in ISPF/PDF > Printing an entire data set",
+                  "summary": "To print an entire data set in ISPF/PDF, type L on the OPTION line and specify the three data set qualifiers in the LIBRARY fields; pressing Enter sends the data set to the LIST data set to await exit from ISPF/PDF.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0110",
+                  "level": 4,
+                  "title": "Printing one data set member",
+                  "start_page": 78,
+                  "end_page": 78,
+                  "parent_id": "n0108",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Printing a data set in ISPF/PDF > Printing one data set member",
+                  "summary": "This section covers ISPF/PDF printing via the LIBRARY utility: option L prints an entire data set to the LIST data set, while option P prints a single member using PROJECT/GROUP/TYPE/MEMBER fields.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0111",
+                  "level": 4,
+                  "title": "Printing more than one data set member",
+                  "start_page": 79,
+                  "end_page": 79,
+                  "parent_id": "n0108",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Printing a data set in ISPF/PDF > Printing more than one data set member",
+                  "summary": "To print multiple data set members, leave OPTION blank and specify the three data set qualifiers in the ISPF LIBRARY field with MEMBER blank to display the member list, then type p next to desired members; Enter marks them '*PRINTED' and sends them to the LIST data set, with END (PF3) finishing.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0112",
+              "level": 3,
+              "title": "Printing screen images in ISPF/PDF",
+              "start_page": 80,
+              "end_page": 80,
+              "parent_id": "n0107",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Printing screen images in ISPF/PDF",
+              "summary": "This section covers printing data set members via the Library Utility (OPTION/MEMBER fields, P action, END PF3) and printing screen images in ISPF/PDF using the PRINT PF key or `print` command, with snapshots stored in the LIST data set.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0113",
+              "level": 3,
+              "title": "Exiting ISPF/PDF with a LIST data set",
+              "start_page": 80,
+              "end_page": 80,
+              "parent_id": "n0107",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Printing data in ISPF/PDF > Exiting ISPF/PDF with a LIST data set",
+              "summary": "This section covers printing data set members via the Library Utility (entering P in the action field, PF3 to exit), printing screen snapshots with PRINT PF or the print command, and how the LIST data set is processed when exiting ISPF/PDF.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0114",
+          "level": 2,
+          "title": "Sending data in line mode TSO/E",
+          "start_page": 81,
+          "end_page": 88,
+          "parent_id": "n0100",
+          "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E",
+          "summary": "This section covers line mode TSO/E commands for sending data to printers or users, including printing data sets, sending/receiving short and long messages, and data sets, plus LOG/LIST disposition options (PD, D, K, KN) and job statement requirements.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0115",
+              "level": 3,
+              "title": "Printing a data set in line mode TSO/E",
+              "start_page": 82,
+              "end_page": 82,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Printing a data set in line mode TSO/E",
+              "summary": "The PRINTDS command in line mode TSO/E sends data sets (sequential or PDS members) to a system printer, with syntax like PRINTDS DATASET(name) and rules for omitting the first qualifier or quoting full data set names.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0116",
+              "level": 3,
+              "title": "Communicating with other users",
+              "start_page": 83,
+              "end_page": 83,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Communicating with other users",
+              "summary": "The section covers line mode TSO/E commands for sending data: PRINTDS to print a PDS member or dataset, and SEND with USER() and LOGON operands to message other users by user ID and system node.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0117",
+              "level": 3,
+              "title": "Sending and receiving short messages in line mode TSO/E",
+              "start_page": 83,
+              "end_page": 83,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending and receiving short messages in line mode TSO/E",
+              "summary": "The section covers line mode TSO/E SEND for short messages, using single-quoted text with USER(userid) and optional LOGON operands, plus PRINTDS for printing data set members and LISTCAT/LISTDS for verifying data sets.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0118",
+              "level": 3,
+              "title": "Sending longer messages in line mode TSO/E",
+              "start_page": 84,
+              "end_page": 84,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending longer messages in line mode TSO/E",
+              "summary": "The SEND command sends short (\u2264115-character) line-mode messages to users, with USER() syntax, doubled quotes for apostrophes, and LOGON for offline users; the TRANSMIT command sends longer messages across system nodes using node.user syntax and an edit screen.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0119",
+              "level": 3,
+              "title": "Receiving longer messages in line mode TSO/E",
+              "start_page": 85,
+              "end_page": 85,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Receiving longer messages in line mode TSO/E",
+              "summary": "The section covers receiving longer TSO/E line-mode messages via the RECEIVE command after an informational notification, plus automatic display at logon, and notes that TRANSMIT behavior may vary with installation security features.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0120",
+              "level": 3,
+              "title": "Sending data sets in line mode TSO/E",
+              "start_page": 86,
+              "end_page": 86,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending data sets in line mode TSO/E",
+              "summary": "The TRANSMIT command in line mode TSO/E sends entire sequential data sets, PDS members (using MEMBERS operand), or data sets with an accompanying message (using MESSAGE operand) to another user, with syntax like TRANSMIT node.user DATASET(name) and output showing records sent.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0121",
+                  "level": 4,
+                  "title": "Sending an entire data set",
+                  "start_page": 86,
+                  "end_page": 86,
+                  "parent_id": "n0120",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending data sets in line mode TSO/E > Sending an entire data set",
+                  "summary": "The TRANSMIT command in line mode TSO/E sends entire data sets, PDS members (MEMBERS operand), or data sets with a message (MESSAGE operand) to another user, using syntax like TRANSMIT node.user DATASET(name) with optional MEMBERS/MESSAGE operands.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0122",
+                  "level": 4,
+                  "title": "Sending a PDS member",
+                  "start_page": 86,
+                  "end_page": 86,
+                  "parent_id": "n0120",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending data sets in line mode TSO/E > Sending a PDS member",
+                  "summary": "The section covers using the TSO/E TRANSMIT command in line mode to send data sets to another user, including entire sequential data sets, PDS members via the MEMBERS operand, and data sets with an added MESSAGE operand, with example syntax and transmission output.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0123",
+                  "level": 4,
+                  "title": "Sending a data set and a message",
+                  "start_page": 86,
+                  "end_page": 86,
+                  "parent_id": "n0120",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Sending data sets in line mode TSO/E > Sending a data set and a message",
+                  "summary": "The section covers using the TSO/E TRANSMIT command to send data sets (sequential, PDS members via MEMBERS operand) and data sets with messages (MESSAGE operand) to another user, including syntax, sample output, and security effects on RECEIVE.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0124",
+              "level": 3,
+              "title": "Receiving data sets in line mode TSO/E",
+              "start_page": 87,
+              "end_page": 88,
+              "parent_id": "n0114",
+              "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Receiving data sets in line mode TSO/E",
+              "summary": "The section covers the TSO/E RECEIVE command for receiving data sets in line mode, including restore parameters, renaming with DATASET(), DELETE/END options, and handling like-named data sets.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0125",
+                  "level": 4,
+                  "title": "Receiving a like-named data set",
+                  "start_page": 87,
+                  "end_page": 87,
+                  "parent_id": "n0124",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Receiving data sets in line mode TSO/E > Receiving a like-named data set",
+                  "summary": "The section covers the TSO/E RECEIVE command for receiving like-named data sets, including restore parameters, renaming via DATASET(), DELETE/END options, and the 'R' replace prompt when a dataset already exists.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0126",
+                  "level": 4,
+                  "title": "Procedures for receiving data sets",
+                  "start_page": 88,
+                  "end_page": 88,
+                  "parent_id": "n0124",
+                  "breadcrumb": "Chapter\u00a08.\u00a0 Sending data to a printer or to another user > Sending data in line mode TSO/E > Receiving data sets in line mode TSO/E > Procedures for receiving data sets",
+                  "summary": "The RECEIVE command retrieves data sets sent in line mode TSO/E; it prompts for restore parameters, DELETE, or END, supports renaming via DATASET(), and handles replacement or default-name receipt.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0127",
+      "level": 1,
+      "title": "Chapter\u00a09.\u00a0 Tips and techniques",
+      "start_page": 89,
+      "end_page": 104,
+      "parent_id": null,
+      "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques",
+      "summary": "Covers ISPF/PDF panel efficiency techniques (fastpath, =option, LOCATE, split screen, terminal/PF key changes), advanced editing (find/change string, repeat command, PDS member copy, mark columns, edit profiles), common fixes (data set space, text shifts), and line mode TSO/E abbreviations and command repetition.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0128",
+          "level": 2,
+          "title": "Tips for panels",
+          "start_page": 89,
+          "end_page": 94,
+          "parent_id": "n0127",
+          "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels",
+          "summary": "Covers efficient panel manipulation in z/OS TSO/E/ISPF: fastpath, =option navigation, LOCATE, split screen, terminal and PF key changes, plus advanced editing and common fixes.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0129",
+              "level": 3,
+              "title": "Using fastpath",
+              "start_page": 89,
+              "end_page": 89,
+              "parent_id": "n0128",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Using fastpath",
+              "summary": "Fastpath lets experienced users navigate deep ISPF/PDF panel hierarchies directly (e.g., entering option 3 then 1 to reach LIBRARY under UTILITIES) instead of selecting options menu by menu.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0130",
+              "level": 3,
+              "title": "Using =",
+              "start_page": 90,
+              "end_page": 90,
+              "parent_id": "n0128",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Using =",
+              "summary": "The `=` fastpath lets you enter menu options separated by periods on the first menu panel (e.g., `3.1`) to jump directly to a nested menu option.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0131",
+              "level": 3,
+              "title": "Locating an item in a list",
+              "start_page": 91,
+              "end_page": 91,
+              "parent_id": "n0128",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Locating an item in a list",
+              "summary": "The LOCATE command (abbrev. LOC or L) scrolls a multi-screen list (e.g., PDS members) to an item by complete or partial name, displaying it at the top; e.g., \"L sept04\".",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0132",
+              "level": 3,
+              "title": "Using split screen",
+              "start_page": 92,
+              "end_page": 92,
+              "parent_id": "n0128",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Using split screen",
+              "summary": "The section covers using split screen in z/OS TSO/E panels, including how to display and navigate multiple panels or data sets simultaneously for efficient comparison and workflow.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0133",
+              "level": 3,
+              "title": "Changing display terminal characteristics",
+              "start_page": 93,
+              "end_page": 94,
+              "parent_id": "n0128",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Changing display terminal characteristics",
+              "summary": "This section covers viewing/changing ISPF terminal characteristics (terminal type, LOG/LIST defaults, PF key counts/defaults, COMMAND/OPTION line position) via ISPF PARMS (option 0), plus split-screen use of SPLIT (PF2), SWAP (PF9), and END (PF3) keys.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0134",
+                  "level": 4,
+                  "title": "Changing LOG/LIST defaults and your job statement",
+                  "start_page": 94,
+                  "end_page": 94,
+                  "parent_id": "n0133",
+                  "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Changing display terminal characteristics > Changing LOG/LIST defaults and your job statement",
+                  "summary": "This section covers using ISPF/PDF option 2 (LOG/LIST) to set defaults for the LOG and LIST data sets and to view or modify the job statement for submitted jobs.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0135",
+                  "level": 4,
+                  "title": "Changing PF key defaults",
+                  "start_page": 95,
+                  "end_page": 95,
+                  "parent_id": "n0133",
+                  "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Tips for panels > Changing display terminal characteristics > Changing PF key defaults",
+                  "summary": "This section covers changing ISPF/PDF PF key defaults: viewing PF key definitions and labels for your terminal (12 or 24 keys), overriding defaults per session via the END PF key, and permanently changing them with the LOG/LIST option (option 2).",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "n0136",
+          "level": 2,
+          "title": "Advanced editing techniques",
+          "start_page": 95,
+          "end_page": 100,
+          "parent_id": "n0127",
+          "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques",
+          "summary": "Covers ISPF/PDF disposition defaults (LOG/LIST option 2, PF3 END panel), PF key default viewing/changing (option 3, 12/24 PF keys, PRINT key), and advanced edit commands for finding, changing, repeating commands, copying PDS members, marking columns, and displaying edit profiles.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0137",
+              "level": 3,
+              "title": "Finding information",
+              "start_page": 95,
+              "end_page": 95,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Finding information",
+              "summary": "ISPF/PDF edit session: use PF3/END to override data set disposition defaults (LOG/LIST option 2 for permanent changes), view/change PF key defaults (option 3, including PRINT), and use find commands to locate words or phrases in a data set.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0138",
+              "level": 3,
+              "title": "Changing information",
+              "start_page": 96,
+              "end_page": 96,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Changing information",
+              "summary": "FIND/CHANGE (f, c/CHG/C) commands for locating and replacing text, including multi-word phrases in single quotes, the ALL parameter for global changes, and NO CHARS error messages.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0139",
+              "level": 3,
+              "title": "Repeating a command",
+              "start_page": 97,
+              "end_page": 97,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Repeating a command",
+              "summary": "Explains using & to repeat/edit a command on an edit panel, and entering a number on the COMMAND line with PF7/PF8 to scroll a specified number of lines.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0140",
+              "level": 3,
+              "title": "Entering scroll amounts on a COMMAND line",
+              "start_page": 97,
+              "end_page": 97,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Entering scroll amounts on a COMMAND line",
+              "summary": "This section covers entering scroll amounts on a COMMAND line: typing a number then pressing UP/DOWN PF keys (PF 7/PF 8) scrolls the screen that many lines, beyond the SCROLL field.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0141",
+              "level": 3,
+              "title": "Creating a PDS member by copying",
+              "start_page": 98,
+              "end_page": 98,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Creating a PDS member by copying",
+              "summary": "This section covers creating a PDS member by copying, using EDIT commands like PREFIX.PARTS.DATA and scrolling with UP/DOWN plus a line count (e.g., down 21).",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0142",
+              "level": 3,
+              "title": "Marking columns",
+              "start_page": 99,
+              "end_page": 99,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Marking columns",
+              "summary": "Use the EDIT command \"cols\" at a line number to display a column identification line marking each column with dashes and tens with digits (plus for 5/15/25), helping developers know screen column positions while typing.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0143",
+              "level": 3,
+              "title": "Changing your edit profile",
+              "start_page": 100,
+              "end_page": 100,
+              "parent_id": "n0136",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Advanced editing techniques > Changing your edit profile",
+              "summary": "The PROFILE command displays the ISPF/PDF edit session profile (four lines of editing defaults like caps, tabs, autosave, and record format) for the current data set type.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0144",
+          "level": 2,
+          "title": "Fixing common problems",
+          "start_page": 101,
+          "end_page": 101,
+          "parent_id": "n0127",
+          "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Fixing common problems",
+          "summary": "Covers TSO/E panel editing issues: NULLS mode (nulls on/off, reset) and input inhibitor, plus fixing data set space abends (SYSTEM ABEND '0D37', B37/E37) via PDS compression or allocating a larger data set.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0145",
+              "level": 3,
+              "title": "When a data set runs out of space",
+              "start_page": 101,
+              "end_page": 101,
+              "parent_id": "n0144",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Fixing common problems > When a data set runs out of space",
+              "summary": "Covers TSO/E data set space exhaustion: SYSTEM ABEND 0D37/B37/E37, compressing a PDS via UTILITIES (option 3) > LIBRARIES (option 1) with C, or allocating a larger data set and copying data into it.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0146",
+              "level": 3,
+              "title": "When text doesn't stay where you type it",
+              "start_page": 102,
+              "end_page": 102,
+              "parent_id": "n0144",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Fixing common problems > When text doesn't stay where you type it",
+              "summary": "When text doesn't stay where typed in TSO/E edit: with NULLS on, cursor-key movement over spaces doesn't insert them, so columns collapse after Enter; fix by entering NULLS OFF on the COMMAND/OPTION line or using the space bar between columns.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0147",
+          "level": 2,
+          "title": "Techniques for line mode TSO/E",
+          "start_page": 102,
+          "end_page": 104,
+          "parent_id": "n0127",
+          "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E",
+          "summary": "Line mode TSO/E techniques: abbreviating commands and keywords, repeating commands, and displaying your profile; also covers edit session commands (MOVE/COPY, cancel, create), NULLS behavior, and data set space expansion.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0148",
+              "level": 3,
+              "title": "Abbreviating commands and keywords",
+              "start_page": 102,
+              "end_page": 102,
+              "parent_id": "n0147",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E > Abbreviating commands and keywords",
+              "summary": "This section covers abbreviating TSO/E commands and keywords, repeating commands, and displaying your profile in line mode TSO/E, plus edit session tips like using CC/CREATE/CANCEL and handling NULLS when moving the cursor.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0149",
+                  "level": 4,
+                  "title": "Commands",
+                  "start_page": 103,
+                  "end_page": 103,
+                  "parent_id": "n0148",
+                  "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E > Abbreviating commands and keywords > Commands",
+                  "summary": "TSO/E line mode command abbreviations, keyword truncation rules (minimum one character if unambiguous), reissuing displayed commands by making them current, and using PROFILE to view terminal/user profile settings.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0150",
+                  "level": 4,
+                  "title": "Keywords",
+                  "start_page": 103,
+                  "end_page": 103,
+                  "parent_id": "n0148",
+                  "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E > Abbreviating commands and keywords > Keywords",
+                  "summary": "TSO/E line mode command abbreviations, keyword shortening rules (minimum unique prefix), reissuing displayed commands via the current line, and using PROFILE to view terminal/user profile settings.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0151",
+              "level": 3,
+              "title": "Repeating a command",
+              "start_page": 103,
+              "end_page": 103,
+              "parent_id": "n0147",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E > Repeating a command",
+              "summary": "Line mode TSO/E command abbreviations, keyword shortening rules, and how to reissue a displayed command by moving the cursor to it, retyping a character or space, and pressing Enter.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0152",
+              "level": 3,
+              "title": "Displaying a user profile",
+              "start_page": 103,
+              "end_page": 104,
+              "parent_id": "n0147",
+              "breadcrumb": "Chapter\u00a09.\u00a0 Tips and techniques > Techniques for line mode TSO/E > Displaying a user profile",
+              "summary": "The PROFILE command displays the current TSO/E terminal user profile (e.g., CHAR, LINE, PROMPT, MSGID, PREFIX, language, VARSTORAGE settings) after the READY message; most operands are preset by a system programmer, with NOMSGID/MSGID of interest.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node_id": "n0153",
+      "level": 1,
+      "title": "Appendix\u00a0A.\u00a0 Information Center Facility standard services",
+      "start_page": 105,
+      "end_page": 106,
+      "parent_id": null,
+      "breadcrumb": "Appendix\u00a0A.\u00a0 Information Center Facility standard services",
+      "summary": "This section describes Information Center Facility standard services: Describe (option descriptions), News Service (view/print online news), Names Directory (online telephone book with private/master entries), Office Products (mail/documents/data via Personal Services/TSO), and program creation/execution and data analysis/reporting products.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0154",
+      "level": 1,
+      "title": "Appendix\u00a0B.\u00a0 PF keys summary",
+      "start_page": 107,
+      "end_page": 108,
+      "parent_id": null,
+      "breadcrumb": "Appendix\u00a0B.\u00a0 PF keys summary",
+      "summary": "Appendix B summarizes PF key functions and their command equivalents: HELP (1/13), scroll keys (7/19, 8/20, 10/22, 11/23), END (3/15), RETURN (4/16), SPLIT (2/14), and SWAP (9/21) for navigation, cancellation, and split-screen operations.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0155",
+      "level": 1,
+      "title": "Appendix\u00a0C.\u00a0 Accessibility",
+      "start_page": 109,
+      "end_page": 110,
+      "parent_id": null,
+      "breadcrumb": "Appendix\u00a0C.\u00a0 Accessibility",
+      "summary": "This section explains accessible publications for the product via IBM Documentation for z/OS and how to send accessibility feedback about z/OS documentation.",
+      "summary_source": "llm",
+      "children": []
+    },
+    {
+      "node_id": "n0156",
+      "level": 1,
+      "title": "Notices",
+      "start_page": 111,
+      "end_page": 114,
+      "parent_id": null,
+      "breadcrumb": "Notices",
+      "summary": "Legal and licensing notices for the z/OS TSO/E primer: IBM product availability by country, patent and licensing inquiries, warranty disclaimers, and document accuracy/hyperlink caveats.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0157",
+          "level": 2,
+          "title": "Terms and conditions for product documentation",
+          "start_page": 112,
+          "end_page": 112,
+          "parent_id": "n0156",
+          "breadcrumb": "Notices > Terms and conditions for product documentation",
+          "summary": "This section covers legal notices and terms for product documentation, including licensing under IBM agreements, performance data caveats, non-IBM product disclaimers, future-intent statements, fictitious examples, and copyright permissions for sample programs.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0158",
+          "level": 2,
+          "title": "IBM Online Privacy Statement",
+          "start_page": 113,
+          "end_page": 113,
+          "parent_id": "n0156",
+          "breadcrumb": "Notices > IBM Online Privacy Statement",
+          "summary": "This section covers IBM's Online Privacy Statement regarding cookies and technologies used to collect product usage and personally identifiable information in Software Offerings, including session cookies, SSO functionality, and customer data collection obligations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0159",
+          "level": 2,
+          "title": "Policy for unsupported hardware",
+          "start_page": 113,
+          "end_page": 113,
+          "parent_id": "n0156",
+          "breadcrumb": "Notices > Policy for unsupported hardware",
+          "summary": "This section covers IBM's policy on unsupported hardware, explaining that the documentation does not support or warrant use on unsupported hardware configurations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0160",
+          "level": 2,
+          "title": "Minimum supported hardware",
+          "start_page": 113,
+          "end_page": 113,
+          "parent_id": "n0156",
+          "breadcrumb": "Notices > Minimum supported hardware",
+          "summary": "This section covers minimum supported hardware requirements for z/OS TSO/E, including the system, processor, memory, and other hardware prerequisites needed to run the software.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0161",
+          "level": 2,
+          "title": "Trademarks",
+          "start_page": 114,
+          "end_page": 114,
+          "parent_id": "n0156",
+          "breadcrumb": "Notices > Trademarks",
+          "summary": "This section covers trademark notices and legal attributions for IBM, Microsoft, Java, Linux, and UNIX names used in z/OS TSO/E documentation, plus pointers to lifecycle support and trademark information.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    },
+    {
+      "node_id": "n0162",
+      "level": 1,
+      "title": "Index",
+      "start_page": 115,
+      "end_page": 122,
+      "parent_id": null,
+      "breadcrumb": "Index",
+      "summary": "Index for z/OS TSO/E primer covering special characters, command syntax and abbreviations (ALLOCATE, CHANGE, DELETE, HELP, etc.), data set creation/deletion/printing/sending, ISPF/PDF and line-mode TSO/E commands, and related concepts.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0163",
+          "level": 2,
+          "title": "Special Characters",
+          "start_page": 115,
+          "end_page": 115,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > Special Characters",
+          "summary": "This section covers special characters in z/OS TSO/E and ISPF/PDF, including the question mark, asterisks, attention interrupt key, and cursor keys, plus command syntax and abbreviations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0164",
+          "level": 2,
+          "title": "A",
+          "start_page": 115,
+          "end_page": 115,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > A",
+          "summary": "Index entry for z/OS TSO/E primer covering command abbreviations, line-mode TSO/E commands (ALLOCATE, CHANGE, HELP, LISTCAT, SEND, etc.), data set creation/deletion/printing, and related syntax and concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0165",
+          "level": 2,
+          "title": "C",
+          "start_page": 115,
+          "end_page": 115,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > C",
+          "summary": "Index entry for TSO/E primer covering the CHANGE command (p. 80) and command keyword abbreviation rules (p. 87), plus related line-mode TSO/E commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0166",
+          "level": 2,
+          "title": "D",
+          "start_page": 115,
+          "end_page": 115,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > D",
+          "summary": "Index entry for TSO/E primer covering data set concepts and commands: creating, allocating, listing, editing, deleting, and printing data sets and PDS members in ISPF/PDF and line-mode TSO/E, plus data entry panels and syntax.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0167",
+          "level": 2,
+          "title": "E",
+          "start_page": 116,
+          "end_page": 116,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > E",
+          "summary": "Index entry for \"E\" covering the EDIT option (line commands, insert/delete/copy/move, scrolling, saving, cancelling), edit panel and edit profile (NULLS mode), plus END command, Enter key usage, and erasing data sets.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0168",
+          "level": 2,
+          "title": "F",
+          "start_page": 116,
+          "end_page": 116,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > F",
+          "summary": "Index entry for \"F\" covering TSO/E/ISPF commands and concepts: FIND command, GO command, HELP command and HELP PF key, IC (Information Center) command, and fastpath.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0169",
+          "level": 2,
+          "title": "G",
+          "start_page": 116,
+          "end_page": 116,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > G",
+          "summary": "Index entry for \"G\" in the z/OS TSO/E Primer covering the GO command (23) and GDDM/PGF (89, 90), plus related help and navigation topics.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0170",
+          "level": 2,
+          "title": "H",
+          "start_page": 116,
+          "end_page": 116,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > H",
+          "summary": "Index entry for \"H\" covering the HELP command (syntax, help for messages and fields), HELP PF key, and related help information in z/OS TSO/E/ISPF.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0171",
+          "level": 2,
+          "title": "I",
+          "start_page": 116,
+          "end_page": 116,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > I",
+          "summary": "Index entry for \"I\" covering TSO/E/ISPF concepts and commands: IC command, Information Center Facility (services, tutorials, help), input fields and input inhibitor, ISPF/PDF basics, and related commands like END, FIND, GO, HELP, and EDIT.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0172",
+          "level": 2,
+          "title": "J",
+          "start_page": 117,
+          "end_page": 117,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > J",
+          "summary": "Index entry for \"J\" covering the job statement (description and how to display it) and keyboard topics including attention interrupt key, PA1/PF keys, and navigation/shortcut keys.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0173",
+          "level": 2,
+          "title": "K",
+          "start_page": 117,
+          "end_page": 117,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > K",
+          "summary": "Index entry for \"K\" covering keyboard keys (attention interrupt, PA1, PF keys, cursor/Enter/reset keys), navigation and shortcut keys, and locked keyboard unlocking.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0174",
+          "level": 2,
+          "title": "L",
+          "start_page": 117,
+          "end_page": 117,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > L",
+          "summary": "Line mode TSO/E commands (ALLOCATE, DELETE, LISTCAT, LISTDS, PRINTDS, PROFILE, RECEIVE, SEND, TRANSMIT, LOGON/LOGOFF) with syntax rules, operands, abbreviations, and related data set/message operations.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0175",
+          "level": 2,
+          "title": "M",
+          "start_page": 117,
+          "end_page": 117,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > M",
+          "summary": "Index entry for M covering ISPF/PDF line mode TSO/E commands (ALLOCATE, DELETE, LISTCAT, LISTDS, LOGOFF, LOGON, PRINTDS, PROFILE, RECEIVE, SEND, TRANSMIT), their operands, syntax rules, and related concepts like messages, list panels, and master directory.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0176",
+          "level": 2,
+          "title": "N",
+          "start_page": 118,
+          "end_page": 118,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > N",
+          "summary": "Index entry for \"N\" covering the Names directory (master/private directories, using it as an example), plus navigation keyboard commands and related TSO/E concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0177",
+          "level": 2,
+          "title": "O",
+          "start_page": 118,
+          "end_page": 118,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > O",
+          "summary": "Index entry for \"O\" covering on-line news/tutorial, line mode command operands (positional, keyword, multiple keyword), and panel commands like CHANGE, CREATE, FIND, HELP, and PF key navigation.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0178",
+          "level": 2,
+          "title": "P",
+          "start_page": 118,
+          "end_page": 118,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > P",
+          "summary": "Index entry for \"P\" in zos_tsoe_primer_3.1 covering PA1 key, panels (Allocate New Data Set, Data Set List/Utility, Edit Entry, Print Request, etc.), panel commands (CHANGE, COLS, CREATE, DOWN, END, FIND, HELP, LOCATE, SPLIT, SWAP, etc.), PF key definitions and defaults, and PFSHOW.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0179",
+          "level": 2,
+          "title": "Q",
+          "start_page": 119,
+          "end_page": 119,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > Q",
+          "summary": "Index entry for Q covering QMF (Query Management Facility) and related TSO/E/ISPF commands, PF keys, and concepts like profiles, printing, and screen splitting.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0180",
+          "level": 2,
+          "title": "R",
+          "start_page": 119,
+          "end_page": 119,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > R",
+          "summary": "Index entry for R covering RCHANGE, RECEIVE, READY message, and related TSO/E/ISPF commands and concepts.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0181",
+          "level": 2,
+          "title": "S",
+          "start_page": 119,
+          "end_page": 119,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > S",
+          "summary": "Index entry for S covering PRINT/PRINTDS and TRANSMIT commands, ISPF/PDF printing, PROFILE command operands, system abends B37/D37/E37, and screen scrolling/split/SWAP PF keys.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0182",
+          "level": 2,
+          "title": "T",
+          "start_page": 119,
+          "end_page": 119,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > T",
+          "summary": "Index entry for TSO/E primer covering PRINT/PRINTDS and TRANSMIT commands, ISPF/PDF printing, PROFILE command and profile prefixes, PF keys (RCHANGE, RETRIEVE, RESET, SPLIT, SWAP, etc.), screen splitting/scrolling, system abends B37/D37/E37, and line-mode TSO/E commands.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0183",
+          "level": 2,
+          "title": "U",
+          "start_page": 119,
+          "end_page": 122,
+          "parent_id": "n0162",
+          "breadcrumb": "Index > U",
+          "summary": "Index entry for \"U\" covering the UP PF key and use of the * wildcard (partial/full lists, system-added asterisk) in TSO/E/ISPF commands.",
+          "summary_source": "llm",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

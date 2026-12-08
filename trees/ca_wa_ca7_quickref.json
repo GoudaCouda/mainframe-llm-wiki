@@ -1,0 +1,412 @@
+{
+  "manual_id": "ca_wa_ca7_quickref",
+  "category": "broadcom/ca7",
+  "title": "CA WA CA7 QuickRef",
+  "source_pdf": "broadcom/ca7/CA_WA_CA7_QuickRef.pdf",
+  "page_count": 59,
+  "toc_count": 33,
+  "structure": [
+    {
+      "node_id": "n0001",
+      "level": 1,
+      "title": "CA Workload Automation CA 7 Edition Quick Reference Guide",
+      "start_page": 1,
+      "end_page": 59,
+      "parent_id": null,
+      "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide",
+      "summary": "Quick Reference Guide for CA Workload Automation CA 7 Edition Version 12.0.00, covering commands, parameters, syntax, error codes, and core concepts for the CA 7 workload automation product.",
+      "summary_source": "llm",
+      "children": [
+        {
+          "node_id": "n0002",
+          "level": 2,
+          "title": "CA Technologies Product References",
+          "start_page": 3,
+          "end_page": 3,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > CA Technologies Product References",
+          "summary": "This section covers CA WA CA 7 Edition product references, including CA Technologies support contact resources, documentation feedback channels, and links to product and documentation downloads.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0003",
+          "level": 2,
+          "title": "Contact CA Technologies",
+          "start_page": 3,
+          "end_page": 4,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Contact CA Technologies",
+          "summary": "This section covers CA Technologies product references for CA Workload Automation CA 7 Edition and contact/support resources, including technical assistance, user communities, documentation downloads, and feedback channels.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0004",
+          "level": 2,
+          "title": "Contents",
+          "start_page": 5,
+          "end_page": 6,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Contents",
+          "summary": "This section covers CA 7 command categories\u2014inquiry, system, workflow control/display, schedule scan, resolve, text editor, forecasting, workload balancing/planning, performance analysis, and utility commands\u2014plus scheduled override statements and panels.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0005",
+          "level": 2,
+          "title": "Introduction",
+          "start_page": 7,
+          "end_page": 8,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Introduction",
+          "summary": "Quick reference guide summarizing commands, panels, and reports for CA Workload Automation CA 7 Edition, intended for production and operations users familiar with the product.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0006",
+          "level": 2,
+          "title": "Commands",
+          "start_page": 9,
+          "end_page": 40,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands",
+          "summary": "This section covers CA 7 command categories\u2014inquiry, system, workflow control/display, schedule scan, resolve, text editor, forecasting, workload balancing/planning, performance analysis, and utility commands\u2014with command names and parameters like LJOB, LACT, and LQ for querying system, job, queue, and schedule status.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0007",
+              "level": 3,
+              "title": "Inquiry Commands",
+              "start_page": 10,
+              "end_page": 16,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Inquiry Commands",
+              "summary": "This section covers CA 7 inquiry commands (e.g., LACT, LJOB, LQ/LQUE, LLIB) with their keywords/parameters for retrieving system, job, queue, catalog, and schedule information; use the Command Reference Guide for syntax and error details.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0008",
+              "level": 3,
+              "title": "System Commands",
+              "start_page": 17,
+              "end_page": 21,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > System Commands",
+              "summary": "This section lists CA WA CA 7 Edition system commands (e.g., /AGENT, /DISPLAY, /LOGON, /START, /STOP) with their parameters and keywords, covering terminal operator functions, job/agent control, messaging, and system status.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0009",
+              "level": 3,
+              "title": "Work Flow Control Commands",
+              "start_page": 22,
+              "end_page": 26,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Work Flow Control Commands",
+              "summary": "This section lists CA WA CA 7 work flow control commands (e.g., ADDRQ, CANCEL, HOLD, RELEASE, RESTART, SUBMIT) with their parameters, keywords, and syntax for monitoring and modifying jobs under CA 7 control.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0010",
+              "level": 3,
+              "title": "Work Flow Display Commands",
+              "start_page": 27,
+              "end_page": 28,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Work Flow Display Commands",
+              "summary": "Work Flow Display Commands for CA 7 cover XPOST/XSPOST, XPRE/XSPRE, XQ, XQJ, XQM, XQN, XRQ, XRST, and XUPD commands with FILL, JOB, JOBL, LIST, NW, Q, SEQ, STN, SUBID, and SYS parameters to display queued jobs and change their status.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0011",
+              "level": 3,
+              "title": "Schedule Scan Command",
+              "start_page": 29,
+              "end_page": 29,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Schedule Scan Command",
+              "summary": "The Schedule Scan (SSCAN) command displays or changes options controlling how CA WA CA 7 scans the database for scheduled jobs and networks, with keywords like DATE, SCAN, TIME, and RETRY; the Resolve (RESOLV) command creates or changes date/time-based schedules for jobs and networks.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0012",
+              "level": 3,
+              "title": "Resolve Command",
+              "start_page": 29,
+              "end_page": 29,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Resolve Command",
+              "summary": "The Resolve Command (RESOLV) creates or changes schedules for jobs and networks processed on a date/time basis, with parameters like JOB, NETWORK, YEAR, OLDYR, SCAL, DUPDATE, PRINT, TEST, and their keyword values.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0013",
+              "level": 3,
+              "title": "Text Editor Commands",
+              "start_page": 30,
+              "end_page": 32,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Text Editor Commands",
+              "summary": "Text editor commands for creating/modifying JCL and adding documentation in CA WA CA 7, covering alternate and full edit mode commands (BREAK, Copy, Delete, Edit, FIND, SAVE, RENUM, etc.) with syntax and parameters.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0014",
+                  "level": 4,
+                  "title": "Alternate Edit Mode",
+                  "start_page": 30,
+                  "end_page": 30,
+                  "parent_id": "n0013",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Text Editor Commands > Alternate Edit Mode",
+                  "summary": "Alternate edit mode text editor commands for creating/changing JCL and adding documentation, including BREAK, CLEAR, Copy, Delete, Edit (with string/replacement syntax), EXIT, FEM, Insert, and JCL/JCLL/JCLS commands.",
+                  "summary_source": "llm",
+                  "children": []
+                },
+                {
+                  "node_id": "n0015",
+                  "level": 4,
+                  "title": "Full Edit Mode",
+                  "start_page": 31,
+                  "end_page": 32,
+                  "parent_id": "n0013",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Text Editor Commands > Full Edit Mode",
+                  "summary": "Full Edit Mode text editor commands for CA 7, including navigation (BOTtom, TOP, COL, HB/HF), editing (Copy, Insert, FILL, Move, RENUM), display/format (NUM, NONUM, PB/PF, SCALE, MIXED), search (FIND, SR, SS), status/trace (STATUS, TRACE), and JCL-related commands (JCL, JCLL, J",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0016",
+              "level": 3,
+              "title": "Forecasting Commands",
+              "start_page": 33,
+              "end_page": 34,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Forecasting Commands",
+              "summary": "Forecasting commands (FALL, FJOB, FPOST, FPRE, FQALL, FQJOB, FQPOST, FQPRE, FQRES, FQSTN, FQTAPE, FRES, FRJOB, FRQJOB, FSTN, FSTRUC, FTAPE) project scheduled workload, display graphical short-interval forecasts, and report tapes/JCL overrides ahead of submission, with shared keyword parameters like FROM/TO,",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0017",
+              "level": 3,
+              "title": "Workload Balancing Commands",
+              "start_page": 35,
+              "end_page": 35,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Workload Balancing Commands",
+              "summary": "Workload Balancing (WLB) commands (/WLB, LWLB, XWLB) with BARR, JOB, LIST, MOD, SET, TP1, and TP2 parameters that analyze waiting jobs and set submittal priorities by due-out time, CPU/tape usage, user priorities, and external events.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0018",
+              "level": 3,
+              "title": "Workload Planning Commands",
+              "start_page": 36,
+              "end_page": 36,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Workload Planning Commands",
+              "summary": "Workload Planning (WLP) commands like FWLP simulate and report past and future data center workload processing using parameters such as DDNAME, DEMAND, DRCLASS, DRMODE, FROM/TO, JOB, JOBNET, MAINID, RESA, RESP, SCHID, SPAN, SYS, TRIG, and TYPE.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0019",
+              "level": 3,
+              "title": "Automated Performance Analysis Commands",
+              "start_page": 37,
+              "end_page": 37,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Automated Performance Analysis Commands",
+              "summary": "APA reporting system commands (GRAPHD/GRAPHJ/GRAPHN/GRAPHS) with parameters DIV1, DIV2, FROM, TO, GLINE, ID, LIST, SCALE for online or batch performance reports over up to two years.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0020",
+              "level": 3,
+              "title": "Utility Commands",
+              "start_page": 38,
+              "end_page": 40,
+              "parent_id": "n0006",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Commands > Utility Commands",
+              "summary": "Utility commands for cataloging data sets, allocating volumes, and displaying DASD information, with parameters like DSN, VOL, DCB, INDX, and CVOL.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0021",
+          "level": 2,
+          "title": "Scheduled Override Statements",
+          "start_page": 41,
+          "end_page": 42,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Scheduled Override Statements",
+          "summary": "Scheduled override statements (e.g., #JCL, #JI, #JO, #RES, #SSC) dynamically modify JCL and job run stream contents at queue entry or submission time, including include/omit statements, resource changes, condition codes, and verification settings.",
+          "summary_source": "llm",
+          "children": []
+        },
+        {
+          "node_id": "n0022",
+          "level": 2,
+          "title": "Panels",
+          "start_page": 43,
+          "end_page": 52,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels",
+          "summary": "This section covers CA 7 panel-based maintenance functions: Automated Recovery Facility condition definitions, database maintenance for jobs/networks/data sets/predecessors, scheduling, job triggering, and calendar/predecessor management, accessed via commands like DB, JOB, SCHD, and JOBCONN.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0023",
+              "level": 3,
+              "title": "Automated Recovery Facility Panels",
+              "start_page": 43,
+              "end_page": 43,
+              "parent_id": "n0022",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels > Automated Recovery Facility Panels",
+              "summary": "This section covers Automated Recovery Facility (ARF) panels for adding, deleting, or updating sets of ARF condition definitions, with a note to consult the Database Maintenance Guide for more information.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0024",
+              "level": 3,
+              "title": "Database Maintenance Panels and Functions",
+              "start_page": 44,
+              "end_page": 46,
+              "parent_id": "n0022",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels > Database Maintenance Panels and Functions",
+              "summary": "Database Maintenance Panels and Functions in CA 7 cover defining jobs, networks, data sets, and predecessors; scheduling jobs/networks; adding documentation; maintaining JCL; and accessing/clearing the text editor, accessed via the DB command.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0025",
+              "level": 3,
+              "title": "Queue Maintenance Panels",
+              "start_page": 47,
+              "end_page": 48,
+              "parent_id": "n0022",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels > Queue Maintenance Panels",
+              "summary": "Queue Maintenance Panels (QM) display status, change JCL, and control jobs/networks in CA WA CA 7 queues, with subpanels for job status, predecessors, attributes, restart, JCL, and input/output networks.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0026",
+              "level": 3,
+              "title": "Virtual Resource Management Panels",
+              "start_page": 49,
+              "end_page": 49,
+              "parent_id": "n0022",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels > Virtual Resource Management Panels",
+              "summary": "The VRM panels (accessed via RM) define job resource dependencies, list jobs using VRM resources, display pending resources, and add/update/delete resource type count resources, with subpanels RM.1\u2013RM.7 covering job resource management, cross-reference lists, active/pending resource displays, and resource count resource management.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0027",
+              "level": 3,
+              "title": "Utility Panels",
+              "start_page": 50,
+              "end_page": 52,
+              "parent_id": "n0022",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Panels > Utility Panels",
+              "summary": "Utility Panels (entered via UT) provide CA WA CA 7 functions for cataloging/allocating datasets, renaming, scratching, GDG index management, catalog connect/disconnect, finding DSNs on DASD, allocating/deallocating volumes, and displaying DSCB, directory, attribute, DASD space, and catalog information.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        },
+        {
+          "node_id": "n0028",
+          "level": 2,
+          "title": "Reports",
+          "start_page": 53,
+          "end_page": 59,
+          "parent_id": "n0001",
+          "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports",
+          "summary": "This section covers CA WA CA 7 history reports (job activity, workstation activity, abnormal termination, security exceptions, etc.), workload planning reports (WLP01\u2013WLP07 simulated resource usage projections), and CA Earl/Easytrieve predefined reports generated via request IDs.",
+          "summary_source": "llm",
+          "children": [
+            {
+              "node_id": "n0029",
+              "level": 3,
+              "title": "History Reports",
+              "start_page": 53,
+              "end_page": 54,
+              "parent_id": "n0028",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports > History Reports",
+              "summary": "History Reports in CA WA CA 7 cover log data set records and 25 report types (e.g., scheduled jobs not run, transaction detail, job processing activity, security exceptions) plus generated batch terminal interface and recovery aid commands.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0030",
+              "level": 3,
+              "title": "Workload Planning Reports",
+              "start_page": 55,
+              "end_page": 55,
+              "parent_id": "n0028",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports > Workload Planning Reports",
+              "summary": "Workload Planning Reports section covers WLP01\u2013WLP07 report types (card input edit, hourly INIT/TP1/TP2/CPU usage projections, resource and job summary projections/actuals, detailed resource utilization) plus CA Earl/Easytrieve predefined report requests via request IDs.",
+              "summary_source": "llm",
+              "children": []
+            },
+            {
+              "node_id": "n0031",
+              "level": 3,
+              "title": "CA Earl and CA Easytrieve Reports",
+              "start_page": 55,
+              "end_page": 57,
+              "parent_id": "n0028",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports > CA Earl and CA Easytrieve Reports",
+              "summary": "This section covers CA 7 workload planning reports (WLP01\u2013WLP07) and predefined CA Earl/CA Easytrieve reports generated via request IDs, including log-history reports like job completion and queue activity profiles (CA7xx001\u2013CA7xx017) with log type 161.",
+              "summary_source": "llm",
+              "children": [
+                {
+                  "node_id": "n0032",
+                  "level": 4,
+                  "title": "Reports Available from Log History Data",
+                  "start_page": 56,
+                  "end_page": 57,
+                  "parent_id": "n0031",
+                  "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports > CA Earl and CA Easytrieve Reports > Reports Available from Log History Data",
+                  "summary": "This section lists CA Earl/Easytrieve reports (CA7xx001\u2013CA7xx030) available from CA 7 log history data, specifying each report's log type (e.g., 161, 117, 005, 105) and covering job, queue, database, network, tape/DASD, and dwell-time activity profiles.",
+                  "summary_source": "llm",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "node_id": "n0033",
+              "level": 3,
+              "title": "Reports Available From Database",
+              "start_page": 58,
+              "end_page": 59,
+              "parent_id": "n0028",
+              "breadcrumb": "CA Workload Automation CA 7 Edition Quick Reference Guide > Reports > Reports Available From Database",
+              "summary": "This section covers SQL sample members (e.g., AL2SXRF1, AL2SJBPR) for generating standard CA 7 database reports via CA Datacom/AD DBSQLPR, plus log types and report IDs like CA7xx031\u2013CA7xx038.",
+              "summary_source": "llm",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
